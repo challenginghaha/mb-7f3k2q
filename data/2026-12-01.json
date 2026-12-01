@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-01",
+ "generated": "2026-12-01T20:05+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "2f7ec148ab40",
+     "title": "원베일리 18억 ‘뚝’ 한남더힐 27억 ‘쑥’…극과 극 서울 집값 [손품브리핑]",
+     "link": "https://www.mk.co.kr/news/realestate/12223202",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-01T19:38+09:00",
+     "preview": "매주 화요일, 손품 브리핑서초·강남구 아파트값이 16주째, 송파구는 12주째 내리는 사이 서울 아파트값 상승 폭은 0.01%까지 줄며 보합에 바짝 다가섰다. 이달 초 압구정 재건축..",
+     "also": []
+    },
+    {
+     "id": "ce1037630bef",
+     "title": "윤수일, 로제 덕 '아파트' 역주행 대박났는데..저작권 뺏겼다 \"소송 진행중\"",
+     "link": "https://biz.chosun.com/entertainment/enter_general/2026/12/01/GEYTMZTFMZRTONLDMVRTSZRXGA/",
+     "source": "조선비즈",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-01T18:24+09:00",
+     "preview": "가수 윤수일이 자신의 대표곡 '아파트'의 저작재산권을 빼앗겼다. 1일 스포츠경향 보도에 따르면, 부산지법 동부지원은 지난해 3월 24일 가수 윤수일의 노래 '아파트' 저작재산권에 대해 양도명령을 내렸다. 양도명령은 법원이 묶어 둔 재산에 값을 매겨 채권자에게 넘겨주는 절차로, 채무자는…",
+     "also": []
+    },
+    {
+     "id": "b4a1518d7239",
+     "title": "대한노인회·재향군인회, 상호협력 MOU",
+     "link": "https://www.hankyung.com/article/2026120127791",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-01T18:17+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "00df9807270a",
+     "title": "내년 부동산개발시장은 '먹구름'…\"수요자 규제 완화 시급\"",
+     "link": "https://www.yna.co.kr/view/AKR20261201161700003",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-01T17:10+09:00",
+     "preview": "(서울=연합뉴스) 서미숙 기자 = 부동산개발업계는 내년도 대부분 개발사업의 여건이 악화하며 어려움을 겪을 것으로 예상했다.",
+     "also": []
+    },
+    {
+     "id": "86f7956c2868",
+     "title": "현대건설, 1.7조 광명 철산주공13단지 재건축 우협대상자 선정",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5TktkTVpvZmxBWDc2LW5SdlQtd0kycjk3Tk5jeVlZVmlxN19uYXdrOVJuMmtnT2NvMzNRQ1Bsc203Mi1sWG1ySFhTeDNDYUY2ZnBIa21fTkZabG51a2xZaVR4NUk5dWd5V0HSAW9BVV95cUxNZHdGQlJhSmdJNmZWVmJiVThRNnlJYXkwSWgyM25SZy1UMURha1QtbDZiZ2w1c1R5MXJzNThYOGV0el9obVpLclRjdlZmNzEtQnp1cjJRWnBRY0RBbGF2YVlfOGJzVThNdHF1Ry1adUU?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-01T17:09+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "81288870d912",
+     "title": "한국부동산마케팅협회, 한국부동산분석학회와 연탄 3000장 나눔",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZVVF5WTdCMkp2bTNRTEx5R0dKaTBXWmloV1V3Z0hZbkFhNFNINjRnZXcyUlFJNGRhS3ZWSUIyUVZsbDNqVGtjSVB4QzhVTDRMY3ZmZEhR?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-01T16:14+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "8e0c72718f29",
+     "title": "반도체 호황에 건설투자도 기지개…내년 수도권 집값 2~3% 상승 전망",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02c3YtNE5zRGJpUi13ZEJyUkF1QVAtRGdLenNUUVV1N29fLWpndFo0cVZkWVU3akJ1aTR5RWlaa093WmkwYTZkSndmRVhxS0NRZ05ZaU94YUx5SGx4TXZxazVQTmdxUlNJR2hqVkhhUE5DY03SAXNBVV95cUxNNnN2LTROc0RiaVItd2RCclJBdUFQLURnS3pzVFFVdTdvXy1qZ3RaNHFWZFlVN2pCdWk0eUVpWmtPd1ppMGE2ZEp3ZkVYcUtDUWdOWWlPeGFMeUhseE12cWs1UE5ncVJTSUdoalZIYVBOQ2NN?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-01T15:54+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "111dfd263380",
+     "title": "\"몸 성해야 아파트 경비라도 하는데...\" 76세 이상 절반이 '빈곤'",
+     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02991366645674256",
+     "source": "이데일리",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-01T12:00+09:00",
+     "preview": "은퇴 후 아파트 경비원으로 일하는 A씨는 연금에 근로소득을 더해 생활비를 충당한다. 반면 건강이 나빠져 일을 그만둔 B씨는 연금에만 의존해 생활한다. 근로소득은 끊겼지만 의료비 부담은 오히려 커졌다. 같은 고령층이라도 연령과 건강 상태, 경제활동 여부에 따라 경제적 여건은 크게 달라질…",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "3e112701e2d8",
+     "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+     "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-01T19:50+09:00",
+     "preview": "As the market rallies, the central bank is more likely to prioritize its inflation problem",
+     "also": [],
+     "title_ko": "주식은 '연준 풋' 함정에 빠져 있습니다. S&P 500 지수의 상승세가 7,500에서 멈출 수 있는 이유.",
+     "preview_ko": "시장이 회복됨에 따라 중앙은행이 인플레이션 문제에 우선순위를 둘 가능성이 더 높아집니다."
+    },
+    {
+     "id": "a7c64e6be6b4",
+     "title": "Casey’s General Stores stock price target cut to $825 by BofA on CEFCO remodels",
+     "link": "https://www.investing.com/news/analyst-ratings/caseys-general-stores-stock-price-target-cut-to-825-by-bofa-on-cefco-remodels-93CH-5057879",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-01T19:35+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "CEFCO 리모델링으로 인해 BofA가 Casey’s General Stores 주가 목표치를 $825로 하향 조정"
+    },
+    {
+     "id": "58c2c441488a",
+     "title": "Rubrik stock Buy rating reiterated by BTIG after solid FQ3 results",
+     "link": "https://www.investing.com/news/analyst-ratings/rubrik-stock-buy-rating-reiterated-by-btig-after-solid-fq3-results-93CH-5057878",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-01T19:34+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "BTIG가 탄탄한 3분기 실적에 힘입어 Rubrik 주식 매수 등급을 재차 제시"
+    },
+    {
+     "id": "f5f0eb250cb7",
+     "title": "'외국인 들어오는데 왜 이래'…코스피 '불변의 공식' 깨졌다",
+     "link": "https://www.hankyung.com/article/2026120126691",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-01T17:57+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "5ebe39689f4e",
+     "title": "[단독] 거래소, 코스닥 저PBR 종목 승강제 부실기업 포함 검토",
+     "link": "https://www.hankyung.com/article/2026120126631",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-01T17:52+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "ed7669a97ff7",
+     "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+     "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-01T17:30+09:00",
+     "preview": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+     "also": [],
+     "title_ko": "VC들이 AI 모델 야망에 주저하자 인도가 Soket의 2,700만 달러 투자 유치 라운드를 주도",
+     "preview_ko": "Soket AI는 2027년에 1조 파라미터 AI 모델을 개발하는 것을 목표로 이미 2억 달러 이상을 조달하기 위한 협상을 진행하고 있습니다."
+    },
+    {
+     "id": "af59479a2ea5",
+     "title": "Orthogonal",
+     "link": "https://www.producthunt.com/products/orthogonal",
+     "source": "Product Hunt",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-01T12:14+09:00",
+     "preview": "The data marketplace for agents Discussion | Link",
+     "also": [],
+     "title_ko": "직교",
+     "preview_ko": "상담원을 위한 데이터 마켓플레이스 토론 | 링크"
+    },
+    {
+     "id": "aee7a0c119df",
+     "title": "Anthropic says its AI hasn’t broken current encryption standards",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-01T09:27+09:00",
+     "preview": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" follo…",
+     "also": [],
+     "title_ko": "앤트로픽은 자사 AI가 현재의 암호화 표준을 위반하지 않았다고 밝혔습니다.",
+     "preview_ko": "일요일 이른 아침(또는 토요일 늦은 밤), 앤트로픽의 소프트웨어 엔지니어인 스티브 와이스(Steve Weis)가 X에 다음과 같은 수수께끼 같은 메시지를 게시했습니다. \"암호화 사고 검토 그룹\", 이어…"
+    },
+    {
+     "id": "4debd8bd0134",
+     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+     "link": "https://cirg.org/statements/1/",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-01T07:55+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "래티스 암호화에 대한 Anthropic의 조사 결과에 대한 초기 평가"
+    },
+    {
+     "id": "e093bb0035b6",
+     "title": "State of Open Source on Hugging Face: Fall 2026",
+     "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+     "source": "Hugging Face",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-01T07:15+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "Hugging Face의 오픈 소스 현황: 2026년 가을"
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "1bd9e03c69c3",
+     "title": "잡스의 검은 터틀넥이 말해 주는 것",
+     "link": "https://www.youtube.com/watch?v=kSpFoaJ5nMU",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-01T20:00+09:00",
+     "preview": "\"명품과 명작, 결국 같은 원리입니다.\" 여러분은 어떤 기준으로 옷을 사시나요? 💡 오늘 세바시45에서는, 새벽에는 도스토옙스키를 번역하고 낮에는 패션 사업을 해 온 김정아 대표와 함께 옷에 담긴 인간의 욕망과 패션으로 읽는 인문학을 이야기합니다. 🎙️ 김정아 | 박사 · 스페이스눌 대…",
+     "also": []
+    },
+    {
+     "id": "c8ada443fce2",
+     "title": "힘들다는 '쿠팡알바'에 사람들 몰리는 진짜 이유 ㅣ Ep. 북적북적 05",
+     "link": "https://www.youtube.com/watch?v=EDnd8Y5EHGY",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-01T18:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 이재용 회계사님, 유정수 대표님과 기업 사례를 통한 재무회계에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. 📖이재용 회계사님의 '숫자로 기업 읽기' 00:00 오프…",
+     "also": []
+    },
+    {
+     "id": "95a138e6900d",
+     "title": "내년에 상상도 못했던 서비스 등장한다 (박종천 지란지교소프트 CAIO)",
+     "link": "https://www.youtube.com/watch?v=t4NpFi3q_tQ",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-01T18:00+09:00",
+     "preview": "'예, 아니요'만 답하는 AI 'Jev', 프로그램 파일만 주면 똑같은 프로그램을 다시 만들어 내는 'REA'. 박종천 지란지교소프트 CAIO가 꼽은 올해의 키워드입니다. Jev는 답을 짧게 줄이는 것만으로 AI 비용과 속도를 크게 끌어내리며 '한 가지만 잘하는 싸고 빠른 모델'의 가치…",
+     "also": []
+    },
+    {
+     "id": "a166a2cd4fa5",
+     "title": "한국에서 사는 게 지옥으로 느껴지는 이유ㅣ지식인 클래스 EP.41 (이현정 교수 2부)",
+     "link": "https://www.youtube.com/watch?v=luVB29eefyE",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-11-30T20:44+09:00",
+     "preview": "오늘은 서울대학교 인류학과 이현정 교수님을 모시고 헤르만 헤세의 『싯다르타』를 통해 삶의 방황과 실패가 어떻게 진정한 깨달음으로 이어지는지 알아봤습니다. 영상이 유익했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #이현정 #지식인사이드 #지식인클래스 #싯다르타 #헤르만헤세…",
+     "also": []
+    },
+    {
+     "id": "bf24737bd171",
+     "title": "🤯흔들리고 깨져도 나를 잃지 않는 강한 멘탈 만드는 3가지 방법",
+     "link": "https://www.youtube.com/watch?v=8hJk8Ry-0LA",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-11-29T12:00+09:00",
+     "preview": "멘탈이 깨지는 상황은 항상 접하기 마련인데 이럴 때 빨리 회복하는 강한 멘탈을 만드는 방법에 대해 얘기해봤습니다 📣데일리샷 블랙프라이데이 진행 중! (~12/6) 평소 구하기 힘든 위스키·와인·한정판, 지금이 득템 찬스! 👉 🎁미키피디아 X 데일리샷 구독자 이벤트 여러분은 멘탈이 흔들릴…",
+     "also": []
+    },
+    {
+     "id": "08cf28aa055b",
+     "title": "고추장 파스타라니;;",
+     "link": "https://www.youtube.com/watch?v=xTac9Uwzesc",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-11-29T11:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "1f15afa4ad74",
+     "title": "예쁘게 말하지 마세요!",
+     "link": "https://www.youtube.com/watch?v=-Dv1624eCjE",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-11-29T09:00+09:00",
+     "preview": "📖 신간 《지적인 대화력》 어디서나 통하는 다섯 가지 말의 법칙 11월 29일(일) 예약 판매 시작 ▶ 예약 판매 링크: (링크) - 교보문고: - 카카오톡 선물하기: - 예스24:",
+     "also": []
+    },
+    {
+     "id": "df34088d2b12",
+     "title": "부자들은 이거 다 알아요",
+     "link": "https://www.youtube.com/watch?v=IyAgV5X-Dd8",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-11-28T11:58+09:00",
+     "preview": "부자들은 이거 다 알아요 아니 10억 이상있는 사람중에 모르는 사람 없어요 이 거는 이제 의견이 아니고 사실이예요 한때는 의견이었지만 이제는 진실입니다 제발",
+     "also": []
+    },
+    {
+     "id": "62648df5758b",
+     "title": "고전 문학 [오만과 편견]으로 보는 200년 넘은 연애 스토리가 아직도 먹히는 이유",
+     "link": "https://www.youtube.com/watch?v=OHY8srZtgXU",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-11-28T09:00+09:00",
+     "preview": "올해 12월 넷플릭스에서 드라마 오만과 편견이 나오는데요! 드라마를 기다리며 원작 소설을 다시 꺼내 읽어보았습니다 ㅎㅎ 까칠한 남주 X 당찬 여주 조합은 언제 시작되었을까요? *이 영상은 앳킨슨1799의 유료광고가 포함되어 있습니다 채널에 가입하여 혜택을 누려보세요. 배우는 즐거움이 있…",
+     "also": []
+    },
+    {
+     "id": "5bae3ef6ae53",
+     "title": "“보험 상품 얘기는 아예 안 해요” 안전가옥의 브랜딩 전략",
+     "link": "https://www.youtube.com/watch?v=r6YAlkyw734",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-11-27T18:00+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
