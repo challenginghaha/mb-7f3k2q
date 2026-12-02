@@ -1,0 +1,363 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-03T02:43+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "db1d698033a5",
+     "title": "소녀시대 유리 '강남 빌딩' 6년 만에 128억→230억…월세만 3800만원",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUQ3ZHVDllVmlYZExhR2lZbUhHbnVZWVdzTlJXbEM4VngtYkpzOFg3dTNudGotR2wwNVBSanR3RERwQVR6dXpnU1owVU1LR3hla3Bxc1FwT3oySEREQmZBMkNlU05tcW9YSks1T1JLbFpXdjjSAXhBVV95cUxNYVNFRVNwSGl1WjduMTRQbGtENndSTGg2SkV5a2t1UV8zTGZoOG1CcnhWQ0JULXdjbEdBTHQtQlhUV1V2VWM1SGZqY0JtSUdrOFlsM2h1X2kwQkV5TldrbWlIV1ZhWnBuazN2ZWhVamNJWF8xU1JKVDI?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-03T00:38+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "d6d48e7d2bed",
+     "title": "지역사랑상품권, 아동수당, 청년 월세...내년 현금성 지원 예산 더 늘었다",
+     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/03/JPPY4FBFQBCWDCRXQKGB4EYJWU/",
+     "source": "조선비즈",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-03T00:03+09:00",
+     "preview": "내년 지역사랑상품권·온누리상품권 발행 예산이 37조6000억원으로 정부안(30조1000억원)보다 7조원 이상 증가한 것으로 나타났다. 아동수당과 청년 월세 지원 등 다른 현금성 지원 예산도 국회 심의 과정에서 일제히 늘었다. 2일 여야 합의로 국회 본회의를 통과한 825조원 규모의 내년…",
+     "also": []
+    },
+    {
+     "id": "15a4583f04c1",
+     "title": "정부가 도심 아파트 사들여…무주택자에 최장 20년 임대",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56Mm9ldzNZS0cwajdlZjhKWkpIV0E5MFFvTGhNSngyNVVmb1pmalo4RGVMU1A1VUJWOGFuY0xpX2Jub1Q1V1ZXUmJHRzZQT3BoWXZKQS1n?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-03T00:02+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "02faf941f2ad",
+     "title": "실거주 1주택자 기본공제 14억 상향 등 예산안 부수법안 본회의 통과",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41dmpQbkxfWXNzR2I1SENzVkZOczFkc3ZmcjkteFdxa21iVVlZWjhmazhMVkpTdnNKZzgxVnpNcWZweDU2cXBLWnRnOGpUTUwwY284Ukc2Q3p6dXdsMkFPX2hoNWF1cE5qTFpFcy04ZUNJUlHSAXNBVV95cUxONXZqUG5MX1lzc0diNUhDc1ZGTnMxZHN2ZnI5LXhXcWttYlVZWVo4Zms4TFZKU3ZzSmc4MVZ6TXFmcHg1NnFwS1p0ZzhqVE1MMGNvOFJHNkN6enV3bDJBT19oaDVhdXBOakxaRXMtOGVDSVJR?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-02T22:15+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "bdda0a908e5b",
+     "title": "'실거주 1주택 공제 14억'...종부세법 개정안 통과",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SNUFLR3FnQ0kwdE55U3lENVBOUG9wMHV6RUpmTTVsUVNaQi04c1NabXdqSER1bWl4eldQODV1UE5MZGhPOWNhSDhhTjI0Z3BxV1VKb2tHdW1ZRGdTaVVGdFYyeDZCUUpWM0dZUXF0Z3Vvb1Z6MHc?oc=5",
+     "source": "YTN",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-02T22:02+09:00",
+     "preview": "",
+     "also": [
+      {
+       "source": "연합뉴스",
+       "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
+       "link": "https://www.yna.co.kr/view/AKR20261202184600001"
+      },
+      {
+       "source": "연합뉴스",
+       "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+       "link": "https://www.yna.co.kr/view/AKR20261202184651001"
+      }
+     ]
+    },
+    {
+     "id": "e02a6d895c14",
+     "title": "시세 95%로 최장 20년 거주…입주 문턱도 낮춰 세입자 숨통",
+     "link": "https://www.hankyung.com/article/2026120254811",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-02T18:25+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "03b536322edc",
+     "title": "안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년",
+     "link": "https://www.mk.co.kr/news/realestate/12224324",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-02T17:59+09:00",
+     "preview": "정부가 세입자 거주로 매각이 어려운 아파트 등 주택을 사들여 무주택자에게 최장 20년간 임대하는 방안을 추진한다. 다주택자 규제로 전월세 매물이 줄어드는 것에 대비해 빌라 등 비아..",
+     "also": []
+    },
+    {
+     "id": "90ddada7922a",
+     "title": "\"매달 보내던 월세, AI가 먼저 권한다\"…금융권, AI 결제 공동 실증도",
+     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04237766645674584",
+     "source": "이데일리",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-02T17:44+09:00",
+     "preview": "매달 같은 계좌로 월세를 보내는 A씨. 지금까지 카카오뱅크 앱에서 AI 이체를 쓰려면 집주인과 보낼 금액을 먼저 말해야 했다. 새 기능을 이용하면 AI가 최근 3개월간의 이체 내역을 보고 A씨가 반복해 온 송금을 먼저 추천한다. A씨가 수취인과 금액을 확인하고 인증하면 월세가 송금된다.…",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "5eff824d7bad",
+     "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
+     "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+     "source": "CNBC",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-03T02:39+09:00",
+     "preview": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+     "also": [],
+     "title_ko": "Macy's 주가, 월스트리트의 기대에 미치지 못하는 실적 전망으로 15% 하락",
+     "preview_ko": "Macy's는 소매업체가 계속해서 개선의 조짐을 보이는 가운데 수요일에 6분기 연속으로 동기 대비 매출 증가를 기록했다고 발표했습니다."
+    },
+    {
+     "id": "421159bb93c7",
+     "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+     "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-03T02:29+09:00",
+     "preview": "Buffett once said he thought the stock would gain ground upon his death because investors would start speculating about a breakup of the conglomerate.",
+     "also": [],
+     "title_ko": "워런 버핏이 자신이 사망했을 때 버크셔 해서웨이의 주가가 오를 것이라고 생각한 이유",
+     "preview_ko": "버핏은 한때 자신이 사망하면 투자자들이 지주회사의 분할에 대해 추측하기 시작할 것이기 때문에 주가가 상승할 것이라고 말한 적이 있습니다."
+    },
+    {
+     "id": "4ba26fe067d7",
+     "title": "S&P Global at UBS tech and ai conference: growth plan stays on track",
+     "link": "https://www.investing.com/news/transcripts/sp-global-at-ubs-tech-and-ai-conference-growth-plan-stays-on-track-93CH-5062191",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-03T02:26+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "UBS 기술 및 AI 컨퍼런스에서 S&P Global: 성장 계획이 순조롭게 진행 중"
+    },
+    {
+     "id": "fe2f2985027e",
+     "title": "'주가 누르기 방지법' 국회 통과…PBR 0.8배 미만 상장사 겨냥",
+     "link": "https://www.hankyung.com/article/2026120257737",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-02T21:45+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "a2346c2c5133",
+     "title": "반도체발 AI 네트워크주 충격…아스테라랩스 10% 급락 [월가 업&다운]",
+     "link": "https://www.hankyung.com/article/202612025763i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-02T21:39+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "63473067b999",
+     "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+     "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-03T02:02+09:00",
+     "preview": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+     "also": [],
+     "title_ko": "Sonar의 CEO인 타리크 샤우카트는 AI 소프트웨어 팩토리에 여전히 인간의 도움이 필요하다고 말합니다.",
+     "preview_ko": "\"적어도 가까운 미래에는 코딩 에이전트가 올바른 정보와 올바른 맥락을 갖추도록 하는 데 있어 인간이 담당하는 역할이 매우 큽니다.\""
+    },
+    {
+     "id": "36aa739aeb1c",
+     "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+     "link": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-03T01:23+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "AI 기반 공격이 급증하면서 과부하에 시달리는 사이버 보안 기업들이 해킹 피해자를 외면하고 있습니다."
+    },
+    {
+     "id": "622a06fa28d8",
+     "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+     "link": "https://huggingface.co/blog/allenai/molmoweb2",
+     "source": "Hugging Face",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-03T00:59+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "MolmoWeb 2 소개: 강화 학습을 통한 개방형 시각 웹 에이전트 발전"
+    },
+    {
+     "id": "d34106b09ab5",
+     "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+     "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-03T00:55+09:00",
+     "preview": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announc…",
+     "also": [],
+     "title_ko": "Instagram, '라벨이 없는 사실적인 AI 콘텐츠' 추천 금지",
+     "preview_ko": "Meta는 Instagram 및 Facebook 사용자가 피드에서 명확하게 표시되지 않은 AI 가짜 콘텐츠를 보지 않도록 돕기 위해 새로운 규칙을 도입하고 있습니다. 새로운 변경 사항 발표…"
+    },
+    {
+     "id": "f9a2fba12d35",
+     "title": "Friday",
+     "link": "https://www.producthunt.com/products/friday-work",
+     "source": "Product Hunt",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-02T10:25+09:00",
+     "preview": "Claude Code writes it. Codex reviews it. You ship it. Discussion | Link",
+     "also": [],
+     "title_ko": "금요일",
+     "preview_ko": "Claude Code가 작성합니다. Codex가 검토합니다. 사용자가 배포합니다. 토론 | 링크"
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "6101986bb15e",
+     "title": "[LIVE] 세바시 X JDC '제6회 영리더스포럼, 제주 DAY1",
+     "link": "https://www.youtube.com/watch?v=9JGBzhUFqts",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-02T19:53+09:00",
+     "preview": "AI 시대에 나는 뭘 준비해야 할까? 내가 겪는 고민이 청년정책이 될 수도 있을까? 나의 다음 걸음을 고민하고 있다면, 어디서든 편하게 접속해 함께해 주세요. 인지심리학자 김경일 교수의 기조강연부터 청년들이 직접 자신의 경험을 정책으로 제안하는 대화까지 청년이 주인공이 되는 곳, 〈영리…",
+     "also": []
+    },
+    {
+     "id": "9d7b530178ca",
+     "title": "미중 전쟁이 터지면 한반도엔 '이런 일'이 벌어집니다ㅣ지식인초대석 (샤를세환 풀버전)",
+     "link": "https://www.youtube.com/watch?v=u-QguKYBaZQ",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-02T19:32+09:00",
+     "preview": "오늘은 군사전문가 샤를세환님을 모시고 세계적인 수준으로 성장한 대한민국의 군사력과 주변국의 군사적 위협, 그리고 세계 곳곳에서 벌어지는 전쟁의 현황과 3차 대전 가능성까지 한 번에 짚어봤습니다. 영상이 유익 했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! 📖 샤를세환 저자…",
+     "also": []
+    },
+    {
+     "id": "c686e1a9ddc2",
+     "title": "로보택시 전쟁의 셈법",
+     "link": "https://www.youtube.com/watch?v=oXaDD7G1NVI",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-02T18:00+09:00",
+     "preview": "테슬라가 핸들도, 페달도 없는 사이버캡을 일반 소비자들에게 팔기 시작했습니다. 자율주행 요금제를 구독하지 않으면 움직이지조차 않는 차를 판매하는 건, 로보택시 시대의 개막을 알리는 신호라는 분석이 나옵니다. 실험 단계였던 로보택시가 이제 하나의 서비스로 올라섰다는 거죠. 이에 로보택시…",
+     "also": []
+    },
+    {
+     "id": "abbe4fd7d5e0",
+     "title": "“무섭도록 차이 납니다” 지능 높은 아이들이 어릴 때 공통적으로 경험한 ‘1가지’ ㅣEp. 책과사람 210 (원민우 교수 1부)",
+     "link": "https://www.youtube.com/watch?v=W17Kpvvjmh8",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-02T18:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 원민우 교수님과 지능 높은 아이들이 하는 취미에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. 🎄역대급 특가 코코지 크리스마스 마켓🎁 ✨최대 50% 할인! 올해 마지…",
+     "also": []
+    },
+    {
+     "id": "bf24737bd171",
+     "title": "🤯흔들리고 깨져도 나를 잃지 않는 강한 멘탈 만드는 3가지 방법",
+     "link": "https://www.youtube.com/watch?v=8hJk8Ry-0LA",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-11-29T12:00+09:00",
+     "preview": "멘탈이 깨지는 상황은 항상 접하기 마련인데 이럴 때 빨리 회복하는 강한 멘탈을 만드는 방법에 대해 얘기해봤습니다 📣데일리샷 블랙프라이데이 진행 중! (~12/6) 평소 구하기 힘든 위스키·와인·한정판, 지금이 득템 찬스! 👉 🎁미키피디아 X 데일리샷 구독자 이벤트 여러분은 멘탈이 흔들릴…",
+     "also": []
+    },
+    {
+     "id": "08cf28aa055b",
+     "title": "고추장 파스타라니;;",
+     "link": "https://www.youtube.com/watch?v=xTac9Uwzesc",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-11-29T11:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "1f15afa4ad74",
+     "title": "예쁘게 말하지 마세요!",
+     "link": "https://www.youtube.com/watch?v=-Dv1624eCjE",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-11-29T09:00+09:00",
+     "preview": "📖 신간 《지적인 대화력》 어디서나 통하는 다섯 가지 말의 법칙 11월 29일(일) 예약 판매 시작 ▶ 예약 판매 링크: (링크) - 교보문고: - 카카오톡 선물하기: - 예스24:",
+     "also": []
+    },
+    {
+     "id": "df34088d2b12",
+     "title": "부자들은 이거 다 알아요",
+     "link": "https://www.youtube.com/watch?v=IyAgV5X-Dd8",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-11-28T11:58+09:00",
+     "preview": "부자들은 이거 다 알아요 아니 10억 이상있는 사람중에 모르는 사람 없어요 이 거는 이제 의견이 아니고 사실이예요 한때는 의견이었지만 이제는 진실입니다 제발",
+     "also": []
+    },
+    {
+     "id": "62648df5758b",
+     "title": "고전 문학 [오만과 편견]으로 보는 200년 넘은 연애 스토리가 아직도 먹히는 이유",
+     "link": "https://www.youtube.com/watch?v=OHY8srZtgXU",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-11-28T09:00+09:00",
+     "preview": "올해 12월 넷플릭스에서 드라마 오만과 편견이 나오는데요! 드라마를 기다리며 원작 소설을 다시 꺼내 읽어보았습니다 ㅎㅎ 까칠한 남주 X 당찬 여주 조합은 언제 시작되었을까요? *이 영상은 앳킨슨1799의 유료광고가 포함되어 있습니다 채널에 가입하여 혜택을 누려보세요. 배우는 즐거움이 있…",
+     "also": []
+    },
+    {
+     "id": "5bae3ef6ae53",
+     "title": "“보험 상품 얘기는 아예 안 해요” 안전가옥의 브랜딩 전략",
+     "link": "https://www.youtube.com/watch?v=r6YAlkyw734",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-11-27T18:00+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
