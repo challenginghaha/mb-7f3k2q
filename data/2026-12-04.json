@@ -1,96 +1,102 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-04T06:42+09:00",
+ "generated": "2026-12-04T20:10+09:00",
  "boxes": [
   {
    "id": "realestate",
    "title": "부동산",
    "items": [
     {
-     "id": "ed58b0436ee9",
-     "title": "\"집 사자니 돈 부족, 전세 살자니 이자가...\" 전문가들이 본 '내집마련' 조건",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rVVk5Q1JjZ3Z5RkpRZUdURmpWSHpVN01YajJsQXU4OG51Yy16dXU2WXVUVjNMU0FyYndBVURqa2d6OTRENGVHT2xxcDVpUjBPbk45aHh6N2szSEJxdWVtbmEyODk5ZWNtdXfSAW9BVV95cUxOOFgwX052MHk3WTBnOWY0SE1zVjFFcGlHMTFZVHR3MjZMZDh2ekZUdkJudjlfb1luUU51MDN5MFdvSGFTWFBCUUR0UFU2cmVLRERkUkl0S0NCQm1ZUkkwUmFWWEFiSnZHc3FHTVU0c1E?oc=5",
-     "source": "머니투데이",
-     "lang": "ko",
-     "kind": "article",
-     "published": "2026-12-04T06:16+09:00",
-     "preview": "",
-     "also": []
-    },
-    {
-     "id": "2e5a0569a3ab",
-     "title": "[단독] 9년 준비한 올림픽선수촌 재건축 ‘흔들’… 상가, 22일 총회서 통합 공식화",
-     "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/04/B62QFZOINFHDHOJ3IRF7OXSRTE/",
-     "source": "조선비즈",
-     "lang": "ko",
-     "kind": "article",
-     "published": "2026-12-04T06:00+09:00",
-     "preview": "서울 송파구 올림픽선수기자촌아파트(올림픽선수촌) 재건축의 상가 제척 갈등이 새 국면을 맞는다. 상가 측이 이달 하순 임시총회를 열고 통합재건축 참여 의사를 공식화하기로 했다. 그동안 상가 측의 통합 재건축 참여 의사를 확인한 후 공식 입장을 밝히겠다고 한 송파구는 상가 측의 임시총회 이…",
-     "also": []
-    },
-    {
-     "id": "daa50d81639e",
-     "title": "용산·약수·이수 핵심지에도 ‘도공복’ … 들어가기 전에 반드시 확인해야 할 네가지",
-     "link": "https://www.mk.co.kr/news/realestate/12225345",
+     "id": "13b848bfa55f",
+     "title": "올 재건축 최대어 '반포124' … 분양가 평당 9768만원 확정",
+     "link": "https://www.mk.co.kr/news/realestate/12226499",
      "source": "매일경제",
      "lang": "ko",
      "kind": "article",
-     "published": "2026-12-04T05:30+09:00",
-     "preview": "이재명 정부가 ‘공공’ 주도의 주택 공급을 강조하면서 새로운 투자처로 급부상하고 있는 정비사업이 있다. 바로 도심공공주택복합사업(도공복)이다. ‘닥공(닥치고 공급)’을 내건 정부의..",
+     "published": "2026-12-04T19:22+09:00",
+     "preview": "재건축 최대어로 꼽히는 서울 서초구 '디에이치반포124'의 분양가가 3.3㎡당 9768만원으로 책정됐다. 당초 반포주공1단지(1·2·4주구) 재건축조합이 제시했던 3.3㎡당 1억원..",
      "also": []
     },
     {
-     "id": "b1048252f4ef",
-     "title": "“성과급보다 무서운 이자”…반도체 호황에도 지갑 닫는 가계",
-     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01197206645675240",
-     "source": "이데일리",
-     "lang": "ko",
-     "kind": "article",
-     "published": "2026-12-04T04:30+09:00",
-     "preview": "반도체 호황의 온기가 가계에 퍼지기도 전에 올해 세 차례 단행한 기준금리 인상의 여파가 소비를 짓누를 수 있다는 우려가 나온다. 한국은행은 반도체 호황과 재정지출 확대에 힘입어 내년 소비가 살아날 것으로 봤지만, 금리 인상의 여파가 본격화하는 시기와 맞물릴 수 있다는 지적이다.가계는 기…",
-     "also": []
-    },
-    {
-     "id": "5cd3b872a9a3",
-     "title": "[김영익의 이코노믹스] 경기, 주가, 대출 모두 아파트값 하락 요인으로 작용할 듯",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMSDc1ek9XdHJuZnprYXo4Ymlvd2lVbmhvbDlQd2UzMDZQRkxyZkRCaDhob2pST3RRRVgzSTMwSmNUMXlxenhXOVlMaGwxU2hlVVg1bUF3?oc=5",
-     "source": "중앙일보",
-     "lang": "ko",
-     "kind": "article",
-     "published": "2026-12-04T00:12+09:00",
-     "preview": "",
-     "also": []
-    },
-    {
-     "id": "ab6ddced0668",
-     "title": "​신임​ 금융위 사무처장에 전요섭 금융정책국장… 8·13 부동산 금융 대책 지휘",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2bEY3UTc3WU5vR1otRnI1ZnJnOUttazZuR3lPUEJUUnFkc2xDY2N2ZGttVDNhMUdVQU9WSkZFYV9pNVVodndVcVFBSXpzTDdTczM5OXRWa3ZaN2xKOGFtX2Q1ZVhwUUZCaGNoMi1R0gFzQVVfeXFMT29TTmswNVJpUUxLRHRmOGZabWd3TEZDNGdGVV81dGdOTW5wQi1ucTNzTkpoNW1FOVhBX240a3NWLVpGVk53WHpQdGFldWV0eFp1ME9SNTYzdHRSSGtYVUpkRUhHUFRacTVRanlaZmNtNzh2Zw?oc=5",
-     "source": "한국일보",
-     "lang": "ko",
-     "kind": "article",
-     "published": "2026-12-03T19:45+09:00",
-     "preview": "",
-     "also": []
-    },
-    {
-     "id": "2d7d8350cc8c",
-     "title": "구미 지역주택조합 자금 120억 빼돌린 조합장 등 7명 기소",
-     "link": "https://www.yna.co.kr/view/AKR20261203189900053",
-     "source": "연합뉴스",
-     "lang": "ko",
-     "kind": "article",
-     "published": "2026-12-03T19:19+09:00",
-     "preview": "(김천=연합뉴스) 한무선 기자 = 대구지방공소청 김천지청 형사1부는 지역주택조합 개발사업 중 조합원 분담금을 빼돌린 혐의(특경법상 배임 등)로 ...",
-     "also": []
-    },
-    {
-     "id": "a611c253deb4",
-     "title": "금천구, 독산동 공군부대 부지와 시흥동 정비사업 기대",
-     "link": "https://www.hankyung.com/article/202612025721i",
+     "id": "2334cead3bd1",
+     "title": "춘천~원주, 청주공항~김천…지방 철도에 54조",
+     "link": "https://www.hankyung.com/article/2026120405401",
      "source": "한국경제",
      "lang": "ko",
      "kind": "article",
-     "published": "2026-12-03T18:00+09:00",
+     "published": "2026-12-04T18:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "018fce8052b3",
+     "title": "디에이치 반포124 분양가 평당 9천768만원…분상제 역대 최고",
+     "link": "https://www.yna.co.kr/view/AKR20261204152700003",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-04T17:30+09:00",
+     "preview": "(세종=연합뉴스) 오진송 기자 = 서울 서초구 반포주공1단지 1·2·4주구를 재건축하는 '디에이치 반포124'의 일반분양가가 3.3㎡당 9천76...",
+     "also": [
+      {
+       "source": "머니투데이",
+       "title": "'디에이치 반포124' 평당 분양가 9768만원…분상제 역대 최고",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94cGpHVy1IU3B4SE94cThOR0R1aV9paTN1OTB5Q1lKN2huaXlKRUhQampEdVY5d29lYy1tUW9FdG5qUzJwZmFGaUtDX3I1OXFVdWZqRTV0NXRTYWFpOXVIaWtYekJ6eU8xUkRjR2ZjRdIBb0FVX3lxTE94cGpHVy1IU3B4SE94cThOR0R1aV9paTN1OTB5Q1lKN2huaXlKRUhQampEdVY5d29lYy1tUW9FdG5qUzJwZmFGaUtDX3I1OXFVdWZqRTV0NXRTYWFpOXVIaWtYekJ6eU8xUkRjR2ZjRQ?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "44965572e463",
+     "title": "한양사이버대, 한국부동산마케팅협회와 산업체 위탁교육 협약 체결",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyU2lTVEdBY3RrekdBTmFrWmpoZjVKaXg2eHdFRWlnUWxqNDhfMElPSVBzOHdraTVrVnM5ZUpqTF9BN2VvLWNwZDhnN2NXWmFBY1ZCSmhDZkJUdG43ODhaekJudnFMeEtBU1JNVEFB0gFzQVVfeXFMT1RlV2JpYnVjMnJKRHVLMXB3WlRsVDVrU0M2cFptcDR1NUY2Z0QzZmZiQ28zdFJzeGM5bFdudlllSlJiemNMXzlYUnNSNmhkNTJsRFZGZ1hTSmE2OVJnaWNqYzVzQjlIdDJpVENsTFFhcVNqNA?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-04T16:08+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "191786ebd91a",
+     "title": "11월 선박 수주 주춤…韓 조선은 누계 수주 26% ↑",
+     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03348886645675240",
+     "source": "이데일리",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-04T15:34+09:00",
+     "preview": "올해 들어 전세계 선박 발주가 지난해보다 60% 가까이 늘어난 가운데 한국 조선업계도 한국 조선업계는 전년 동기보다 26%나 늘어난 누적 수주 실적을 내고 있다. 신조선가가 5년 전보다 20% 이상 높은 수준을 유지하며 일감과 수익성을 함께 챙기는 흐름이 이어지고 있다.4일 영국의 조선…",
+     "also": []
+    },
+    {
+     "id": "56e5f44ce029",
+     "title": "현대건설, 5.5조 압구정3구역 재건축 계약…단일 정비사업 역대 최대",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JY3Y4U2hmOXZNNUZKREJUeXdRZTdDLVNZeFg4OGdMWnl6VTNqSzFuVDZCZW5BRGQ4X3BXQ2trczN6bldRT25lQWxvNW1mTHZxTURtbzVZcU96UlNLYTBXYjFHdm1ubVAtcXdBa2ZJVdIBb0FVX3lxTE9JY3Y4U2hmOXZNNUZKREJUeXdRZTdDLVNZeFg4OGdMWnl6VTNqSzFuVDZCZW5BRGQ4X3BXQ2trczN6bldRT25lQWxvNW1mTHZxTURtbzVZcU96UlNLYTBXYjFHdm1ubVAtcXdBa2ZJVQ?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-04T15:14+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "3bc63678d7d0",
+     "title": "부동산 세제개편, 위기이자 기회?...청년층부터 중장년·은퇴층까지 맞춤 전략 [몇층이세요]",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91ajJmWThPbXVNa2N4eFJUSXJ3R1ltRklFY3hudVFEQXphNGFxNUNycGpONDJYWjB4UzlhQkNwMi16SHY0R2dlMncyclduUzVvS2FNdXpEX3hxV0Q5S2wwcWE0R1BzWVp4MTJIMG5DZ1hRVjEyRnc?oc=5",
+     "source": "YTN",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-04T15:01+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "d8e95d09b751",
+     "title": "12/4 서울 집값 1년 10개월 만에 하락 | 뉴스레터",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGZVB6TlZ6SW1aMlVmZXVVVHhmNTJyWGN5Q2hKQWZaXzlld2JteU0yQ2V4bFNHdFBlWXdRR1lfRThrSTFkTFZDamdMcVI3X3o5MHAxeEZzeEVaMUo0M1pXSDR0Smw1dms?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-04T09:22+09:00",
      "preview": "",
      "also": []
     }
@@ -101,63 +107,60 @@
    "title": "주식",
    "items": [
     {
-     "id": "e4e0d7dbeff0",
-     "title": "Anthropic rises 8%, closing above $111.50 debut price",
-     "link": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-     "source": "CNBC",
+     "id": "051976fd5137",
+     "title": "Nasdaq futures drop as OpenAI report sparks fresh doubts over AI returns",
+     "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
+     "source": "Investing.com",
      "lang": "en",
      "kind": "article",
-     "published": "2026-12-04T06:40+09:00",
-     "preview": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
+     "published": "2026-12-04T19:52+09:00",
+     "preview": "",
      "also": [],
-     "title_ko": "앤트로픽, 8% 상승하며 상장가 111.50달러를 웃도는 수준으로 장 마감",
-     "preview_ko": "이 회사는 11월에 사상 최대 규모의 IPO를 완료했지만, 주식 거래는 변동성이 큰 출발을 보였습니다."
+     "title_ko": "OpenAI 보고서가 AI 수익에 대한 새로운 의구심을 불러일으키면서 나스닥 선물 하락"
     },
     {
-     "id": "00880023fd79",
-     "title": "Anthropic shares reach a new high as cybersecurity fears spike",
-     "link": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
-     "source": "MarketWatch",
+     "id": "3c9cb66f6437",
+     "title": "ULTA Beauty stock price target raised to $640 from $500 by B.Riley",
+     "link": "https://www.investing.com/news/analyst-ratings/ulta-beauty-stock-price-target-raised-to-640-from-500-by-briley-93CH-5066859",
+     "source": "Investing.com",
      "lang": "en",
      "kind": "article",
-     "published": "2026-12-04T06:39+09:00",
-     "preview": "Anthropic has called cybersecurity “one of our most important near-term opportunities.”",
+     "published": "2026-12-04T19:52+09:00",
+     "preview": "",
      "also": [],
-     "title_ko": "사이버 보안에 대한 우려가 고조되면서 Anthropic의 주가가 사상 최고치를 경신했습니다.",
-     "preview_ko": "Anthropic은 사이버 보안을 \"가장 중요한 단기 기회 중 하나\"라고 칭했습니다."
+     "title_ko": "B.Riley, ULTA Beauty 주가 목표치를 $500에서 $640으로 상향 조정"
     },
     {
-     "id": "70f5f89e547a",
-     "title": "Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector",
-     "link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
-     "source": "MarketWatch",
-     "lang": "en",
-     "kind": "article",
-     "published": "2026-12-04T06:33+09:00",
-     "preview": "A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.",
-     "also": [],
-     "title_ko": "Micron의 주식은 이제 '매수' 대상 — Goldman Sachs의 반도체 부문에 대한 새로운 전망",
-     "preview_ko": "골드만삭스의 한 애널리스트는 마이크론의 주가가 부당하게 하락했다고 생각하지만, 시게이트의 주가에 대해서는 좀 더 신중한 입장을 취하고 있습니다."
-    },
-    {
-     "id": "229eef35729a",
-     "title": "AI 보안 충격에도 나스닥 소폭 상승…마이크론·AMD 급등[월가 업&다운]",
-     "link": "https://www.hankyung.com/article/202612048627i",
+     "id": "3af9238a4540",
+     "title": "日키옥시아, 18조원 자사주 매입…美 ADS 상장도 추진",
+     "link": "https://www.hankyung.com/article/202612040733i",
      "source": "한국경제",
      "lang": "ko",
      "kind": "article",
-     "published": "2026-12-04T06:20+09:00",
+     "published": "2026-12-04T18:55+09:00",
      "preview": "",
      "also": []
     },
     {
-     "id": "ac1fe71d9143",
-     "title": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법",
-     "link": "https://www.hankyung.com/article/2026120384817",
+     "id": "9b95a5d85948",
+     "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+     "link": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+     "source": "CNBC",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-04T18:07+09:00",
+     "preview": "London's FTSE 100 has outpaced the Nasdaq-100 as investors look for a defense against market volatility.",
+     "also": [],
+     "title_ko": "AI에 대한 불안감이 올해 이 '빅토리아 시대' 시장에 미국 주식 대비 우위를 제공하고 있습니다."
+    },
+    {
+     "id": "6490d221b37e",
+     "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
+     "link": "https://www.hankyung.com/article/2026120405841",
      "source": "한국경제",
      "lang": "ko",
      "kind": "article",
-     "published": "2026-12-03T21:14+09:00",
+     "published": "2026-12-04T17:43+09:00",
      "preview": "",
      "also": []
     }
@@ -168,67 +171,60 @@
    "title": "AI 툴",
    "items": [
     {
-     "id": "6749498c72ac",
-     "title": "Redmond WA Police secretly implemented AI mass surveillance",
-     "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+     "id": "8a932c0e64dc",
+     "title": "An OS with no threads: The Actor Model",
+     "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
      "source": "Hacker News",
      "lang": "en",
      "kind": "article",
-     "published": "2026-12-04T05:58+09:00",
+     "published": "2026-12-04T18:34+09:00",
      "preview": "",
      "also": [],
-     "title_ko": "워싱턴주 레드먼드 경찰이 비밀리에 AI 대량 감시를 시행했습니다."
+     "title_ko": "스레드가 없는 OS: 액터 모델"
     },
     {
-     "id": "73df32e1d004",
-     "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-     "source": "The Verge AI",
+     "id": "326ba98999c0",
+     "title": "Propello",
+     "link": "https://www.producthunt.com/products/propello-2",
+     "source": "Product Hunt",
      "lang": "en",
      "kind": "article",
-     "published": "2026-12-04T05:36+09:00",
-     "preview": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌gui…",
-     "also": [],
-     "title_ko": "Anthropic, OpenAI 및 기타 기업들이 고급 암호화로의 긴급한 업그레이드를 추진하고 있습니다.",
-     "preview_ko": "미국의 주요 빅테크 기업 연합이 각 조직에 자사 시스템 전반에 걸쳐 고급 암호화 표준을 신속하게 도입할 것을 촉구하며 미국 정부의 지침을 지지하고 있습니다."
+     "published": "2026-12-04T16:39+09:00",
+     "preview": "Build with Claude, Codex or Gemini. Launch apps for $8/mo. Discussion | Link",
+     "also": []
     },
     {
-     "id": "7f7949af0e25",
-     "title": "The most important indicator in AI hasn’t turned red yet",
-     "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+     "id": "8b6fa013cae6",
+     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
      "source": "TechCrunch AI",
      "lang": "en",
      "kind": "article",
-     "published": "2026-12-04T04:59+09:00",
-     "preview": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-     "also": [],
-     "title_ko": "AI에서 가장 중요한 지표가 아직 빨간색으로 변하지 않았습니다.",
-     "preview_ko": "컴퓨팅 시장이 엔비디아의 상황을 평가하는 동안, 면밀히 주시되는 GPU 대여 가격은 안정세를 유지하고 있습니다."
+     "published": "2026-12-04T09:35+09:00",
+     "preview": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affai…",
+     "also": []
     },
     {
-     "id": "cc1f9018dde7",
-     "title": "Introducing mid-conversation instructions in the Gemini API",
-     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-     "source": "Google AI",
-     "lang": "en",
-     "kind": "article",
-     "published": "2026-12-04T03:00+09:00",
-     "preview": "Mid-conversation instruction and tool changes preview",
-     "also": [],
-     "title_ko": "Gemini API에 대화 중간 지침 도입",
-     "preview_ko": "대화 중간 지침 및 도구 변경 사항 미리 보기"
-    },
-    {
-     "id": "c794660dc50f",
-     "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-     "link": "https://huggingface.co/blog/allenai/molmo3",
+     "id": "dbb2285f26a4",
+     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "link": "https://huggingface.co/blog/qwen4",
      "source": "Hugging Face",
      "lang": "en",
      "kind": "article",
-     "published": "2026-12-04T00:55+09:00",
+     "published": "2026-12-04T09:00+09:00",
      "preview": "",
-     "also": [],
-     "title_ko": "Molmo 3: 개방형 비전-언어 모델에 3D 이해 및 기반 제공"
+     "also": []
+    },
+    {
+     "id": "a9a9d5e638d8",
+     "title": "Silicon Valley, is this your king?",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-04T08:34+09:00",
+     "preview": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do with…",
+     "also": []
     }
    ]
   },
@@ -237,25 +233,47 @@
    "title": "트렌드",
    "items": [
     {
-     "id": "b83b4e7a96af",
-     "title": "사별 후 홀로 세 딸을 키워낸 엄마가 그림 속에 숨겨둔 '진짜 속마음' #엄마 #가족 #심리",
-     "link": "https://www.youtube.com/watch?v=J7hzP4ORs2w",
-     "source": "YouTube · 세바시 강연 (지식)",
-     "lang": "ko",
-     "kind": "video",
-     "published": "2026-12-04T05:00+09:00",
-     "preview": "\"이건 나예요\" 막내딸까지 시집보낸 엄마의 그림 한 장을 보고 화가가 말을 잃은 사연 | 박성은 시각예술가 | 가족 마음 심리 | 세바시 2171회 ✻ 이 강연은 서울특별시, 서울특별시평생교육진흥원과 함께합니다. 매일 하루를 새롭게 이어가는 힘, 세바시",
-     "also": []
-    },
-    {
-     "id": "b5141671acba",
-     "title": "워런 버핏을 두 번 인터뷰한 기자가 20년이 지나도 잊지 못하는 것 (워런 버핏 연구소장)",
-     "link": "https://www.youtube.com/watch?v=AHFol-6Q6EI",
+     "id": "6ce93fa91de2",
+     "title": "“삼전닉스만 보면 놓칩니다\" 내년 AI 시장에서 진짜 돈 버는 기업ㅣ지식인초대석 EP.194 (강정수 박사)",
+     "link": "https://www.youtube.com/watch?v=acEpQxqp484",
      "source": "YouTube · 지식인사이드 (지식)",
      "lang": "ko",
      "kind": "video",
-     "published": "2026-12-03T22:11+09:00",
-     "preview": "오늘은 이민주 소장 님을 모시고 세계 최고의 투자자 워런 버핏을 직접 두 번이나 인터뷰하며 깨달은 가치 투자의 본질과, 평생 부자로 살아남기 위해 반드시 갖춰야 할 '태도'에 대해 들어봤습니다. 영상이 유익 했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #지식인사이드 #…",
+     "published": "2026-12-04T19:00+09:00",
+     "preview": "오늘은 강정수 박사님을 모시고 AI 산업의 돈의 흐름과 앞으로 AI가 바꿀 경제의 판도에 대해 들어봤습니다. 영상이 유익했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #지식인초대석 #지식인사이드 #강정수 #AI머니전쟁 #AI #AI주식 #빅테크 #반도체 #삼성전자 #SK…",
+     "also": []
+    },
+    {
+     "id": "5486d6082d31",
+     "title": "동료에게 책상을 선물한 이유 | 폴인×데스커",
+     "link": "https://www.youtube.com/watch?v=UDyNDZMLSJk",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-04T18:00+09:00",
+     "preview": "“저는 주변 사람들이 다 잘됐으면 좋겠어요. 저만큼, 혹은 저보다 훨씬.” 동료가 일하는 자리를 응원한다는 건 어떤 마음일까요? 사장님보다 더 눈치가 보이는 후배, 자신의 입사를 반대했던 동료. 이들에게 책상을 선물한 데는 이유가 있어요. 하루 중 가장 오래 머무는 곳이 책상이니까요.…",
+     "also": []
+    },
+    {
+     "id": "0c8d3f5bf6a2",
+     "title": "\"누구를 만나든 첫만남에 ‘이 말’부터 하세요\" 10배는 품격 높이는 이 대화법 ㅣ Ep. 책과사람 212 (김선영 작가)",
+     "link": "https://www.youtube.com/watch?v=ZR1z5XPK3fA",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-04T18:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 김선영 작가님과 어휘력에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. 📖 일상의 언어를 더 정확하고 깊이 있게, 아름답게 쓰는 법을 오랫동안 고민해 온 김선영 작가…",
+     "also": []
+    },
+    {
+     "id": "d1efb972dab7",
+     "title": "배를 잃은 선장에게 김앤장이 연락한 이유, 실패를 무기로 바꾼 나만의 방법 | 김인현 고려대학교 명예교수 | 실패 성공 법 바다 | 세바시 2173회",
+     "link": "https://www.youtube.com/watch?v=k2M85SRIuVk",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-04T18:00+09:00",
+     "preview": "🚢실수 하나로 모든 게 끝난 것 같았던 순간, 있으셨나요? 너무 부끄러워서 차라리 사라지고 싶었던 날이요. 서른두 살에 배를 잃은 선장 김인현은 가라앉는 배의 뱃전 위에서 1분 넘게 발을 떼지 못했습니다. 그 1분 동안 그가 스스로에게 던진 질문은 무엇이었을까요? 그 선택이 바꿔 놓은…",
      "also": []
     },
     {
@@ -278,17 +296,6 @@
      "kind": "video",
      "published": "2026-12-03T18:00+09:00",
      "preview": "“AI는 갈수록 좋아지고 있죠. 하지만 데이터로 나타나지 않는 변화를 확인하고 사업 방향을 바꾸는 책임까지 AI에게 의존해서는 안된다는 겁니다. 그렇게되면 AI 모델의 품질이 우리 회사의 경쟁력을 결정하거든요. 경쟁사가 더 비싼 AI 모델을 쓰면 우리의 경쟁력은 사라지는 것이죠.” 사람…",
-     "also": []
-    },
-    {
-     "id": "138ccc350c00",
-     "title": "유독 한국사람들이 자주 쓰는 생활 속 최악의 발암물질 ㅣ Ep. 책과사람 211 (이광렬 화학자 2부)",
-     "link": "https://www.youtube.com/watch?v=7NhDYvsuk_Q",
-     "source": "YouTube · 책과삶 (지식)",
-     "lang": "ko",
-     "kind": "video",
-     "published": "2026-12-03T18:00+09:00",
-     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 이광렬 화학자님과 나이들수록 어떻게 살아야 하는지에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. 📖이광렬 교수님의 '가족과학관 : 건강' * 예스24: * 알라딘:…",
      "also": []
     },
     {
@@ -333,17 +340,6 @@
      "kind": "video",
      "published": "2026-11-28T09:00+09:00",
      "preview": "올해 12월 넷플릭스에서 드라마 오만과 편견이 나오는데요! 드라마를 기다리며 원작 소설을 다시 꺼내 읽어보았습니다 ㅎㅎ 까칠한 남주 X 당찬 여주 조합은 언제 시작되었을까요? *이 영상은 앳킨슨1799의 유료광고가 포함되어 있습니다 채널에 가입하여 혜택을 누려보세요. 배우는 즐거움이 있…",
-     "also": []
-    },
-    {
-     "id": "5bae3ef6ae53",
-     "title": "“보험 상품 얘기는 아예 안 해요” 안전가옥의 브랜딩 전략",
-     "link": "https://www.youtube.com/watch?v=r6YAlkyw734",
-     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
-     "lang": "ko",
-     "kind": "video",
-     "published": "2026-11-27T18:00+09:00",
-     "preview": "",
      "also": []
     }
    ]
