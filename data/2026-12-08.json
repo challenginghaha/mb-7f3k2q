@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08T16:49+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "87c136da862a",
+     "title": "“우리도 호텔처럼” vs “관리비 너무 부담”…팽팽히 맞서던 입주민들, 규제에 ‘술렁’",
+     "link": "https://www.mk.co.kr/news/realestate/12228982",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-08T16:39+09:00",
+     "preview": "“입주민들이 자체적으로 비용을 내고 호텔식 주거 문화를 누리겠다는데 사유지 내 시설까지 정부가 일일이 통제하는 건 과도한 재산권 침해입니다.” “수영장 한 번 가본 적도 없는데 매..",
+     "also": []
+    },
+    {
+     "id": "d6186038e788",
+     "title": "신동아건설, 창립 49주년 맞아 '사랑의 연탄 나눔' 봉사",
+     "link": "https://www.hankyung.com/article/202612087121i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-08T16:28+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "8fa28de9db48",
+     "title": "원/달러 환율 5.8원 오른 1,320.2원…미국 FOMC 경계감",
+     "link": "https://www.yna.co.kr/view/AKR20261208144400002",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-08T16:25+09:00",
+     "preview": "(서울=연합뉴스) 김지연 기자 = 원/달러 환율은 8일 미국 기준금리를 결정하는 연방공개시장위원회(FOMC) 회의를 앞두고 위험회피 심리가 커지...",
+     "also": []
+    },
+    {
+     "id": "542e28b2a6ea",
+     "title": "아파트·오피스텔 물려받은 10명 중 7명은 50대 이상 고령층",
+     "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/08/WZ7QSH3AVVET5JNJMJA4V7EVWE/",
+     "source": "조선비즈",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-08T16:18+09:00",
+     "preview": "지난달 전국에서 집합건물(아파트·오피스텔·빌라 등)을 상속받아 소유권이전등기를 신청한 상속인 10명 중 7명이 50대 이상인 것으로 나타났다. 고령화가 진행되면서 부동산 상속인의 연령대도 높아지고 있는 것으로 분석된다. 8일 부동산 정보 제공 앱 ‘집품’을 운영하는 넥스트그라운드가 대법…",
+     "also": []
+    },
+    {
+     "id": "318ad225e340",
+     "title": "고금리에 분양전망 꺾였지만 집값 상승 전망은 '불변'",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BcTdieGdqc09CV1h5Ylg4RFRvYjdraDJzSFlidUhnVm1VNzluQzk5RDE4TFdCcnA3WEJoc010elByVFdzY3QzSk9wa0FGOTUwbU1vUndZS19jaGpkMUFheVFIWV8xbk1CU3fSAW9BVV95cUxQM1dMa2ZrM19janl6ZTdLNENNSnZiRTRvVjdsVkFPWmh5MmZWbWF1M3BGcngzdzZVRWVjQmUxSjBjNXl6b0xnX0tEX1VBTXJIRm5PTHhpbjgwVlB4ZWRHRnVQcjhxZFJRbFRHcUFTOEE?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-08T15:41+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "e023fa6b9a60",
+     "title": "대출금리 상승에 전국 분양시장 전망 '꽁꽁'… 수도권 지수 19p 급락",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oUkNSTzJKajBZX0tXTlNSUjA1MHYxZ0Q3WHVPdUNFYktDVjhDTHRjT2N6bV96WnFfZTNWTnlCMzJRejR2Y0hmVUwwc0RaSXlVT2xyX2k1dnk1VWVwVEtXNVpubC1IdG9CTXFybExSQVdfSzDSAXNBVV95cUxOaFJDUk8ySmowWV9LV05TUlIwNTB2MWdEN1h1T3VDRWJLQ1Y4Q0x0Y09jem1felpxX2UzVk55QjMyUXo0dmNIZlVMMHNEWkl5VU9scl9pNXZ5NVVlcFRLVzVabmwtSHRvQk1xcmxMUkFXX0sw?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-08T14:50+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "10c9c11914ec",
+     "title": "등교 안 한 9세 아들…제주 아파트서 일가족 3명 숨진 채 발견",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RUU41THlTVHJVR25rNzZPZ29jbmRqSnZIT1cxSy05X1d2cFhEdFd6RE1PZjgxOVR4Wk4tQm9KUk5kQV9TSW9xUVY5a0dlUkZKUW1Iejl3?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-08T14:27+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "f64c4d24d67c",
+     "title": "'내 집 있는 남자' 위력 이 정도 일 줄은…3년 후 출산 두 배",
+     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02761766645676552",
+     "source": "이데일리",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-08T12:00+09:00",
+     "preview": "소득과 주거, 일자리 등 경제·사회적 여건에 따라 청년들의 혼인·출산에 차이가 나타났다. 특히 남성은 소득이 평균보다 높거나 주택을 소유한 집단의 출산 이행 비율이 각각 그렇지 않은 집단의 두 배를 웃도는 등 여성보다 경제적 여건에 따른 격차가 컸다.사진=이데일리DB국가데이터처가 8일…",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "4fbac6066698",
+     "title": "Barclays cuts ADM stock price target to $80 on flat 2027 outlook",
+     "link": "https://www.investing.com/news/analyst-ratings/barclays-cuts-adm-stock-price-target-to-80-on-flat-2027-outlook-93CH-5072708",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-08T16:33+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "Barclays, 2027년 전망이 정체될 것으로 예상됨에 따라 ADM 주가 목표치를 80달러로 하향 조정"
+    },
+    {
+     "id": "7c090a10fd94",
+     "title": "Barclays cuts Smithfield Foods stock rating on pork market weakness",
+     "link": "https://www.investing.com/news/analyst-ratings/barclays-cuts-smithfield-foods-stock-rating-on-pork-market-weakness-93CH-5072689",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-08T16:27+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "바클레이즈, 돼지고기 시장 부진으로 스미스필드 푸즈 주식 등급 하향 조정"
+    },
+    {
+     "id": "a52d65b66691",
+     "title": "\"이제 남은 날은 5일 뿐\"…코스피 상승에도 웃지 못하는 이유",
+     "link": "https://www.hankyung.com/article/202612086929i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-08T16:26+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "28da25f48f07",
+     "title": "Treasury yields little changed ahead of Fed’s December meeting",
+     "link": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
+     "source": "CNBC",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-08T16:17+09:00",
+     "preview": "Yields on U.S. Treasurys were little changed on Tuesday.",
+     "also": [],
+     "title_ko": "연준의 12월 회의를 앞두고 국채 수익률은 거의 변동이 없었습니다.",
+     "preview_ko": "미국 국채 수익률은 화요일에 거의 변동이 없었다."
+    },
+    {
+     "id": "a2940a7ad899",
+     "title": "\"산타는 저점에서 출발한다…코스피 내년초 랠리 가능성\"",
+     "link": "https://www.hankyung.com/article/2026120858841",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-08T16:01+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "aef20cff86f6",
+     "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+     "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-08T16:00+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "Zeit AI(YC S24)에서 제품 엔지니어를 채용하고 있습니다(런던)."
+    },
+    {
+     "id": "58b934a41ffd",
+     "title": "Post-quantum SSH on the Hub",
+     "link": "https://huggingface.co/blog/ssh-post-quantum",
+     "source": "Hugging Face",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-08T09:00+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "허브의 양자 내성 SSH"
+    },
+    {
+     "id": "a941d232ddf2",
+     "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+     "link": "https://simonwillison.net/2026/Dec/7/llm/",
+     "source": "Simon Willison",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-08T08:57+09:00",
+     "preview": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series…",
+     "also": [],
+     "title_ko": "추론, OpenAI 엔드포인트, Datasette과의 통합을 갖춘 LLM CLI 도구(Datasette Advent Day 7)",
+     "preview_ko": "추론, OpenAI 엔드포인트, Datasette과의 통합을 갖춘 LLM CLI 도구(Datasette 어드벤트 데이 7) 어드벤트 캘린더 시리즈의 범위를 확장했습니다…"
+    },
+    {
+     "id": "b9c85b8a1882",
+     "title": "Instinct and DoorDash team up for agent-led deliveries",
+     "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-08T08:21+09:00",
+     "preview": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+     "also": [],
+     "title_ko": "Instinct와 DoorDash가 협력하여 상담원 주도 배달 서비스 제공",
+     "preview_ko": "AI가 대신 부리토를 주문해 주기를 원하시나요? Instinct와 DoorDash의 새로운 파트너십은 음식 배달에 새로운 수준의 자동화를 가져올 것으로 예상됩니다."
+    },
+    {
+     "id": "3f1b15fb070a",
+     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-08T05:41+09:00",
+     "preview": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an anno…",
+     "also": [],
+     "title_ko": "Nvidia, Microsoft, OpenAI가 AI 에이전트 연결을 위해 협력",
+     "preview_ko": "Bloomberg의 이전 보도에 따르면, OpenAI, Nvidia, Microsoft, Notion이 플랫폼 간 AI 에이전트를 연결하는 것을 목표로 하는 새로운 이니셔티브를 지원하고 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "7e4772d5588d",
+     "title": "늦게 글을 배운어머니가 본 세상 | 김유주푸른어머니학교 상근활동가 | 어머니 학교 시선 | 세바시 2155회",
+     "link": "https://www.youtube.com/watch?v=uepS4G8hkgY",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-08T11:56+09:00",
+     "preview": "강연 소개 : 스물네 살, 안정된 교사의 길 대신 여든 살 중학생들을 만나러 매일 학교로 갑니다. 글자를 가르치러 간 교실에서 제 인생의 궤도를 완전히 뒤흔든 놀라운 순간들을 마주했기 때문입니다. 가슴 아픈 상처를 품고도 매일 환하게 웃는 어머니들에게 도대체 무슨 사연이 있었던 걸까요?…",
+     "also": []
+    },
+    {
+     "id": "54ea32125386",
+     "title": "인생 꼬이기 직전 나타나는 신호",
+     "link": "https://www.youtube.com/watch?v=pTd_8tcY5KM",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-07T20:28+09:00",
+     "preview": "인생 꼬이기 직전 나타나는 신호",
+     "also": []
+    },
+    {
+     "id": "0eb5e5a9049e",
+     "title": "연령대별 인생격차 확 벌어지는 결정적 순간ㅣ지식인 클래스 EP.42 (김현우 소장 1부)",
+     "link": "https://www.youtube.com/watch?v=EW2olfgjrQM",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-07T19:25+09:00",
+     "preview": "오늘은 김현우 소장님을 모시고 돈이 모이지 않는 소비 습관부터 자산을 꾸준히 불려나가는 재테크 방법까지 알아봤습니다. 영상이 유익했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #김현우 #지식인사이드 #지식인클래스 #재테크 #소비습관 #자산관리 #돈모으는법 #노후준비 #S…",
+     "also": []
+    },
+    {
+     "id": "997283365d72",
+     "title": "전문성만으론 안된다. AI시대 증폭인간의 조건은? (이건복 마이크로소프트 상무)",
+     "link": "https://www.youtube.com/watch?v=Vfc4SLUmhqE",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-07T18:00+09:00",
+     "preview": "AI 시대에 살아남을 인간의 역할을 무엇일까요? 이건복 마이크로소프트 상무는 고객을 직접 마주하는 일이 더 중요해질 거라고 이야기합니다. 바로 영업입니다. 고객이 무엇때문에 힘든지 공감하고 문제를 풀 해결책을 내놓을 수 있어야 한다는 것이죠. 편집 : 정지원 PD 촬영 : 강기훈 PD…",
+     "also": []
+    },
+    {
+     "id": "ec0ce8e332c7",
+     "title": "이름 까먹는 게 아니라 '이것' 기억 못하면 치매 의심해야 됩니다ㅣEp. 책과사람 215 (이승훈 교수 2부)",
+     "link": "https://www.youtube.com/watch?v=LR-3lY_LdM4",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-07T18:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 이승훈 교수님과 치매에 걸리는 최악의 습관에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. 📖 이승훈 교수님이 감수하신 책, ‘당독뇌’ - 교보문고 - 예스24 -…",
+     "also": []
+    },
+    {
+     "id": "8e8e4c707808",
+     "title": "사장님보다 후배 눈치 보는 부장님 | 폴인×데스커 EP.1 민음사TV 조아란·성연주",
+     "link": "https://www.youtube.com/watch?v=myNEXtvY_bI",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-07T18:00+09:00",
+     "preview": "*데스커(DESKER)의 제작 지원을 받은 콘텐츠입니다. “회사에서 제가 눈치 보는 유일한 사람이 연주거든요. 사장님보다 더요.” 민음사에서 12년을 함께한 조아란 콘텐츠 기획부장과 성연주 콘텐츠 기획차장을 만났습니다. “그럴 수 있지”라는 선배와 “아니요, 그럴 수 없어요”라는 후배.…",
+     "also": []
+    },
+    {
+     "id": "140b6afe201a",
+     "title": "💸대환장의 2026년 주식시장, 꼭 배우고 기억해야 할 투자 교훈과 전략들",
+     "link": "https://www.youtube.com/watch?v=8og6JjrR01A",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-06T12:00+09:00",
+     "preview": "2026년 주식시장을 분석하면서 현명한 투자를 위해 꼭 배우고 기억해야할 점들을 정리해봅니다. 0:00 인트로 0:51 어지러웠던 주식시장 4:41 다시 잡는 장기투자 마인드 8:17 5가지 투자 전략 16:42 국장 투자에 대한 고민 21:13 데이터로 보는 2026 24:41 클로징…",
+     "also": []
+    },
+    {
+     "id": "a8752c3bdd96",
+     "title": "중국 초코파이엔 '정'이 없다",
+     "link": "https://www.youtube.com/watch?v=IYKGq_4UceM",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-06T11:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "b2acd10b181e",
+     "title": "AI랑 바람피우는 시대? AI시대의 연애와 결혼 | BBB @CuriousBrainLab",
+     "link": "https://www.youtube.com/watch?v=mGejPGMeMng",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-05T09:00+09:00",
+     "preview": "오늘은 뇌과학자 장동선 박사님과 함께 AI시대 연애 얘기해 봤습니다 AI가 지금의 연애 형태를 바꾸고 결혼의 방식을 바꾸게 될까요? 궁그미 여러분은 어떻게 생각하세요? 채널에 가입하여 혜택을 누려보세요. 배우는 즐거움이 있는 본격 취미 탐구 라이프 채널! 조승연의 탐구생활 🕵🏻‍♂️ 조…",
+     "also": []
+    },
+    {
+     "id": "88b354e92488",
+     "title": "조리 있게 말하는 3가지 공식 (즉각 해결)",
+     "link": "https://www.youtube.com/watch?v=CWPnfhIst5w",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-04T22:00+09:00",
+     "preview": "두서없이 말하시는 분들, 3가지 공식만 기억하세요! 📖 신간 《지적인 대화력》 어디서나 통하는 다섯 가지 말의 법칙 11월 29일(일) 예약 판매 시작 ▶ 예약 판매 링크: (링크) - 교보문고: - 카카오톡 선물하기: - 예스24: - 알라딘: 🔴 11월 29일(일) 8시 출간 기념…",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
