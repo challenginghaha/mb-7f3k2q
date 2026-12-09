@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-09T15:57+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "2e0dcbfd2d84",
+     "title": "알박기 대금 숨기고, 골목길은 쪼개 팔고...부동산 불법 탈세자 세무조사 착수",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sQ3VxSkE2c3J2aU43MjM3ajlrNU5JNi1Zb3VzX2kyTmZjdWJzQkZHSnpUY29lYzIzdWRocTBRMkNfM0txX3cxUHZDc3F2b2YyYTFJMHpn?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-09T15:52+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "f6fd5e563f10",
+     "title": "\"아빠 집 물려받으니 어느덧 60대\"…부동산 상속도 늙어간다",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PQ0VEdm44NlZmTV9DUmN1U3JFdmN5Q3c2MG9ONmY0UFFoTDNSLUxzWjRqSG5IVk5NNUkyNzFvUTRBcG5iaHFVRUdkVVZWaXhwR1YxZTAxSHJkaHlkakFKdmR5NjU4VHdGVFHSAW9BVV95cUxNSm9OSFg4dm84cUxLZ0E2bWpBbjBOTXhWN3prYjYxQnVBdG9ZSGJ2eFNhSjZRWDZxWUNnRjQzV3A0MVBDa0U5ZVNJMTZTRjlWdUxvMlpPMWtIaTVpT1h6cV9Ick04Q3FJUDdHd2dVNm8?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-09T15:47+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "4ad6ba644dec",
+     "title": "조작기소 특검, 서울역 인근에 사무실 마련",
+     "link": "https://biz.chosun.com/topics/law_firm/2026/12/09/XO6WL3KDBZFDHMMZATWMWAXBMM/",
+     "source": "조선비즈",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-09T15:30+09:00",
+     "preview": "이임성 조작기소 특검팀이 서울역 인근에 사무실을 마련했다. 수사 준비 기간이 끝나는 20일 입주할 예정이다. 조작기소 특검팀은 9일 서울 중구 그레이츠숭례 빌딩 7~9층 3개 층을 특검 사무실로 사용하기로 했다고 밝혔다. 이날 임대차 계약을 체결했다고 한다. 입주 예정일은 이달 20일이…",
+     "also": []
+    },
+    {
+     "id": "653754658c1d",
+     "title": "[충북소식] LH, 제천서부 공공임대주택 42가구 모집",
+     "link": "https://www.yna.co.kr/view/AKR20261209128000064",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-09T15:22+09:00",
+     "preview": "(청주=연합뉴스) LH 충북지역본부는 제천시 의병대로10길에 짓는 제천서부 통합공공임대주택 42가구 입주자를 모집한다고 9일 밝혔다.",
+     "also": []
+    },
+    {
+     "id": "ac56d282cc87",
+     "title": "[단독] 오세훈표 장기전세, 10년 만기도 나온다",
+     "link": "https://www.mk.co.kr/news/realestate/12229933",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-09T15:17+09:00",
+     "preview": "서울시가 내년 도입 20주년을 맞는 ‘오세훈표 장기전세주택(시프트)’을 전면 개편한다. 내 집 마련 사다리 기능을 강화하기 위해 임차인의 보증금을 운용하고 퇴거 시 수익을 나눠주는..",
+     "also": []
+    },
+    {
+     "id": "f49a2ed8a314",
+     "title": "북악산 자락 정릉동, 높이 규제 완화…885가구 숲세권 단지 조성",
+     "link": "https://www.hankyung.com/article/202612099163i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-09T13:59+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "4ae4d6495365",
+     "title": "대출금리 상승에 전국 분양시장 전망 '꽁꽁'… 수도권 지수 19p 급락",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kc2hfV1A1Skl4QUdYSGZYZjh2VjNZbnJXOGRncm9xNzJVM04yMUpnMGhIQ1h3d3hxUHRVblk1RjdVbk1kZjdFaHo4aXhWNl9JVDBZeDc1LTdydTFKamwzdXJScV9qa3dNUDBZTGp30gFzQVVfeXFMTmhSQ1JPMkpqMFlfS1dOU1JSMDUwdjFnRDdYdU91Q0ViS0NWOENMdGNPY3ptX3pacV9lM1ZOeUIzMlF6NHZjSGZVTDBzRFpJeVVPbHJfaTV2eTVVZXBUS1c1Wm5sLUh0b0JNcXJsTFJBV19LMA?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-08T14:50+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "f64c4d24d67c",
+     "title": "'내 집 있는 남자' 위력 이 정도 일 줄은…3년 후 출산 두 배",
+     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02761766645676552",
+     "source": "이데일리",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-08T12:00+09:00",
+     "preview": "소득과 주거, 일자리 등 경제·사회적 여건에 따라 청년들의 혼인·출산에 차이가 나타났다. 특히 남성은 소득이 평균보다 높거나 주택을 소유한 집단의 출산 이행 비율이 각각 그렇지 않은 집단의 두 배를 웃도는 등 여성보다 경제적 여건에 따른 격차가 컸다.사진=이데일리DB국가데이터처가 8일…",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "a09fb11513cb",
+     "title": "Dynatrace CTO Bernd Greifeneder reports $4,968 stock sale",
+     "link": "https://www.investing.com/news/insider-trading-news/dynatrace-cto-bernd-greifeneder-reports-4968-stock-sale-93CH-5075476",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-09T15:46+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "198b8a96495e",
+     "title": "Lightspeed sells $158,556 in Netskope stock after distributions",
+     "link": "https://www.investing.com/news/insider-trading-news/lightspeed-sells-158556-in-netskope-stock-after-distributions-93CH-5075459",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-09T15:30+09:00",
+     "preview": "",
+     "also": [
+      {
+       "source": "Investing.com",
+       "title": "Lightspeed sells $158,556 in Netskope stock",
+       "link": "https://www.investing.com/news/insider-trading-news/lightspeed-sells-158556-in-netskope-stock-93CH-5075460"
+      }
+     ]
+    },
+    {
+     "id": "27bfa54b4782",
+     "title": "산타 랠리냐, 연말 한파냐…증시 향방 가를 '운명의 18시간'",
+     "link": "https://www.hankyung.com/article/202612098472i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-09T14:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "90750f2848bc",
+     "title": "'삼전닉스 주가 어쩌나'…개미들 떨게 한 '이상신호' 포착 [분석+]",
+     "link": "https://www.hankyung.com/article/2026120990896",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-09T13:33+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "d8dd59090596",
+     "title": "How to stop money anxiety from ruining your holidays",
+     "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-09T13:08+09:00",
+     "preview": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "8f283be08d28",
+     "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+     "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-09T08:54+09:00",
+     "preview": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+     "also": []
+    },
+    {
+     "id": "e94cbfe69674",
+     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-09T06:31+09:00",
+     "preview": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic…",
+     "also": []
+    },
+    {
+     "id": "7f54199f24ce",
+     "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+     "link": "https://huggingface.co/blog/allenai/specter3",
+     "source": "Hugging Face",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-09T05:06+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "c4d12c020c93",
+     "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+     "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-09T04:57+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "32a73805d662",
+     "title": "Scaling a coordinated response to critical vulnerabilities",
+     "link": "https://openai.com/index/vulnerability-response-with-ai",
+     "source": "OpenAI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-09T03:00+09:00",
+     "preview": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "3e107a9bc922",
+     "title": "우리 동네, 얼마나 빠르게 물에 잠길지 이것만 보면 안다",
+     "link": "https://www.youtube.com/watch?v=hAfn5cjqiYQ",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-09T14:30+09:00",
+     "preview": "하천이 범람하고 도시 하수관이 역류해 마을이 침수되는 상황. 홍수 때 현실의 하천, 도시, 댐을 컴퓨터 속 가상화면 안에 그대로 구현하면 어떤 판단이 가능해질까요? K-water 물관리종합상황실에서 '디지털 가람+'로 전국 56개 댐·보의 물 상황을 살피고, 디지털 트윈으로 홍수에 따른…",
+     "also": []
+    },
+    {
+     "id": "af84c8eda715",
+     "title": "무시당하는 사람 특징 9가지",
+     "link": "https://www.youtube.com/watch?v=EgIX2RiY1Wo",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-09T12:49+09:00",
+     "preview": "무시당하는 사람 특징 9가지",
+     "also": []
+    },
+    {
+     "id": "4c6f6474f3fa",
+     "title": "살아 돌아온 난파선 선장이 법을 공부한 이유",
+     "link": "https://www.youtube.com/watch?v=ZixMP4J3A4A",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-09T12:00+09:00",
+     "preview": "🚢실수 하나로 모든 게 끝난 것 같았던 순간, 있으셨나요? 너무 부끄러워서 차라리 사라지고 싶었던 날이요. 서른두 살에 배를 잃은 선장 김인현은 가라앉는 배의 뱃전 위에서 1분 넘게 발을 떼지 못했습니다. 그 1분 동안 그가 스스로에게 던진 질문은 무엇이었을까요? 그 선택이 바꿔 놓은…",
+     "also": []
+    },
+    {
+     "id": "c34fe506b1b2",
+     "title": "한국 반도체가 수십조 벌어도 불안한 이유ㅣ테크인사이드 EP.2",
+     "link": "https://www.youtube.com/watch?v=o6MEu1LbHB8",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-08T19:30+09:00",
+     "preview": "오늘은 성균관대학교 화학공학과 권석준 교수 님을 모시고 엔비디아의 독주 체제와 중국의 무서운 추격 속에서 한국 반도체가 나아가야 할 생존 전략에 대해 들어봤습니다. 영상이 유익 했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #지식인사이드 #권석준 #엔비디아 #반도체 #H…",
+     "also": []
+    },
+    {
+     "id": "52683027b4a4",
+     "title": "\"늘 걱정해요. 연주가 언제 나한테 환멸을 느낄까\" | 폴인 × 데스커",
+     "link": "https://www.youtube.com/watch?v=LBINqC1HHN4",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-08T18:00+09:00",
+     "preview": "*데스커(DESKER)의 제작 지원을 받은 콘텐츠입니다. “회사에서 제가 눈치 보는 유일한 사람이 연주거든요. 사장님보다 더요.” 민음사에서 12년을 함께한 조아란 콘텐츠 기획부장과 성연주 콘텐츠 기획차장을 만났습니다. “그럴 수 있지”라는 선배와 “아니요, 그럴 수 없어요”라는 후배.…",
+     "also": []
+    },
+    {
+     "id": "4f1181118af7",
+     "title": "50년 만에 뒤집힌 상속법, 부모가 자식에게 재산 물려줄 때 꼭 알아야 할 '1가지'ㅣEp. 책과사람 216 (김희연 회계사 1부)",
+     "link": "https://www.youtube.com/watch?v=Gm5vvRBmeKc",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-08T18:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 16년차 회계사 김희연 회계사님과 상속, 증여에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. 📖 절세미녀가 알려주는 우리 아이 부자 세팅법 00:00 오프닝 02:…",
+     "also": []
+    },
+    {
+     "id": "140b6afe201a",
+     "title": "💸대환장의 2026년 주식시장, 꼭 배우고 기억해야 할 투자 교훈과 전략들",
+     "link": "https://www.youtube.com/watch?v=8og6JjrR01A",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-06T12:00+09:00",
+     "preview": "2026년 주식시장을 분석하면서 현명한 투자를 위해 꼭 배우고 기억해야할 점들을 정리해봅니다. 0:00 인트로 0:51 어지러웠던 주식시장 4:41 다시 잡는 장기투자 마인드 8:17 5가지 투자 전략 16:42 국장 투자에 대한 고민 21:13 데이터로 보는 2026 24:41 클로징…",
+     "also": []
+    },
+    {
+     "id": "a8752c3bdd96",
+     "title": "중국 초코파이엔 '정'이 없다",
+     "link": "https://www.youtube.com/watch?v=IYKGq_4UceM",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-06T11:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "b2acd10b181e",
+     "title": "AI랑 바람피우는 시대? AI시대의 연애와 결혼 | BBB @CuriousBrainLab",
+     "link": "https://www.youtube.com/watch?v=mGejPGMeMng",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-05T09:00+09:00",
+     "preview": "오늘은 뇌과학자 장동선 박사님과 함께 AI시대 연애 얘기해 봤습니다 AI가 지금의 연애 형태를 바꾸고 결혼의 방식을 바꾸게 될까요? 궁그미 여러분은 어떻게 생각하세요? 채널에 가입하여 혜택을 누려보세요. 배우는 즐거움이 있는 본격 취미 탐구 라이프 채널! 조승연의 탐구생활 🕵🏻‍♂️ 조…",
+     "also": []
+    },
+    {
+     "id": "88b354e92488",
+     "title": "조리 있게 말하는 3가지 공식 (즉각 해결)",
+     "link": "https://www.youtube.com/watch?v=CWPnfhIst5w",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-04T22:00+09:00",
+     "preview": "두서없이 말하시는 분들, 3가지 공식만 기억하세요! 📖 신간 《지적인 대화력》 어디서나 통하는 다섯 가지 말의 법칙 11월 29일(일) 예약 판매 시작 ▶ 예약 판매 링크: (링크) - 교보문고: - 카카오톡 선물하기: - 예스24: - 알라딘: 🔴 11월 29일(일) 8시 출간 기념…",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
