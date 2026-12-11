@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11T20:41+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "a5ce9002bb50",
+     "title": "빚 200조원인데 현찰 고작 80만원…中 헝다부동산 파산 수순",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5OHV4bkphTU1NeEVaMzZ6ZmZjYWtKTDBlbU0xNEFIUU9sTGRRNlRvcm9LY3FwR0k5QlprdXdBVF9URng5N3RaSGJ6eF9ub01ITDEyZGNpTlJ4YlpERG5zTjc5amZnb0900gFuQVVfeXFMTm1GYWxwZV8xZXVyQkREZUVvOEM0SWV4bEItUlBUN1pqX0l5dkVWZU0zd3AzNzFBN05JQkVOaWdyUTBzb0c0UlVMREc5X3loRFJUYUFDRElEQVBmc2hFZzJ3SmpBb29vR0E1bTRmZVE?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-11T19:47+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "b50c0fa8f7ad",
+     "title": "결혼 전 소형주택 1채씩 있어도 결혼 후 청약 땐 ‘무주택’ 인정",
+     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/11/3S4B7NROFFGJVEUJCIQZIULSGU/",
+     "source": "조선비즈",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-11T17:40+09:00",
+     "preview": "앞으로 결혼 전 남녀가 각각 소형 주택을 한 채씩 보유하더라도 혼인 신고 뒤 주택 청약을 신청하면 무주택 세대로 인정받을 수 있게 된다. 다만 청약에 당첨되면 주택 취득에 앞서 기존 주택을 최소 한 채 이상 처분해야 한다. 한성숙 국무총리는 11일 정부서울청사에서 제4차 청년정책 관계…",
+     "also": []
+    },
+    {
+     "id": "dd78c35fd442",
+     "title": "하안주공 시공사 속속 확정…新 주거벨트로",
+     "link": "https://www.hankyung.com/article/2026121149651",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-11T17:17+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "db13592c0692",
+     "title": "우리은행, 연말까지 중도상환수수료 면제…주담대 금리도 인하(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261211129951002",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-11T17:15+09:00",
+     "preview": "(서울=연합뉴스) 이도흔 기자 = 우리은행이 연말까지 가계대출 중도상환수수료(중도상환해약금)를 전액 면제하고 주택담보대출과 전세자금대출 금리도 ...",
+     "also": [
+      {
+       "source": "조선비즈",
+       "title": "우리은행, 이달 중도상환수수료 면제… 주담대·전세대출 금리 인하",
+       "link": "https://biz.chosun.com/stock/finance/2026/12/11/XEAMVCOGHVGETK2PRAFSMLCEZI/"
+      }
+     ]
+    },
+    {
+     "id": "35150ed2800b",
+     "title": "“동거인 듯, 동거 아닌, 동거 같은” … 부모와 자녀를 위한 ‘새로운 노후’의 풍경",
+     "link": "https://www.mk.co.kr/news/realestate/12232164",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-11T17:14+09:00",
+     "preview": "백운호수 푸르지오 숲속의 아침부모님과 가까이 살고 싶지만 한집에서 함께 살기는 부담스럽다. 자녀들 역시 부모님을 자주 찾아뵙고 싶지만 각자의 생활을 포기할 수는 없다. 서로에 대한..",
+     "also": []
+    },
+    {
+     "id": "c22f267a3f99",
+     "title": "대학 퇴학생에서 뉴욕 고급 아파트 도어맨으로[BOOK]",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SQ09USUstWFFZeVgySnNqNHEySXVNc0htdjhfNWhMR0lFY3dEdzIzaFUySE9vdk5oaXlvTGcxejVSNnBpU2NrUHUyTU9EZmNBUnMwdVJR?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-11T14:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "f37b4a73b304",
+     "title": "서울 아파트 매물 8만5000건 돌파...전월세 매물도 16% 늘어",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pLUZ1ZVFNTHRrQ1RSTTlQSTFuT2x4cmZfY3lLYmc2bG54eVYyd1hkRVU1c0wwNWduZjhTeDhqTktzQ0NhTU1IRm9VOC1WZ0ZXUDZvdE5JcFZrT2lJQThFM0J3UzZDa3hRdlhZcE530gFzQVVfeXFMTlk2cWp4ekxaTW9sVzZKcWY3VmplMlpFcDZwZHZmUlFWZ1I3RWhzYUhtcGl6OUFrTi1nSE5vVTF5bHR4enRYc3dVbjZqWjBqRWZmaVNSVElTUFhtVl9FWTJNQXBYTERRaGJFMVVjUFhxTlVnUQ?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-11T10:51+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "ddb1aa2b36f2",
+     "title": "“토큰증권 열리는데 담을 상품 없다”…오늘 與 대책 토론회",
+     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02286166645677536",
+     "source": "이데일리",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-11T10:16+09:00",
+     "preview": "국회가 부동산·음원·미술품 등을 활용한 조각투자(비금전신탁 수익증권) 관련 공청회를 오는 17일 여는 가운데, 전반적인 토큰증권 시장 활성화 대책을 논의하는 국회 토론회가 열린다. 국회는 11일 오후 2시 국회의원회관 제8간담회의실에서 ‘글로벌 자산 토큰화 시대, 한국 토큰증권 시장 경…",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "37942ef305d3",
+     "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+     "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-11T20:28+09:00",
+     "preview": "Principal Financial has disclosed a security incident that is disrupting access for a 401(k) holders at a growing list of companies.",
+     "also": [],
+     "title_ko": "월스트리트가 수천 명의 직원이 401(k) 플랜에 접근하지 못하게 하는 사이버 사고를 인지하면서 Principal Financial 주가가 폭락했습니다.",
+     "preview_ko": "Principal Financial이 점점 더 많은 기업의 401(k) 보유자들의 접근을 방해하는 보안 사고를 공개했습니다."
+    },
+    {
+     "id": "7fd7d0facade",
+     "title": "Why is Duolingo stock rallying today?",
+     "link": "https://www.investing.com/news/stock-market-news/why-is-duolingo-stock-rallying-today-93CH-5081648",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-11T20:25+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "오늘 듀오링고 주가가 상승하는 이유는 무엇인가요?"
+    },
+    {
+     "id": "02476a4227ca",
+     "title": "Global equity funds see renewed outflows on AI concerns, Fed rate hike bets",
+     "link": "https://www.investing.com/news/economy-news/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets-5081631",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-11T20:25+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "AI 우려, 연준 금리 인상 전망으로 글로벌 주식 펀드에서 자금 유출 재개"
+    },
+    {
+     "id": "61908e3c9a74",
+     "title": "금융위기도 아닌데 반토막 난 증시…반등의 조건은",
+     "link": "https://www.hankyung.com/article/202612102319i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-11T18:07+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "377cbe952fdc",
+     "title": "조슈아 크랩 \"韓 증시 AI에 국한된 것 아냐…방산·금융도 매력\"",
+     "link": "https://www.hankyung.com/article/2026121150901",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-11T17:57+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "c5732a93a8de",
+     "title": "After outcry, Chamberlain decides it doesn’t own your data",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-11T18:07+09:00",
+     "preview": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including t…",
+     "also": [],
+     "title_ko": "비난이 쏟아지자 챔벌린은 귀하의 데이터가 자사의 소유가 아니라고 결정합니다.",
+     "preview_ko": "지난 금요일, 저희는 차고문 개폐기 대기업인 Chamberlain이 사용자의 데이터를 원하는 대로 처리할 수 있는 영구 라이선스를 스스로 부여한 것으로 보인다고 말씀드렸습니다. 여기에는..."
+    },
+    {
+     "id": "63f70c8cec8d",
+     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+     "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-11T16:41+09:00",
+     "preview": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+     "also": [],
+     "title_ko": "AI 에이전트 Instinct, WhatsApp 삭제에 앞서 자체 앱 출시",
+     "preview_ko": "WhatsApp에서 퇴출당하는 AI 에이전트는 Instinct뿐만이 아닙니다. Twin과 같은 스타트업도 마찬가지입니다."
+    },
+    {
+     "id": "6baba1b9a525",
+     "title": "Lumo Code",
+     "link": "https://www.producthunt.com/products/proton-2",
+     "source": "Product Hunt",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-11T16:10+09:00",
+     "preview": "Private AI coding for your terminal Discussion | Link",
+     "also": [],
+     "title_ko": "Lumo 코드",
+     "preview_ko": "터미널을 위한 비공개 AI 코딩 토론 | 링크"
+    },
+    {
+     "id": "abb26cd63179",
+     "title": "How to Make Real Pixel Art Games with AI",
+     "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-11T15:19+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "AI로 진짜 픽셀 아트 게임을 만드는 방법"
+    },
+    {
+     "id": "347d71f1c41d",
+     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+     "link": "https://huggingface.co/blog/hf-s3ream",
+     "source": "Hugging Face",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-11T09:00+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "Amazon S3에서 Hugging Face 버킷으로 페타바이트 규모의 스트리밍 복사"
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "8c973e399aac",
+     "title": "가스라이팅 잘 당하는 사람 특징",
+     "link": "https://www.youtube.com/watch?v=mRu4k-sltiA",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-11T19:27+09:00",
+     "preview": "가스라이팅 잘 당하는 사람 특징",
+     "also": []
+    },
+    {
+     "id": "fd30158cb757",
+     "title": "아이의 지능을 폭발적으로 키우고 싶다면 6살 전에 ‘이것’ 꼭 해주세요ㅣ지식인초대석: 합석 EP.28 (천근아 X 이정모)",
+     "link": "https://www.youtube.com/watch?v=8CH2nN97c14",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-11T19:00+09:00",
+     "preview": "오늘은 천근아 교수님, 이정모 관장님을 모시고 과도한 조기교육이 아이의 성장에 미치는 영향과 AI 시대에 필요한 자녀교육법에 대해 알아봤습니다. 영상이 유익했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #천근아 #이정모 #지식인사이드 #조기교육 #영유아교육 #자녀교육 #…",
+     "also": []
+    },
+    {
+     "id": "fa1730ec1838",
+     "title": "피클, 뮤즈, 닷츠, 클로드 듀엣, 그록봇까지...'AI 개인 에이전트' 누굴 막고, 누굴 열어줄 것인가?",
+     "link": "https://www.youtube.com/watch?v=bE3Pi05kFRE",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-11T18:38+09:00",
+     "preview": "식당을 찾아 전화로 예약하고, 쇼핑몰에 들어가 물건까지 사 주는 개인 AI 에이전트 '피클'이 한국을 흔들고 있습니다. 한국인 창업자가 실리콘밸리에서 세운 작은 스타트업의 서비스인데, 사람처럼 화면을 보고 클릭하는 방식이라 따로 제휴하지 않은 사이트에도 들어갈 수 있죠. 뮤즈와 닷츠도…",
+     "also": []
+    },
+    {
+     "id": "e5412ddbc4af",
+     "title": "아빠랑 노는 아이가 엄마랑 노는 아이보다 지능, 사회성 높은 이유ㅣEp. 책과사람 218 (원민우 교수 2부)",
+     "link": "https://www.youtube.com/watch?v=ryJUWVN8snQ",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-11T18:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 원민우 교수님과 자녀 잘 키우는 부모 특징에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. ❤️책과삶 X 미니막스 다독이들 단독 특가 이벤트! 우리 아이를 위한 건강…",
+     "also": []
+    },
+    {
+     "id": "63dabc0abd99",
+     "title": "\"이 나이에 훈택을 만난 건 행운이죠\" | 폴인 × 데스커",
+     "link": "https://www.youtube.com/watch?v=joY95DVDsbw",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-11T18:00+09:00",
+     "preview": "*데스커(DESKER)의 제작 지원을 받은 콘텐츠입니다. “대현이가 퇴사하고 나니까 책상이 그렇게 넓은 줄 처음 알았어요.” 무비랜드에서 함께 일한 이대현 기획자와 오훈택 디자이너를 만났습니다. 정도를 걷는 디자이너와 사파를 자처하는 기획자. 입사를 반대할 만큼 서로 달랐던 두 사람은…",
+     "also": []
+    },
+    {
+     "id": "390c45691581",
+     "title": "우리도 모르게 13년째 벌어지고 있는 일",
+     "link": "https://www.youtube.com/watch?v=cwpX2UlHWMs",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-11T05:00+09:00",
+     "preview": "강연 소개 : 스마트워치와 무선 이어폰처럼 보이는 이것, 사실은 전자담배입니다. 그런데 더 놀라운 건 그 안에 담길 수 있는 위험입니다. 담배를 피우지 않는 여러분도 매년 막대한 비용을 부담하고 있다는 사실, 알고 계셨나요? 수많은 사람이 피해를 입는데 왜 책임을 묻기는 어려울까요? 제…",
+     "also": []
+    },
+    {
+     "id": "10a315af2b09",
+     "title": "명품 역사상 최악의 금기를 건드린 날, 발렌시아가에서 벌어진 충격적인 일",
+     "link": "https://www.youtube.com/watch?v=GgWCO6v-Yn8",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-10T19:00+09:00",
+     "preview": "안녕하세요 깍지님들👋🏻 제가 명품 매니아라는 사실을 여러분 모두 알고 계실텐데요 오늘은 발렌시아가 얘기를 해보려합니다 '발렌시아가 어떻게 탄생했는가?' '왜 이들은 파격적이고 기괴한 옷을 선보이는가?' '심각한 불매운동 속에서 어떻게 살아남았나?' '어쩌다 올블랙으로 컨셉을 잡았나?'…",
+     "also": []
+    },
+    {
+     "id": "24a7225396d0",
+     "title": "말 잘하는 사람들이 반드시 지키는 1가지",
+     "link": "https://www.youtube.com/watch?v=ouSTeqzv2c4",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-09T18:12+09:00",
+     "preview": "📖 신간 《지적인 대화력》 어디서나 통하는 다섯 가지 말의 법칙 - 교보문고: - 카카오톡 선물하기: - 예스24:",
+     "also": []
+    },
+    {
+     "id": "140b6afe201a",
+     "title": "💸대환장의 2026년 주식시장, 꼭 배우고 기억해야 할 투자 교훈과 전략들",
+     "link": "https://www.youtube.com/watch?v=8og6JjrR01A",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-06T12:00+09:00",
+     "preview": "2026년 주식시장을 분석하면서 현명한 투자를 위해 꼭 배우고 기억해야할 점들을 정리해봅니다. 0:00 인트로 0:51 어지러웠던 주식시장 4:41 다시 잡는 장기투자 마인드 8:17 5가지 투자 전략 16:42 국장 투자에 대한 고민 21:13 데이터로 보는 2026 24:41 클로징…",
+     "also": []
+    },
+    {
+     "id": "b2acd10b181e",
+     "title": "AI랑 바람피우는 시대? AI시대의 연애와 결혼 | BBB @CuriousBrainLab",
+     "link": "https://www.youtube.com/watch?v=mGejPGMeMng",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-05T09:00+09:00",
+     "preview": "오늘은 뇌과학자 장동선 박사님과 함께 AI시대 연애 얘기해 봤습니다 AI가 지금의 연애 형태를 바꾸고 결혼의 방식을 바꾸게 될까요? 궁그미 여러분은 어떻게 생각하세요? 채널에 가입하여 혜택을 누려보세요. 배우는 즐거움이 있는 본격 취미 탐구 라이프 채널! 조승연의 탐구생활 🕵🏻‍♂️ 조…",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
