@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-20",
+ "generated": "2026-12-20T10:17+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "67c425cb3738",
+     "title": "\"학군지 대치동 신축도 유찰\"…50억 강남 아파트 경매 찬바람",
+     "link": "https://www.hankyung.com/article/2026122007747",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-20T10:02+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "b8797eed3ce4",
+     "title": "옛 공항고 부지에 공공주택 270가구… LH, 학교용지 복합개발 속도",
+     "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/20/DCKYAEZ3DRC53BABOSWABWWIWY/",
+     "source": "조선비즈",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-20T09:52+09:00",
+     "preview": "한국토지주택공사(LH)가 유휴 학교용지를 활용한 도심 주택공급에 나선다. 1차 선도사업 대상지인 옛 공항고 부지에 270가구 규모의 공공주택을 지을 계획이다. LH는 지난 18일 서울시교육청과 학교용지 복합개발사업 추진을 위한 업무협약(MOU)을 체결했다고 밝혔다. 협약식에는 이성훈 L…",
+     "also": []
+    },
+    {
+     "id": "b9ce1ca2df22",
+     "title": "1~2년간 미친 듯 오르더니…44개월만에 ‘최대 낙폭’ 서울 집값, 주목할 점은",
+     "link": "https://www.mk.co.kr/news/realestate/12238488",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-20T09:08+09:00",
+     "preview": "토허제 등 규제에 매수심리 위축 급매 쏟아지며 일부 지역에 한정 일시 조정 vs 추세 하락 지켜봐야 “하락세, 서민주거지까지 안번져”서울 아파트값 주간 하락폭이 3년 8개월 만에 ..",
+     "also": []
+    },
+    {
+     "id": "68ecd30b59f8",
+     "title": "\"세제개편 반영시 5년간 종부세수 5.2조원↑\"…국회예정처 추계",
+     "link": "https://www.yna.co.kr/view/AKR20261220004400003",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-20T08:43+09:00",
+     "preview": "(서울=연합뉴스) 임기창 기자 = 공시가격이 오르지 않는다고 전제해도 세제개편을 반영하면 개인 주택분 종합부동산세가 5년간 5조원 이상 증가한다...",
+     "also": []
+    },
+    {
+     "id": "cfc0a1a12a81",
+     "title": "‘사실상 이혼’ 인정여부에 양도세 284배 차…국세청 판단은?[세금GO]",
+     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01144726645680488",
+     "source": "이데일리",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-20T08:00+09:00",
+     "preview": "A씨는 2022년 4월 서울 종로구의 아파트를 14억원에 팔면서 1세대 1주택 고가주택 비과세를 적용해 양도소득세 약 217만원을 신고·납부했다. 15년 가까이 보유한 아파트였다. 그런데 얼마 뒤 세무서에서 날아온 통지서엔 6억 1500만원이 넘는 양도세가 찍혀 있었다. 당초 신고한 세…",
+     "also": []
+    },
+    {
+     "id": "65bbe56f13ac",
+     "title": "서울 아파트값 상승세 '마침표'?…KB도 97주 만에 하락 전환",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Nd0dLaXlfOTAwb21EQTBacTliMzd6NGhaZnZxRnBFT3Fvam5jcDZZQmpUQm1QWVRzSE1kbVdlQXp4dWF4M2lLNGJ5endvbUY0SlBtYlN5c3plQ0tPeXJ4aEJYWFNjQlA2SHfSAW9BVV95cUxNRnV2WllucENNazktM2s2MEl1R2MzRzhXbVVtNFJPdnFiWTM2dzIxcnZCMWN5NG9lMDVVc2d0QTQ1M3NDNjZ6OGZtdkZ2SnItYUl3dmh3ZURtLUJLblJseWo5U0VZclhDY2hfV3kwTFU?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-20T06:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "ce52a28112f6",
+     "title": "“운명 이렇게 갈릴 수가”…김구라 탄식한 분당·일산 집값 격차",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LWjZpOGhNR05oWXpZN0hkY19hSGZjNFZPS0dqNDJLczFwQjlGTnlTNktSd1V4WGhBdUJDMkcyY1NrU0dEOVd1aENwTFVRVDRjejNOY2l3?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-19T06:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "756264ac6a5b",
+     "title": "집값 하락에도 토허제 연장...입주난 속 전월세 부담",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtb0YybG51a0YtWHlCemhtWVZuOE1Wc2R5b2NvY0dfNGs3RUNiU01tZDlJR2NNLXFpa3YtNjN0elVhUzlQYmVGdDdQcTU0NHhDWXROdTdKbTc5LVN5UjV2VlFhdmMwQ0ZFZGZsdHU0OGFsbkpOV3c?oc=5",
+     "source": "YTN",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-18T22:13+09:00",
+     "preview": "",
+     "also": [
+      {
+       "source": "중앙일보",
+       "title": "집값 하락에도 토허제 6개월 연장…전문가 “전월세 불안 심각해질 것”",
+       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YVmdIdVh3akhVVV9pWjFqbDV4eWNXMlVLaE5GLW9ISHlIU0lZYnRsUjZiVTBhZVZoTEdBQ3hCMDBwSDJRRGFRbU4wTWVSU1BZVF9BYmZn?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "a86a3c16a17f",
+     "title": "DraftKings director Jocelyn Moore sells $89,270 in stock",
+     "link": "https://www.investing.com/news/insider-trading-news/draftkings-director-jocelyn-moore-sells-89270-in-stock-93CH-5096685",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-20T10:00+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "DraftKings 이사 조슬린 무어, 89,270달러 상당의 주식 매도"
+    },
+    {
+     "id": "68cff1ee341c",
+     "title": "Japan moves to revive options market as single-stock trading nearly doubles",
+     "link": "https://www.investing.com/news/stock-market-news/japan-moves-to-revive-options-market-as-singlestock-trading-nearly-doubles-5096680",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-20T09:56+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "일본, 개별 주식 거래가 거의 두 배로 증가함에 따라 옵션 시장 부활에 나서"
+    },
+    {
+     "id": "e5de0d693753",
+     "title": "'은둔의 로봇 강자' 화낙도 달라졌다…日 증시 밸류업 확산",
+     "link": "https://www.hankyung.com/article/202612200709i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-20T09:04+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "c35d5b4e8318",
+     "title": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망]",
+     "link": "https://www.hankyung.com/article/2026121896566",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-20T07:26+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "50acc10840bf",
+     "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+     "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-20T04:31+09:00",
+     "preview": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+     "also": [],
+     "title_ko": "BofA에 따르면, 사이버 보안 주식이 거의 모든 시나리오에서 승리하도록 설계된 ‘반(反) AI 거래’인 이유",
+     "preview_ko": "한 분석가는 \"AI 지출이 가속화되든, 정체되든, 둔화되든 수요는 유지된다\"며 \"성능이 뛰어난 모델이 공격자들의 손에 있기 때문\"이라고 말합니다."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "62ac0a4ffafc",
+     "title": "The year AI got better, and the backlash got worse",
+     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-20T09:06+09:00",
+     "preview": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a…",
+     "also": [],
+     "title_ko": "AI가 발전하고 반발이 심화된 한 해",
+     "preview_ko": "오늘, Verge의 수석 AI 기자인 헤이든 필드가 연말 AI 리뷰를 위해 다시 돌아왔습니다. 이번 리뷰에서는 AI에 대한 여러분의 질문과 저희가 AI를 어떻게 다루는지 자세히 살펴보겠습니다. 그리고 우리는..."
+    },
+    {
+     "id": "7bbd39d1de25",
+     "title": "Don't pay Claude API rates",
+     "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-20T07:47+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "Claude API 요금 지불 안 함"
+    },
+    {
+     "id": "bbc5bb7a87e2",
+     "title": "Quoting Maciej Cegłowski",
+     "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+     "source": "Simon Willison",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-20T06:53+09:00",
+     "preview": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote…",
+     "also": [],
+     "title_ko": "마치에이 체글로프스키(Maciej Cegłowski)의 말을 인용하자면,",
+     "preview_ko": "업무에서 AI 코딩 도우미를 사용한 참가자와 텍스트로만 AI 코딩 도우미와 상호작용한 참가자 간에는 큰 차이가 있었습니다. 코드를 작성한 모든 사람은…"
+    },
+    {
+     "id": "ec58ed4a7e9c",
+     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-20T05:43+09:00",
+     "preview": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “c…",
+     "also": [],
+     "title_ko": "FAA 내부 고발자가 밝히는 AI 도입으로 인한 항공 교통 관제사의 ‘혼란과 좌절’",
+     "preview_ko": "미 연방항공청(FAA)의 한 항공교통관제사는 SMART 시스템이라는 AI 도구를 \"서둘러 도입\"한 탓에 동료들이 \"…"
+    },
+    {
+     "id": "2311d667b147",
+     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+     "source": "Google AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-19T01:00+09:00",
+     "preview": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+     "also": [],
+     "title_ko": "Google의 2026년 연말 결산: 에이전트 시대의 연구 혁신",
+     "preview_ko": "주방에 있는 로봇, 벌새, Gemini Neon 및 Gemma 4 타일이 포함된 2026년 연구 시각 자료 콜라주."
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "1159f56bb71c",
+     "title": "AI를 잘 쓰는 사람은 질문을 안 한다? 99%는 모르는 챗GPT AI 활용법 ㅣ Ep. 책과사람 226 (김덕진 소장 1부)",
+     "link": "https://www.youtube.com/watch?v=0BkVK0cOBRk",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-20T10:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 김덕진 소장님과 AI 제대로 쓰는 법에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. AI를 제대로 쓰고 싶은 사업자·대표님·프리랜서라면 주목! 필요한 앱만 골라 쓰…",
+     "also": []
+    },
+    {
+     "id": "095caaa582bd",
+     "title": "이번주 출시된 GPT 업데이트가 압도적인 이유ㅣ테크인사이드 EP.3",
+     "link": "https://www.youtube.com/watch?v=_NDUEhWL4II",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-20T10:00+09:00",
+     "preview": "오늘은 성균관대학교 화학공학부 권석준 교수님을 모시고 GPT-6.3의 등장이 AI 산업에 가져올 지각변동과 인간의 지능을 넘어서는 AI 시대, 인류가 마주하게 될 미래에 대해 들어봤습니다. 영상이 유익했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #지식인사이드 #권석준…",
+     "also": []
+    },
+    {
+     "id": "94d3db099712",
+     "title": "“미리 팀장이 된 상태로 신입 입사해야 한다” (김덕진 소장)",
+     "link": "https://www.youtube.com/watch?v=4R-grAsjJYc",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-20T07:00+09:00",
+     "preview": "“입사는 안했지만 미리 팀장이 돼야 해.” 김덕진 IT커뮤니케이션연구소장이 대학생들에게 하는 조언입니다. 100달러짜리 AI 서비스를 구독해 에이전트 팀을 꾸리고 일을 시켜보라는 것이죠. AI로 딸깍 한 번 하면 누구나 80점짜리 결과물을 만들어낼 수 있는 시대, AI를 쓸수록 더 똑똑…",
+     "also": []
+    },
+    {
+     "id": "3cb1799467bb",
+     "title": "회식때 친한건 착시입니다",
+     "link": "https://www.youtube.com/watch?v=1UnF1hP8y5w",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-19T20:00+09:00",
+     "preview": "\"편하게 말해~\" 말 해 보라는데도 입을 닫게 되는 회의, 혹은 상대의 말이 끝나기만 기다리며 내 할 말을 고르던 순간이 있으셨나요? 💡 오늘 세바시45에서는, 『넥스트 컬처』의 저자이자 기업교육 전문가 최재웅 대표와 함께 같이 일하기 싫은 사람과 같이 일하고 싶은 사람을 가르는 대화의…",
+     "also": []
+    },
+    {
+     "id": "cac6d4da2d6c",
+     "title": "믿었던 사람이 무서워지는 순간",
+     "link": "https://www.youtube.com/watch?v=Ixm0R8CMaIw",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-19T19:13+09:00",
+     "preview": "돈 앞에서 인성이 드러나는 순간",
+     "also": []
+    },
+    {
+     "id": "1c6124c5a472",
+     "title": "무앗딥? 리산 알 가입? [듄: 파트 3] 이름 속 숨겨진 진짜 의미",
+     "link": "https://www.youtube.com/watch?v=EbaowFeiaAw",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-19T09:00+09:00",
+     "preview": "오늘은 최근 개봉한 듄: 파트 3를 보고 얘기를 해봤습니다! 액션 씬은 뒤에 몰려있고 서사가 중요한 영화였던 거 같습니다!ㅎ 궁그미분들은 보실 건가요? 채널에 가입하여 혜택을 누려보세요. 배우는 즐거움이 있는 본격 취미 탐구 라이프 채널! 조승연의 탐구생활 🕵🏻‍♂️ 조승연 insta…",
+     "also": []
+    },
+    {
+     "id": "eb6ffed61b96",
+     "title": "“말을 많이 안해도 느껴져요” 사회적 지능 높은 사람의 말투 특징 3가지",
+     "link": "https://www.youtube.com/watch?v=UkObeJqFAhI",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-18T22:00+09:00",
+     "preview": "말을 많이 안 해도 느껴지는, 사회적 지능이 높은 사람들의 말투 특징 3가지! 지난주 '사회적 지능 낮은 사람의 말투' 영상의 해결편입니다. 오늘의 대화부터 바로 적용해보세요!! 내 대화 수준을 확인할 수 있는 '대화 지능 테스트'도 해보세요! ▶ 대화 지능 테스트 하러 가기 📖 신간…",
+     "also": []
+    },
+    {
+     "id": "fb16fa9dec48",
+     "title": "\"안 되면 다른 거 하면 되죠\" 메타코미디 성공 전략",
+     "link": "https://www.youtube.com/watch?v=rbdoHdN4O2k",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-18T08:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "3f38c724eef3",
+     "title": "비비고·마켓오 만든 노희영이 1년 동안 작정하고 만든 새 브랜드 최초공개 (브랜드 만드는 법 7단계)",
+     "link": "https://www.youtube.com/watch?v=qxGmblJz6h8",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-17T18:45+09:00",
+     "preview": "안녕하세요 깍지님들👋🏻 오늘은 제가 1년 동안 작정하고 준비한 새 브랜드 '서울호랭이'를 처음으로 공개합니다 일본에 가면 꼭 사 오는 과자가 있듯이 한국에 왔다 돌아갈 때 꼭 하나 사 가고 싶은 선물, 그런 디저트를 직접 만들어보고 싶었어요 브랜드는 그냥 예쁘게 만든다고 되는 게 아니에…",
+     "also": []
+    },
+    {
+     "id": "71be1851f44d",
+     "title": "🤔2027년 시장, AI 그리고 돈의 흐름 전망해 봅니다. (바람을 담아...!)",
+     "link": "https://www.youtube.com/watch?v=xEnp9rSfzlg",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-13T12:00+09:00",
+     "preview": "2027년 세상과 돈의 흐름은 어떨지 전망해봅니다! 0:00 인트로 0:49 시장 전망 4:19 AI 거품 분석 12:55 AI 진화 방향 14:58 해킹과 비트코인 16:38 애플 전망 18:14 한국 조선사 19:48 오늘의 와인: KRUG 21:29 클로징 미키김 인스타그램 #주식…",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
