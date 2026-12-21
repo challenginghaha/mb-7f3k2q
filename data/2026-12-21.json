@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-21",
+ "generated": "2026-12-21T10:28+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "20e1b359b775",
+     "title": "토스뱅크, 인뱅 최초 장외파생상품 인가…금리·환율 위험관리 강화",
+     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01915526645680816",
+     "source": "이데일리",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-21T10:18+09:00",
+     "preview": "토스뱅크가 인터넷전문은행 최초로 장외파생상품 투자매매업 인가를 획득했다. 금리·환율 변동에 따른 손실 위험을 줄일 수 있는 자금 운용 수단을 확보하면서 향후 주택담보대출과 기업금융 등 사업 영역 확대에 따른 위험관리 역량을 강화할 수 있게 됐다.(사진=토스뱅크)토스뱅크는 금융위원회로부터…",
+     "also": []
+    },
+    {
+     "id": "bead2ff58655",
+     "title": "강릉 포남주공1단지, 최고 23층 771세대로 재건축",
+     "link": "https://www.yna.co.kr/view/AKR20261221049300062",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-21T10:18+09:00",
+     "preview": "(강릉=연합뉴스) 유형재 기자 = 강원 강릉시가 포남동 1065번지 일원에서 추진되는 '포남주공1단지아파트 재건축정비사업'의 사업시행계획을 인가...",
+     "also": []
+    },
+    {
+     "id": "104d0207521b",
+     "title": "주택도시보증공사, 국토부 공직복무관리 평가 우수기관 선정",
+     "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/21/QLO737O7GZCKLN65FZOQ3OTHEY/",
+     "source": "조선비즈",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-21T10:17+09:00",
+     "preview": "주택도시보증공사(HUG)는 국토교통부가 실시한 ‘2026년 공공기관 공직복무관리업무 추진실적 평가’에서 우수기관으로 선정됐다고 21일 밝혔다. 국토부는 매년 산하 공공기관의 공직복무관리 추진실적을 6개 항목으로 평가해 우수기관 3곳을 뽑고 장관 표창 등을 수여한다. 평가 항목은 공직복무…",
+     "also": []
+    },
+    {
+     "id": "70502fd0cde9",
+     "title": "“서울 입주 465가구뿐” 내년 1월 아파트 입주 ‘반토막’…전세 대란 우려",
+     "link": "https://www.mk.co.kr/news/realestate/12239019",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-21T09:58+09:00",
+     "preview": "새해 첫 달 전국 아파트 입주물량이 1만가구 수준으로 급감할 전망이다. 21일 부동산 플랫폼 직방에 따르면 내년 1월 전국 아파트 입주물량은 19개 단지, 총 1만426가구로 집계..",
+     "also": []
+    },
+    {
+     "id": "c89dfeb47410",
+     "title": "[한경 매물마당] 인천 도화지구 독점 약국 상가 등 5건",
+     "link": "https://www.hankyung.com/article/2026122011811",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-21T09:38+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "3e2f0bfeb045",
+     "title": "을지로4가에 최고 49층 복합시설…아파트 616가구·호텔 763실 조성",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiSmhlSlRaTVozWkRUd1lKeUgyd1FJR3ItNEpXeWctZUl2enl5eVd4RXg0OVVDM3V6ZUw0S1pRYWtKT2d4ZUZ0aTFZUzl6dHZuaXB2LXdZd2RWLUI3Y0xIZ1Nmd0R1TzNiZkHSAW9BVV95cUxOcklwclNpWVUwaDllZHFsVHJDNmdGeGNiWi0tQmtvazVVS3hyUldQQzRyT1B1YXFYbUJZQnF2RmRDWl90bk1aVWdiRHRUMm9HMm9McUtiM21wb0poTkpYZmJmQm1DMDJkaktzbnRYemc?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-21T07:07+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "cd2c423fcf04",
+     "title": "토허제 연장, 전월세난 부추기나…갱신권 못쓰는 서울 전세 2.3배로",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zS1VCeFBVRmZZc3hFY0h5T20yM3ZDMjBfa2hsdlh5bjJDaWRoalFRRlA1eFE2MkdZeWZvaEtCVzU0TXV2c3pCRVpWdnh0clVHSGJXS3l3?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-21T00:01+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "756264ac6a5b",
+     "title": "집값 하락에도 토허제 연장...입주난 속 전월세 부담",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtb0YybG51a0YtWHlCemhtWVZuOE1Wc2R5b2NvY0dfNGs3RUNiU01tZDlJR2NNLXFpa3YtNjN0elVhUzlQYmVGdDdQcTU0NHhDWXROdTdKbTc5LVN5UjV2VlFhdmMwQ0ZFZGZsdHU0OGFsbkpOV3c?oc=5",
+     "source": "YTN",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-18T22:13+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "a28fb5fece16",
+     "title": "Odyssey Marine CEO Mark Justh buys $124,773 in stock",
+     "link": "https://www.investing.com/news/insider-trading-news/odyssey-marine-ceo-mark-justh-buys-124773-in-stock-93CH-5097380",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-21T10:00+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "오디세이 마린(Odyssey Marine)의 CEO 마크 저스트(Mark Justh)가 124,773달러 상당의 주식을 매수"
+    },
+    {
+     "id": "aff7cfb4ee93",
+     "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+     "link": "https://www.investing.com/news/economy-news/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk-5097374",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-21T09:55+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "아시아 주식 상승, 인플레이션과 엔비디아는 여전히 위험 요소"
+    },
+    {
+     "id": "223cc2d4f531",
+     "title": "대신증권, 네이버 클립에 IR채널 개설…\"AI로 실적 영상 제작\"",
+     "link": "https://www.hankyung.com/article/2026122120066",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-21T09:29+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "194056b423b9",
+     "title": "석 달 만에 주가 7배 뛰었다…연말 증시 달군 '이 종목'",
+     "link": "https://www.hankyung.com/article/2026122119586",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-21T09:22+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "3b229f6c7384",
+     "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+     "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+     "source": "CNBC",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-21T08:45+09:00",
+     "preview": "There are meaningless technical indicators, and there are meaningful ones.",
+     "also": [],
+     "title_ko": "데드크로스(death cross)와 같은 터무니없는 신호는 무시하세요. 시장의 회복력은 곳곳에서 나타나고 있습니다.",
+     "preview_ko": "의미 없는 기술적 지표도 있고, 의미 있는 기술적 지표도 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "708d1046f034",
+     "title": "Anthropic's developer backlash has officially broken a GitHub record",
+     "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-21T09:50+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "Anthropic의 개발자 반발이 공식적으로 GitHub 기록을 경신했습니다."
+    },
+    {
+     "id": "62ac0a4ffafc",
+     "title": "The year AI got better, and the backlash got worse",
+     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-21T08:34+09:00",
+     "preview": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a…",
+     "also": [],
+     "title_ko": "AI가 발전하고 반발이 심화된 한 해",
+     "preview_ko": "오늘, Verge의 수석 AI 기자인 헤이든 필드가 연말 AI 리뷰를 위해 다시 돌아왔습니다. 이번 리뷰에서는 AI에 대한 여러분의 질문과 저희가 AI를 어떻게 다루는지 자세히 살펴보겠습니다. 그리고 우리는..."
+    },
+    {
+     "id": "a7de0e012d46",
+     "title": "‘Dune’ director says ‘there’s no AI in the film’",
+     "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-21T06:48+09:00",
+     "preview": "\"If it replaces human creativity, then there's a problem.\"",
+     "also": [],
+     "title_ko": "'듄' 감독, \"영화에 AI는 없다\"고 밝혀",
+     "preview_ko": "\"인간의 창의성을 대체한다면 문제가 되겠죠.\""
+    },
+    {
+     "id": "a70539d6d2ed",
+     "title": "Tarry",
+     "link": "https://www.producthunt.com/products/tarry",
+     "source": "Product Hunt",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-20T15:19+09:00",
+     "preview": "A personal assistant that runs the AI on your own PC Discussion | Link",
+     "also": [],
+     "title_ko": "타리",
+     "preview_ko": "사용자 PC에서 AI를 실행하는 개인 비서 토론 | 링크"
+    },
+    {
+     "id": "bbc5bb7a87e2",
+     "title": "Quoting Maciej Cegłowski",
+     "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+     "source": "Simon Willison",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-20T06:53+09:00",
+     "preview": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote…",
+     "also": [],
+     "title_ko": "마치에이 체글로프스키(Maciej Cegłowski)의 말을 인용하자면,",
+     "preview_ko": "업무에서 AI 코딩 도우미를 사용한 참가자와 텍스트로만 AI 코딩 도우미와 상호작용한 참가자 간에는 큰 차이가 있었습니다. 코드를 작성한 모든 사람은…"
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "14578cd48bf9",
+     "title": "게임을 무료화하니 매출이 늘어나는 기적",
+     "link": "https://www.youtube.com/watch?v=cymbv1zVcEo",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-21T05:00+09:00",
+     "preview": "강연 소개 : 넥슨 입사 첫날, 창업주에게 “그건 대표님이 틀리셨습니다”라고 말했습니다. 밤새 만든 게임은 출시조차 못 했고, 500만 다운로드에 육박한 앱을 만들고도 10년간 키운 회사를 제 손으로 접었습니다. 그런데 지금 저는 부동산과 AI 분야에서 일하고 있습니다. 전혀 다른 길을…",
+     "also": []
+    },
+    {
+     "id": "52a23f022736",
+     "title": "불안할 땐 여기저기 말을 너무 많이 하지 마세요",
+     "link": "https://www.youtube.com/watch?v=-qk_SEIwRTE",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-20T16:11+09:00",
+     "preview": "불안할 땐 여기저기 말을 너무 많이 하지 마세요",
+     "also": []
+    },
+    {
+     "id": "b1200cd86658",
+     "title": "🍷와인 딱 이 정도만 알고 마시면 더욱 즐겁습니다! (입문자도 대환영~)",
+     "link": "https://www.youtube.com/watch?v=BY3e2QE_D7A",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-20T12:00+09:00",
+     "preview": "와인을 더 즐겁게 마시기 위한 가이드를 만들어봤습니다. 입문자 분들부터 평소 와인 즐기시는 분들까지 잘 활용해주세요! ⚠️이 영상에는 [퍼플독]의 유료 프로모션이 포함되어 있습니다. ✨퍼플독 와인 구독 서비스 와인 선택은 더 쉽게, 와인 취향은 더 깊게. 아직 만나지 못한 인생와인, 퍼…",
+     "also": []
+    },
+    {
+     "id": "1159f56bb71c",
+     "title": "AI를 잘 쓰는 사람은 질문을 안 한다? 99%는 모르는 챗GPT AI 활용법 ㅣ Ep. 책과사람 226 (김덕진 소장 1부)",
+     "link": "https://www.youtube.com/watch?v=0BkVK0cOBRk",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-20T10:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 김덕진 소장님과 AI 제대로 쓰는 법에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. AI를 제대로 쓰고 싶은 사업자·대표님·프리랜서라면 주목! 필요한 앱만 골라 쓰…",
+     "also": []
+    },
+    {
+     "id": "095caaa582bd",
+     "title": "이번주 출시된 GPT 업데이트가 압도적인 이유ㅣ테크인사이드 EP.3",
+     "link": "https://www.youtube.com/watch?v=_NDUEhWL4II",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-20T10:00+09:00",
+     "preview": "오늘은 성균관대학교 화학공학부 권석준 교수님을 모시고 GPT-6.3의 등장이 AI 산업에 가져올 지각변동과 인간의 지능을 넘어서는 AI 시대, 인류가 마주하게 될 미래에 대해 들어봤습니다. 영상이 유익했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #지식인사이드 #권석준…",
+     "also": []
+    },
+    {
+     "id": "94d3db099712",
+     "title": "“미리 팀장이 된 상태로 신입 입사해야 한다” (김덕진 소장)",
+     "link": "https://www.youtube.com/watch?v=4R-grAsjJYc",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-20T07:00+09:00",
+     "preview": "“입사는 안했지만 미리 팀장이 돼야 해.” 김덕진 IT커뮤니케이션연구소장이 대학생들에게 하는 조언입니다. 100달러짜리 AI 서비스를 구독해 에이전트 팀을 꾸리고 일을 시켜보라는 것이죠. AI로 딸깍 한 번 하면 누구나 80점짜리 결과물을 만들어낼 수 있는 시대, AI를 쓸수록 더 똑똑…",
+     "also": []
+    },
+    {
+     "id": "1c6124c5a472",
+     "title": "무앗딥? 리산 알 가입? [듄: 파트 3] 이름 속 숨겨진 진짜 의미",
+     "link": "https://www.youtube.com/watch?v=EbaowFeiaAw",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-19T09:00+09:00",
+     "preview": "오늘은 최근 개봉한 듄: 파트 3를 보고 얘기를 해봤습니다! 액션 씬은 뒤에 몰려있고 서사가 중요한 영화였던 거 같습니다!ㅎ 궁그미분들은 보실 건가요? 채널에 가입하여 혜택을 누려보세요. 배우는 즐거움이 있는 본격 취미 탐구 라이프 채널! 조승연의 탐구생활 🕵🏻‍♂️ 조승연 insta…",
+     "also": []
+    },
+    {
+     "id": "eb6ffed61b96",
+     "title": "“말을 많이 안해도 느껴져요” 사회적 지능 높은 사람의 말투 특징 3가지",
+     "link": "https://www.youtube.com/watch?v=UkObeJqFAhI",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-18T22:00+09:00",
+     "preview": "말을 많이 안 해도 느껴지는, 사회적 지능이 높은 사람들의 말투 특징 3가지! 지난주 '사회적 지능 낮은 사람의 말투' 영상의 해결편입니다. 오늘의 대화부터 바로 적용해보세요!! 내 대화 수준을 확인할 수 있는 '대화 지능 테스트'도 해보세요! ▶ 대화 지능 테스트 하러 가기 📖 신간…",
+     "also": []
+    },
+    {
+     "id": "fb16fa9dec48",
+     "title": "\"안 되면 다른 거 하면 되죠\" 메타코미디 성공 전략",
+     "link": "https://www.youtube.com/watch?v=rbdoHdN4O2k",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-18T08:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "3f38c724eef3",
+     "title": "비비고·마켓오 만든 노희영이 1년 동안 작정하고 만든 새 브랜드 최초공개 (브랜드 만드는 법 7단계)",
+     "link": "https://www.youtube.com/watch?v=qxGmblJz6h8",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-17T18:45+09:00",
+     "preview": "안녕하세요 깍지님들👋🏻 오늘은 제가 1년 동안 작정하고 준비한 새 브랜드 '서울호랭이'를 처음으로 공개합니다 일본에 가면 꼭 사 오는 과자가 있듯이 한국에 왔다 돌아갈 때 꼭 하나 사 가고 싶은 선물, 그런 디저트를 직접 만들어보고 싶었어요 브랜드는 그냥 예쁘게 만든다고 되는 게 아니에…",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
