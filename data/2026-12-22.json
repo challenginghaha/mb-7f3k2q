@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-22",
+ "generated": "2026-12-22T12:26+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "af23e2141b0f",
+     "title": "청년층 연평균 소득 3천184만원…10명 중 1명꼴 주택 소유",
+     "link": "https://www.yna.co.kr/view/AKR20261222092300002",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-22T12:00+09:00",
+     "preview": "(세종=연합뉴스) 이미령 기자 = 지난해 근로·사업소득이 있는 청년층(15∼39세)의 연간 평균소득은 3천184만원으로 중장년층(40∼64세)의...",
+     "also": []
+    },
+    {
+     "id": "8147a6458583",
+     "title": "강남3구 아파트값 하락…중랑·금천구는 상승",
+     "link": "https://biz.chosun.com/industry/business_info/2026/12/22/ERYXGUWGJZH6RPLI2TYA52BGUQ/",
+     "source": "조선비즈",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-22T11:40+09:00",
+     "preview": "12월 첫째 주 서울 아파트 매매시장은 지역별로 다른 흐름을 나타냈다. 강남·서초·송파구에서는 가격 하락세가 이어진 반면 중랑구와 금천구 등 일부 지역의 매매가격은 상승했다. 한국부동산원의 ‘2026년 12월 첫째 주(12월 7일 기준) 주간 아파트가격 동향’을 보면 강남·서초·송파·강…",
+     "also": []
+    },
+    {
+     "id": "1ec05ea95468",
+     "title": "“엄마, 돈 좀 더 보내줄 수 있을까”…자취생들 ‘비명’ 지르게 만든 오피스텔 월세",
+     "link": "https://www.mk.co.kr/news/realestate/12240135",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-22T11:22+09:00",
+     "preview": "서울 오피스텔 평균 월세 97만원 월세 선호·전세난 맞물린 결과 주거비 부담 당분간 이어질 듯최근 서울 오피스텔 평균 월세가 관리비를 제외하고도 100만원 선에 육박하고 있는 것으..",
+     "also": []
+    },
+    {
+     "id": "3ca33def7d4d",
+     "title": "中 부동산 대기업 주가 줄줄이 1위안 붕괴…'2차 상폐 물결' 오나",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qUVM3bFlmTjhVSU96U1p4eE84bXI1eFhyMkZvMnR3SklUWFhyeTM0T2lxdEtMbE9fTEZITWtQOVVhc3U3bnlVaUE1MmVvMV9hQzFWRk1YeGt6QVdjd1llRmJhVW9EcUhR0gFuQVVfeXFMTng1dkNhS0hkS012VkJON1RzYXNnTktjdmFSNk9YaUt0ZWtBZklVbHFwamdpa1NoR281T3p2cEpLV2gyWUxrY0dyaUEwTFlsbm9pc3VHZVdKdGtVaHJPNmJGZmNkSnByem1UN2Z6eXc?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-22T10:47+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "542a5768e6c7",
+     "title": "아파트 관리비도 '규모의 경제'…'1000세대' 넘으면 싸진다",
+     "link": "https://www.hankyung.com/article/2026122246826",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-22T10:21+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "eea7e022479d",
+     "title": "민병덕·복기왕 의원, 23일 주택공급 촉진 위한 지주택 제도 개선 토론회",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkMm1sSmROb2JLLWdyMFI5QVhBVi0yWXVCcTc4ekh0QllsLWhOVFg2TFdsM1RSSEFNcUpjeWJySXVOMWZ3LWVtdGtpM3FtS18tS0RNc0p6V1BLVmZSd0FuSG5sVm5wTy1hbVp3V293?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-22T10:20+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "f2b8764917ad",
+     "title": "'0' 하나의 비극?...6억 아파트가 41억에 낙찰 [나우쇼츠]",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5icnpCRkdJNGlldDlwQ1g3LWFXeW5rb0tEa0xNd3VTZnFLZGZpdjNUSUZQVmV0NmlDNkZHZXF5alBSRndVU0hDaXFzLVhLVHlfejNiNjBqMVFLa2lZUDdyNTY3M0FKZkQ3NFpzZ2EzV1VpQzdMSVE?oc=5",
+     "source": "YTN",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-21T12:20+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "a0a60adf8ee4",
+     "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+     "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+     "source": "CNBC",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-22T11:53+09:00",
+     "preview": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+     "also": [],
+     "title_ko": "의회가 테러, 사망, 전쟁 및 군사 작전에 대한 예측 시장 이벤트 계약을 금지하는 법안을 통과시켰습니다.",
+     "preview_ko": "이 법안은 미국 게임 협회(American Gaming Association)가 반대표를 던지도록 요청한 후 월요일에 구두 투표를 통해 하원을 통과했습니다."
+    },
+    {
+     "id": "64960752b773",
+     "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+     "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+     "source": "CNBC",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-22T11:48+09:00",
+     "preview": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+     "also": [],
+     "title_ko": "중국의 사상 최저 수준 채권 수익률이 일본식 침체 우려를 불러일으키고 있습니다.",
+     "preview_ko": "가계가 지출보다는 저축을 하고 기업들이 대출을 꺼리는 상황에서 투자자들은 과잉 유동성을 점점 더 정부 채권으로 돌리고 있습니다."
+    },
+    {
+     "id": "27ef921aedc5",
+     "title": "Neil Subin buys $2.5 million of Optimum Communications stock",
+     "link": "https://www.investing.com/news/insider-trading-news/neil-subin-buys-25-million-of-optimum-communications-stock-93CH-5099364",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-22T11:45+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "Neil Subin, Optimum Communications 주식 250만 달러어치 매수"
+    },
+    {
+     "id": "ec92eb3bbdf8",
+     "title": "[오전시황] 반도체 투심 악화에 출렁이는 코스피...전날보다 1.7% 빠졌다",
+     "link": "https://www.hankyung.com/article/202612225109i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-22T11:43+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "796ad685723d",
+     "title": "고선가 선박에 '바다 위 원전'까지…한화오션 목표주가 7만원 넘을까",
+     "link": "https://www.hankyung.com/article/202612224997i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-22T11:20+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "139e0500aea2",
+     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+     "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-22T11:18+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "DeepSeek의 가격 정책이 Anthropic이 정부 규제에 영향을 미치도록 유도할 수 있음"
+    },
+    {
+     "id": "c051e19295ca",
+     "title": "Quoting Artificial Analysis",
+     "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+     "source": "Simon Willison",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-22T08:59+09:00",
+     "preview": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half t…",
+     "also": [],
+     "title_ko": "인공 분석 인용",
+     "preview_ko": "Anthropic이 Claude Opus 5.6과 Claude Sonnet 5.6을 출시했습니다. Opus 5.6은 Artificial Analysis Intelligence Index에서 1위를 차지했으며, 이는…"
+    },
+    {
+     "id": "73718ec6f837",
+     "title": "Nvidia scandal propels Congress to crack down on chip exports",
+     "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-22T08:05+09:00",
+     "preview": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in…",
+     "also": [],
+     "title_ko": "Nvidia 스캔들로 인해 의회가 칩 수출 단속에 나서다",
+     "preview_ko": "엔비디아에서 발생한 대규모 보안 스캔들로 인해 의원들이 단합하여 의회가 도널드 트럼프 대통령에게 세 가지 반도체 수출 통제 법안을 제출했습니다."
+    },
+    {
+     "id": "70e02b673f88",
+     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+     "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-22T06:55+09:00",
+     "preview": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of thei…",
+     "also": [],
+     "title_ko": "마이크로소프트 CEO, AI 랩이 사이버 보안 위기를 조성한 후 이를 통해 수익을 창출하고 있다고 비난",
+     "preview_ko": "지난 일요일, 사티아 나델라는 자신의 개인 블로그에 올린 글에서 AI 연구소들이 이러한 상황을 초래한 것뿐만 아니라, AI 연구소들의 위기를 이용해 수익을 창출한 것에 대해서도 경고했습니다."
+    },
+    {
+     "id": "a1a890e0b687",
+     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+     "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+     "source": "Hugging Face",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-22T03:12+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "DFlash2 드래프터가 탑재된 노트북 및 휴대폰에서 최대 4.5배 빠른 LFM3"
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "c1d8f6e39036",
+     "title": "부부 대화가 안 되는 진짜 이유",
+     "link": "https://www.youtube.com/watch?v=7yi4e9ETCu0",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-22T12:00+09:00",
+     "preview": "\"명품과 명작, 결국 같은 원리입니다.\" 여러분은 어떤 기준으로 옷을 사시나요? 💡 오늘 세바시45에서는, 새벽에는 도스토옙스키를 번역하고 낮에는 패션 사업을 해 온 김정아 대표와 함께 옷에 담긴 인간의 욕망과 패션으로 읽는 인문학을 이야기합니다. 🎙️ 김정아 | 박사 · 스페이스눌 대…",
+     "also": []
+    },
+    {
+     "id": "c12a7a05bde1",
+     "title": "SKT가 대학생의 시험 기간을 챙긴 이유",
+     "link": "https://www.youtube.com/watch?v=1MOH-7ZRc1w",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-22T08:04+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "32845b09dbc7",
+     "title": "부자들이 절대로 알려주지 않는 하루를 허투루 보내지 않는 법",
+     "link": "https://www.youtube.com/watch?v=0pwxaM7bbs8",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-21T19:52+09:00",
+     "preview": "부자들이 절대로 알려주지 않는 하루를 허투루 보내지 않는 법",
+     "also": []
+    },
+    {
+     "id": "080d9b7c64a7",
+     "title": "언론에 알려진 것보다 심각하다는 한국의 해킹 상황ㅣ지식인 클래스 EP.46 (김승주 교수)",
+     "link": "https://www.youtube.com/watch?v=L9g9jfEOakA",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-21T19:12+09:00",
+     "preview": "오늘은 암호학자 김승주 교수님을 모시고 AI 시대에 급증하는 해킹의 실태와 우리의 자산과 개인정보를 지키기 위한 보안 대책에 대해 알아봤습니다. 영상이 유익했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #김승주 #지식인사이드 #지식인클래스 #AI #해킹 #개인정보 #비트…",
+     "also": []
+    },
+    {
+     "id": "76cebb24622f",
+     "title": "‘A2A’ 개인 에이전트 응대할 기업 에이전트 쏟아진다 (김덕진 소장)",
+     "link": "https://www.youtube.com/watch?v=9T0cfk_Q-2c",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-21T18:00+09:00",
+     "preview": "AI로 앱도 만들고 업무도 자동화했는데 그래서 우리 회사의 경쟁력은 얼마나 높아졌을까요? 매달 AI 구독료를 내면서 나는 얼마나 더 똑똑해졌을까요? 김덕진 IT커뮤니케이션연구소장은 2027년을 '어느 분야에서든 청구서를 받는 해'라고 전망합니다. 챗GPT가 등장한 이후 4년간 AI에 대…",
+     "also": []
+    },
+    {
+     "id": "24a6633ce8f7",
+     "title": "\"세계서 100만 부 팔린 소설\" 전 세계 독자가 K-소설에 열광하는 이유 ㅣ Ep. 책과사람 227 (황보름 작가)",
+     "link": "https://www.youtube.com/watch?v=XMsI04H1usk",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-21T18:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 황보름 작가님과 전 세계를 감동시킨 소설에 대해 이야기 나눴습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. — “필굿 소설의 진화된 버전이자, 개인의 위로를 넘어 시대적 차원의…",
+     "also": []
+    },
+    {
+     "id": "b1200cd86658",
+     "title": "🍷와인 딱 이 정도만 알고 마시면 더욱 즐겁습니다! (입문자도 대환영~)",
+     "link": "https://www.youtube.com/watch?v=BY3e2QE_D7A",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-20T12:00+09:00",
+     "preview": "와인을 더 즐겁게 마시기 위한 가이드를 만들어봤습니다. 입문자 분들부터 평소 와인 즐기시는 분들까지 잘 활용해주세요! ⚠️이 영상에는 [퍼플독]의 유료 프로모션이 포함되어 있습니다. ✨퍼플독 와인 구독 서비스 와인 선택은 더 쉽게, 와인 취향은 더 깊게. 아직 만나지 못한 인생와인, 퍼…",
+     "also": []
+    },
+    {
+     "id": "1c6124c5a472",
+     "title": "무앗딥? 리산 알 가입? [듄: 파트 3] 이름 속 숨겨진 진짜 의미",
+     "link": "https://www.youtube.com/watch?v=EbaowFeiaAw",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-19T09:00+09:00",
+     "preview": "오늘은 최근 개봉한 듄: 파트 3를 보고 얘기를 해봤습니다! 액션 씬은 뒤에 몰려있고 서사가 중요한 영화였던 거 같습니다!ㅎ 궁그미분들은 보실 건가요? 채널에 가입하여 혜택을 누려보세요. 배우는 즐거움이 있는 본격 취미 탐구 라이프 채널! 조승연의 탐구생활 🕵🏻‍♂️ 조승연 insta…",
+     "also": []
+    },
+    {
+     "id": "eb6ffed61b96",
+     "title": "“말을 많이 안해도 느껴져요” 사회적 지능 높은 사람의 말투 특징 3가지",
+     "link": "https://www.youtube.com/watch?v=UkObeJqFAhI",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-18T22:00+09:00",
+     "preview": "말을 많이 안 해도 느껴지는, 사회적 지능이 높은 사람들의 말투 특징 3가지! 지난주 '사회적 지능 낮은 사람의 말투' 영상의 해결편입니다. 오늘의 대화부터 바로 적용해보세요!! 내 대화 수준을 확인할 수 있는 '대화 지능 테스트'도 해보세요! ▶ 대화 지능 테스트 하러 가기 📖 신간…",
+     "also": []
+    },
+    {
+     "id": "3f38c724eef3",
+     "title": "비비고·마켓오 만든 노희영이 1년 동안 작정하고 만든 새 브랜드 최초공개 (브랜드 만드는 법 7단계)",
+     "link": "https://www.youtube.com/watch?v=qxGmblJz6h8",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-17T18:45+09:00",
+     "preview": "안녕하세요 깍지님들👋🏻 오늘은 제가 1년 동안 작정하고 준비한 새 브랜드 '서울호랭이'를 처음으로 공개합니다 일본에 가면 꼭 사 오는 과자가 있듯이 한국에 왔다 돌아갈 때 꼭 하나 사 가고 싶은 선물, 그런 디저트를 직접 만들어보고 싶었어요 브랜드는 그냥 예쁘게 만든다고 되는 게 아니에…",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
