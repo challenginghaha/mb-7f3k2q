@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-24T11:52+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "df3ec88f56b1",
+     "title": "GS건설, 자이 서체 '자이산스_결' 공개…\"건축·삶의 결 형상화\"",
+     "link": "https://www.yna.co.kr/view/AKR20261224070300003",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-24T11:24+09:00",
+     "preview": "(서울=연합뉴스) 서미숙 기자 = GS건설은 아파트 브랜드 '자이(XI)'의 브랜드 아이덴티티를 담은 전용서체 '자이산스_결(XI Sans Gy...",
+     "also": []
+    },
+    {
+     "id": "186a29c84b67",
+     "title": "“10채 중 4채 30년 노후주택”…익산 신규 공급 단지 보니",
+     "link": "https://www.mk.co.kr/news/realestate/12242063",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-24T11:19+09:00",
+     "preview": "익산 노후주택 비율, 전국 평균 12.5%↑ 인접 전주(33.2%)·군산(39.6%) 웃돌아 세경1차 재건축 ‘두산위브 트레지움 익산’ 선착순 동·호지정 계약전북 익산시의 주택 노..",
+     "also": []
+    },
+    {
+     "id": "71eb1a99e1ef",
+     "title": "“AI 플랫폼 사업 확대·수익성 강화”…제논, 24일 코스닥 상장",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/24/I3OWJ4F77ZB2ZBPCDFBWJJNJWQ/",
+     "source": "조선비즈",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-24T10:54+09:00",
+     "preview": "생성형 인공지능(AI) 솔루션 전문기업 제논이 24일 코스닥 시장에 신규 상장했다. 제논은 상장을 계기로 기업용 AI 플랫폼 공급을 확대하고 자체 AI 데이터센터 구축 등을 통해 수익성을 강화할 계획이다. 제논은 앞서 진행한 기관투자자 대상 수요예측과 일반투자자 대상 공모주 청약에서 각…",
+     "also": []
+    },
+    {
+     "id": "c9cc496b7c3f",
+     "title": "\"플랜트 경쟁력 제고\"…DL이앤씨, 플랜트 임원 4명 신규 선임",
+     "link": "https://www.hankyung.com/article/202612240223i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-24T10:49+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "fd440ef3e11e",
+     "title": "'아늑호텔' 키운 TS인베…278억 펀드로 첫 부동산 연계 투자",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyM2RyeExucWdUd0lDdUdyejN5YVBuTVlYQlo0M2ZHVEtOc2dBa05uM2JpS0dMTnBSSFFIZG1PSE5FTklqUFVjNk5yMFptaVFjdnZVYXNlbDZlSkNTT1lUa1dFTUZfRmxkWFHSAW9BVV95cUxNam5RamtBb2tPZUtES25KTGswd05OM2RGRXpsNGRhUnltckwxQVd1QWRrZFZCR1RDTlJwSWlwV0hLbHJjQmRIMC1Ja18yZHRFSjgzMDZWVHZtMXpqTUdZY2pGeE1zUWZKcXl1SF9ta00?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-24T10:43+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "f771d030604a",
+     "title": "공공기관 떠난 땅에는 주택 공급...2차 이전 과제는?",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80U0F2YkRyMExKT3VXaThNUmc0SjV0Ums3b2JRaVNyMGFSZGdFUkJ3MDM2Y210WG12aHJNVWxUWlB3NVpma3ZhUHdFRW55YXRFanl3M0Q3QmIwbFJoUlE?oc=5",
+     "source": "YTN",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-24T00:09+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "d253a54805d5",
+     "title": "이 대통령, 부동산 불법투기 대책회의 주재… 부동산감독원 설립 논의",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hZXVkaVNzVHVYaGN1QnZvRnh4Nm90Ml8yMk84N1B0SWhOaVhhc2hNYmYyYzdXSThwZzdZY1BkbjFHWkVKZFR0Z2JxcWUwNEVvOHdUY3gxNnNpMnQ2YkhlaDNqdzVWZjdCNm83QlVGQ1JVSEXSAXNBVV95cUxPYWV1ZGlTc1R1WGhjdUJ2b0Z4eDZvdDJfMjJPODdQdEloTmlYYXNoTWJmMmM3V0k4cGc3WWNQZG4xR1pFSmRUdGdicXFlMDRFbzh3VGN4MTZzaTJ0NmJIZWgzanc1VmY3QjZvN0JVRkNSVUhF?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-23T19:10+09:00",
+     "preview": "",
+     "also": [
+      {
+       "source": "머니투데이",
+       "title": "李대통령, 부동산 불법투기 대책회의 주재…'부동산감독원' 논의",
+       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvLXhmNXAxNThYRHgxcXJOWVNDSW9SRTVKV0JLMWRtMGFZV0tFNUlaaXZFSDhTOWdlTG1Ob3BGVE04VVhWdndtajljby13YU9nWjFXd3g0OF9GTU9uXy1icy1xOUg0Rl9kWWM2SdIBckFVX3lxTE5yb1ZPbkRaOFlSWDVmWER3eVN2ZkVFbjJvQ0N1X1FrOU4zQ19LQkZZX3YzbXNEakpvWDA0aDRUSFNPTUlpVm40cDBnYlBzTmZTZ1hDZHBpZXhmRWtPZTNrRlVUVjJoWmxCQzlCSk8xdjdIUQ?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "67108e9eef73",
+     "title": "AI 위조 수료증 적발…한국부동산마케팅협회, 진위 확인 페이지 개설",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80UV9HX0l5cnBlZ0Zvc0J0bUtNLWRjcFlCeHkzcFFlUmJtcDlxRUFTdnRZaHVjSV9xdUFFdnN1S1lTTkZFNnI4NnlxZTVWZ2gxcTJKNnlB?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-23T16:09+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "3fd7e9a9a6e6",
+     "title": "NightFood Holdings CEO buys preferred stock for $10",
+     "link": "https://www.investing.com/news/insider-trading-news/nightfood-holdings-ceo-buys-preferred-stock-for-10-93CH-5103631",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-24T11:31+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "NightFood Holdings CEO가 10달러에 우선주를 매수"
+    },
+    {
+     "id": "c1214f857f65",
+     "title": "US, China trade truce lends Christmas lift to stocks",
+     "link": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-24T11:18+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "미중 무역 휴전, 크리스마스 연휴에 주가 상승 견인"
+    },
+    {
+     "id": "5b53c1821070",
+     "title": "백화점 주식 반토막 날 때 나홀로 '껑충'…불황에 빛났다",
+     "link": "https://www.hankyung.com/article/202612238121i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-24T10:07+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "d17b0e7a92f9",
+     "title": "빚내서 회사 주식 샀다가…루닛 경영진 '312억 매도' 예고 [종목+]",
+     "link": "https://www.hankyung.com/article/2026122498976",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-24T09:44+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "417c3848475b",
+     "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+     "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+     "source": "CNBC",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-24T09:40+09:00",
+     "preview": "Bitmine is down about 51% this year, while ether is down 48%.",
+     "also": [],
+     "title_ko": "톰 리, 비트마인 주식 및 이더리움 급락 속 1억 8,800만 달러 규모의 비트마인 보상 패키지 옹호",
+     "preview_ko": "비트코인은 올해 약 51% 하락했고, 이더리움은 48% 하락했습니다."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "8190fc6149ec",
+     "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+     "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-24T08:53+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "Opus 5.6이 Opus 5.5를 제치고 가장 관대한 모델이 되었습니다."
+    },
+    {
+     "id": "544dbd742c34",
+     "title": "No human in the loop",
+     "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-24T08:13+09:00",
+     "preview": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enro…",
+     "also": [],
+     "title_ko": "인간 개입 없음",
+     "preview_ko": "Timeback은 \"40년 동안 제가 만든 제품 중 단연 최고의 제품\"입니다. - 조 리먼트, 2025년 8월 Colossus와의 인터뷰. 여러분이 새로 등록한..."
+    },
+    {
+     "id": "afb5de3acfc7",
+     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-24T07:19+09:00",
+     "preview": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+     "also": [],
+     "title_ko": "샘 알트먼, 새로운 연방 기관 설립을 제안하며 AI 안전은 '연방 정부의 관심을 필요로 한다'고 말함",
+     "preview_ko": "\"모델은 이제 몇 가지 중요한 측면에서 사람들보다 더 똑똑합니다.\"라고 Altman은 X에 올린 게시물에서 썼습니다."
+    },
+    {
+     "id": "1fee6f221105",
+     "title": "Quoting Boris Cherny",
+     "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+     "source": "Simon Willison",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-23T19:29+09:00",
+     "preview": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than…",
+     "also": [],
+     "title_ko": "보리스 체르니(Boris Cherny)의 말 인용",
+     "preview_ko": "2025년 2월 Claude Code가 출시되었을 때, Claude는 Anthropic에서 병합된 코드의 10% 미만을 작성했습니다. 15개월 후, Claude는 ... 이상의 코드를 작성했습니다."
+    },
+    {
+     "id": "13a1c4e971ef",
+     "title": "Lelu",
+     "link": "https://www.producthunt.com/products/lelu-ai",
+     "source": "Product Hunt",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-23T15:23+09:00",
+     "preview": "Guardrails for Claude Code, Codex and AI Agents Discussion | Link",
+     "also": [],
+     "title_ko": "렐루",
+     "preview_ko": "Claude Code, Codex 및 AI 에이전트에 대한 가드레일 논의 | 링크"
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "1ae13700aba8",
+     "title": "코미디언 옆 기획자, 메타코미디 CM의 일",
+     "link": "https://www.youtube.com/watch?v=0pWxnfU64LE",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-24T08:00+09:00",
+     "preview": "김성구 CM 리드, 메타코미디의 이야기가 더 궁금하다면? [프롤로그] 코미디언 슈퍼스타를 만드는 사람들 👉 ① 정영준 \"상상력이 권력을 쟁취한다\" 👉 ② \"안 웃긴데 웃지마라\" CM이 해야 할 일 👉 ③ 숏박스부터 퍼펭단, IP에서 사업 캐는 법 👉 ④ 어색함도 콘텐츠가 된다, 오리지널…",
+     "also": []
+    },
+    {
+     "id": "63debaaba48a",
+     "title": "예일대 교수가 말하는 진짜 좋은 부모의 '3가지' 태도ㅣ 글로벌초대석 EP.18 『뉴욕 촬영 』",
+     "link": "https://www.youtube.com/watch?v=luocCI7NFLw",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T21:06+09:00",
+     "preview": "오늘은 마크 브래킷 교수님을 모시고 부모가 자녀의 감정을 판단하지 않고 '감정 과학자'로서 올바르게 다스리는 법에 대해 들어봤습니다. 영상이 유익 했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #지식인사이드 #마크브래킷 #감정교육 #감성지능 #자녀교육 #감정 #자식 00…",
+     "also": []
+    },
+    {
+     "id": "529fc9fd24cd",
+     "title": "요즘 사람들이 크게 빠져있는 착각",
+     "link": "https://www.youtube.com/watch?v=LouA4xKbpsk",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T20:43+09:00",
+     "preview": "요즘 사람들이 크게 빠져있는 착각",
+     "also": []
+    },
+    {
+     "id": "1a3c99c10fe3",
+     "title": "번역? 공부? 젠틀몬스터 인텔리전트 아이웨어 실사용 후기",
+     "link": "https://www.youtube.com/watch?v=9ZUOLgl3uOA",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T19:00+09:00",
+     "preview": "오늘은 웨어러블 AI의 미래, 젠틀몬스터의 인텔리전트 아이웨어를 체험해 봤습니다. 도슨트 기능부터 실시간 번역까지 신기한 부분들이 많았는데요 궁그미분들도 체험하고 싶으신가요? *이 영상에는 젠틀몬스터의 유료광고가 포함되어 있습니다 👓 젠틀몬스터 공식 웹사이트 ✔ 하우스 노웨어 서울/도산…",
+     "also": []
+    },
+    {
+     "id": "5dc0d17c481e",
+     "title": "“아무리 쉬어도 피곤하다면..” 뇌 과학 권위자가 말하는 뇌에 좋은 진짜 휴식법 ㅣ Ep. 책과사람 228 (김대수 교수)",
+     "link": "https://www.youtube.com/watch?v=u4TNvjNmN0I",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T18:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 김대수 교수님과 뇌 유형 파악하는 법에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. 📖 김대수 교수님의 ‘어텐션’ - 교보문고: - 예스24: - 알라딘: 00:0…",
+     "also": []
+    },
+    {
+     "id": "ba8b72ff56ef",
+     "title": "“똑같은 치아인데 의사마다 말이 다를까요?” 치아를 잘 아는 의사도 모르는 한 가지 | 이중석 연세대학교 치과대학병원 치주과 교수 | 세바시 2181회",
+     "link": "https://www.youtube.com/watch?v=RmfI4-J9xAY",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T18:00+09:00",
+     "preview": "강연 소개 : 임플란트 수술을 매일 하는 치주과 치과의사지만, 저는 환자분이 \"알아서 해주세요\"라고 하실 때 가장 걱정됩니다. 이를 뽑는 건 돌이킬 수 없는 결정인데, 엑스레이에는 치아 상태만 보일 뿐 그 사람의 형편과 일상은 보이지 않으니까요. 그래서 국내 12개 병원 환자 약 1,2…",
+     "also": []
+    },
+    {
+     "id": "63c05f2354b8",
+     "title": "🤑2026 금융생활 감정보고서에서 보이는 6가지 인사이트 | 돈에 관한 희로애락",
+     "link": "https://www.youtube.com/watch?v=2rXOOeNApoo",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T18:00+09:00",
+     "preview": "케이뱅크에서 발행한 [2026 금융생활 감정보고서]를 보면서 한국인들이 느꼈던 돈에 대한 희로애락에 대해 얘기해봤습니다. ⚠️이 영상에는 [케이뱅크]의 유료 프로모션이 포함되어 있습니다. 🤔케이뱅크 「2026 금융생활 감정보고서」 전문이 궁금하다면? 👉 0:00 인트로 1:36 돈에 대…",
+     "also": []
+    },
+    {
+     "id": "0db673ecf0be",
+     "title": "삼성 엔지니어 출신이 IT 대안학교 세운 이유 (송영광 디랩 대표)",
+     "link": "https://www.youtube.com/watch?v=VlMTZQz932g",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T18:00+09:00",
+     "preview": "입시와 고시 등 각종 시험판에서 AI 부정행위가 화제가 된 가운데 학교와 교육의 역할에 대한 질문이 커지고 있습니다. AI가 답을 알려주고 학습까지 돕는 지금, 학교가 아이들에게 무엇을 가르쳐야 하는지 다시 묻게 되는 건데요. 소프트웨어 교육부터 시작해 '청소년 창업가'를 기르는 IT…",
+     "also": []
+    },
+    {
+     "id": "361d94ba89a8",
+     "title": "다정하려다 망한 느끼한 말투 특징 (굿파트너 배우 지승현)",
+     "link": "https://www.youtube.com/watch?v=QnPgVCz5wiU",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-22T22:00+09:00",
+     "preview": "한 끗차이로 느끼해지기 쉬운 말투가 있습니다. 다정한 말, 느끼한 말, 차가운 말투를 프로답게 교정하는 방법까지! 드라마 '굿파트너'의 국민 불륜남이자, 사과 전문 배우 지승현님께 물었습니다. 배우 지승현님의 친근한 내향인이 궁금하시다면? ■ 예스24 ■ 알라딘 ■ 교보문고 오늘도 최널…",
+     "also": []
+    },
+    {
+     "id": "3f38c724eef3",
+     "title": "비비고·마켓오 만든 노희영이 1년 동안 작정하고 만든 새 브랜드 최초공개 (브랜드 만드는 법 7단계)",
+     "link": "https://www.youtube.com/watch?v=qxGmblJz6h8",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-17T18:45+09:00",
+     "preview": "안녕하세요 깍지님들👋🏻 오늘은 제가 1년 동안 작정하고 준비한 새 브랜드 '서울호랭이'를 처음으로 공개합니다 일본에 가면 꼭 사 오는 과자가 있듯이 한국에 왔다 돌아갈 때 꼭 하나 사 가고 싶은 선물, 그런 디저트를 직접 만들어보고 싶었어요 브랜드는 그냥 예쁘게 만든다고 되는 게 아니에…",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
