@@ -1,0 +1,347 @@
+{
+ "date": "2026-12-25",
+ "generated": "2026-12-25T11:42+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "34b1d46bac55",
+     "title": "서울 아파트 매매 수급 균형 눈앞...강남 매수세 2년11개월만에 최저",
+     "link": "https://www.mk.co.kr/news/realestate/12242755",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-25T11:33+09:00",
+     "preview": "12월 셋째 주 매매수급지수 100.8...10주 연속 하락 전세수급지수도 110.6으로 하락...수요 우위는 여전서울 아파트 매매시장의 수요 우위가 약해지면서 수요와 공급이 균형..",
+     "also": []
+    },
+    {
+     "id": "93595731c457",
+     "title": "LH, 약수역·장위12 등 서울 도심복합 4곳 7177가구 사업자 공모",
+     "link": "https://www.hankyung.com/article/202612251946i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-25T10:19+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "c3e0a1674e72",
+     "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
+     "link": "https://www.yna.co.kr/view/AKR20261223125300051",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-25T09:00+09:00",
+     "preview": "(부산=연합뉴스) 오수희 기자 = 주택도시보증공사(HUG)는 공기업 최초로 국제표준화기구(ISO)의 '부정행위 방지경영시스템(ISO 37003)...",
+     "also": []
+    },
+    {
+     "id": "dedab29353c2",
+     "title": "주담대 금리, 14년 8개월 만에 5%대 진입할까[한은 미리보기]",
+     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01321846645682128",
+     "source": "이데일리",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-25T06:00+09:00",
+     "preview": "은행권 주택담보대출(주담대) 평균금리가 14년 8개월 만에 연 5%대에 진입할지 주목된다. 지난 10월 단기 시장금리 상승 여파로 변동형 주담대 금리가 오르면서 주담대 평균금리는 5%에 바짝 다가섰다.서울 시내 한 금융기관 영업점에 게시된 주택담보대출 상품 현수막.(사진= 연합뉴스)25…",
+     "also": []
+    },
+    {
+     "id": "40962feef5fc",
+     "title": "\"전·월세 씨 안 말랐다\" 팩트체크 해보니...서민 대출은 '뚝'",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qRlFBVlhMMkphNXVNLWVZNXpEV3JBTDh1MnBvLW9iTDRnM0poT2tDOVBqWDFjNEpYNTVQM25aVHg0cUdRLVcwSF9SY0NPMU5BZUVRcUNvRWRNaVY5WmdwZ18xM2hWeHFKeVAyUWVOalM2ZmpzSGc?oc=5",
+     "source": "YTN",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-25T05:46+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "c647b36df233",
+     "title": "\"30억 벌 기회\" 14억 현금부자 웃는다?...디에이치 반포124, 새해 첫 청약",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jeDllZVhXNjZ3Wnh4N053ZFpBcmZBYWRWdzB5SEJwbUg2T3IyN1dpWkdEaXlaUXFObFpkcWpUcmo0TTExczFiNHpJdkZBLVhxak1obFp2M19IX2U1dE12QnZpNi1zZmEza0HSAW9BVV95cUxNUnhrYWZHcGlSZml5c3VzWFNodlNVTHJUTUhHbmx2UFRqYWZWMU85RnA5UERJcFBoRVJCYmlHVE9KZ3BvVFRMMTYxZXo0NGttcWo5N3QwQXo1SkhSUTYwUkxwQVFCaDYxSXoyNDdiaVU?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-25T04:30+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "d85028f0b49f",
+     "title": "서울 아파트값 하락에 집값 상승 기대도 꺾여",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vbENYcVJ2UVNMeE9LeVE5dTM1a0VwR29jNzZ4Y2ZPTXg0TmdtNTBSSkRSNjh1NTJVNFBfTkUtTmdOTUdITXR2VGozZXhDUWNRc1J5VXlB?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-25T00:05+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "4879d98bc2e4",
+     "title": "서울 아파트값 3년여 만에 최대 낙폭… 전셋값은 97주째 상승",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtN2JWNmx1RmdkOEtrVWhfdlBxaTVkdTZtcVRGa0VtYVRCb2p0T09PZWZ4dzU1LUZYSG4tV3lFeU4xRnJiOGFseWVEWkgzemdWbm5VSmtfZEtNMjVNMUhkYlBpdDkxM0R0M2hDU3J30gFzQVVfeXFMUGxTa1l6Z01Nb2NfQUp5LVlCMEhPbUlMcHlEZHM0VjUyMHY4bzVsU0NkT1FtSVZLUVFUY0Y2NHRhM3NwTTRxTUZONUVCUllDMUJVclU1UEVSdS1uY0RBSldnLW9UYndjRklUSGhxd2s4djBCNA?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-24T14:00+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "15b3fd36a876",
+     "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
+     "link": "https://www.hankyung.com/article/202612241223i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-25T09:04+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "0977a1aa5a7c",
+     "title": "5월에 주식 산 임원 90%가 손실…11월 공포에 사들인 임원은 75%가 웃었다",
+     "link": "https://www.hankyung.com/article/202612241217i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-25T09:01+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "566df0935660",
+     "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
+     "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-25T07:21+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "달러화 약세로 금 가격 상승, 투자자들은 미국 인플레이션 전망을 평가"
+    },
+    {
+     "id": "0e5f33dd6de8",
+     "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
+     "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-25T06:00+09:00",
+     "preview": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
+     "also": [],
+     "title_ko": "크리스마스에 주식시장이 열리나요? 우체국에서 우편물을 배달하나요?"
+    },
+    {
+     "id": "a4706cb61cce",
+     "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+     "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-25T04:08+09:00",
+     "preview": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
+     "also": [],
+     "title_ko": "SpaceX는 AI 구축에 가장 큰 기여를 하는 기업이며, 이러한 주식은 혜택을 볼 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "c556a47a1de8",
+     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+     "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-25T07:32+09:00",
+     "preview": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art an…",
+     "also": [],
+     "title_ko": "OpenAI의 반자본주의 시인 AI 에이전트를 옹호하며"
+    },
+    {
+     "id": "dd87d41dc2fa",
+     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-25T01:13+09:00",
+     "preview": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware…",
+     "also": [],
+     "title_ko": "Rabbit R1, OS3 소프트웨어 개편으로 '재탄생'"
+    },
+    {
+     "id": "d259095bd86a",
+     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+     "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-24T20:33+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "젠슨 황은 이제 Nvidia가 최첨단 AI 모델 기업이 될 것이라고 말합니다."
+    },
+    {
+     "id": "fb93d2a84feb",
+     "title": "PlainReq",
+     "link": "https://www.producthunt.com/products/plainreq",
+     "source": "Product Hunt",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-24T10:44+09:00",
+     "preview": "Local Git-native .http API client for VS Code & Cursor Discussion | Link",
+     "also": []
+    },
+    {
+     "id": "1fee6f221105",
+     "title": "Quoting Boris Cherny",
+     "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+     "source": "Simon Willison",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-23T19:29+09:00",
+     "preview": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than…",
+     "also": [],
+     "title_ko": "보리스 체르니(Boris Cherny)의 말 인용",
+     "preview_ko": "2025년 2월 Claude Code가 출시되었을 때, Claude는 Anthropic에서 병합된 코드의 10% 미만을 작성했습니다. 15개월 후, Claude는 ... 이상의 코드를 작성했습니다."
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "08c8ff996e0d",
+     "title": "\"영어 왕초보는 이렇게 공부해야 빠르게 말문이 트입니다\" 나이에 상관없이 언어를 배우는 가장 현실적인 방법 (빨모쌤 신용하 작가)",
+     "link": "https://www.youtube.com/watch?v=mbx2GUr7ZoM",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-25T10:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 신용하 작가님과 영어 공부하는 방법에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. 📖 빨모쌤의 영어회화 기초표현 100 교보: YES24: 알라딘: 00:00 오프…",
+     "also": []
+    },
+    {
+     "id": "042db3f0c336",
+     "title": "\"이미 개발 끝?\" 한국이 핵잠수함을 갖는 순간 벌어지는 일ㅣ지식인초대석: 합석 EP.33 (샤를세환 X 지현진 1부)",
+     "link": "https://www.youtube.com/watch?v=5-deAk98nIo",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-25T10:00+09:00",
+     "preview": "오늘은 샤를세환님, 지현진 연구원님을 모시고 ‘밀리터리 덕후’들이 뽑은 한국의 최강 무기에 대해 알아봤습니다. 영상이 유익했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #샤를세환 #지현진 #지식인사이드 #국방과학연구소 #무기 #방산 #잠수함 00:00 인트로 00:31…",
+     "also": []
+    },
+    {
+     "id": "219dbcfe50ee",
+     "title": "AI가 사람처럼 컴퓨터 다룬다! 웹과 앱, 키보드와 마우스는 필요없다?",
+     "link": "https://www.youtube.com/watch?v=miVtsS9tjfs",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-25T07:00+09:00",
+     "preview": "\"여기 빨간색으로 바꿔 봐, 한 칸 왼쪽으로.\" 옆자리 직원에게 하듯 말하면 AI가 내 컴퓨터를 직접 움직입니다. 오픈AI가 12월 14일 공개한 '스카이다이브'입니다. 사람처럼 화면을 보고 클릭하는 '컴퓨터 유즈'에 음성을 더했고, 화면을 실시간으로 보기 때문에 일하는 중간에 끼어들어…",
+     "also": []
+    },
+    {
+     "id": "fccff1de86a6",
+     "title": "의사가 알려주는, '나한테 가장 좋은 치료 선택하는 방법'",
+     "link": "https://www.youtube.com/watch?v=HEWzbpkDz2I",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-25T05:00+09:00",
+     "preview": "강연 소개 : 임플란트 수술을 매일 하는 치주과 치과의사지만, 저는 환자분이 \"알아서 해주세요\"라고 하실 때 가장 걱정됩니다. 이를 뽑는 건 돌이킬 수 없는 결정인데, 엑스레이에는 치아 상태만 보일 뿐 그 사람의 형편과 일상은 보이지 않으니까요. 그래서 국내 12개 병원 환자 약 1,2…",
+     "also": []
+    },
+    {
+     "id": "568bbbeaa5ff",
+     "title": "인생 꼬이기 전에 나타나는 위험 신호",
+     "link": "https://www.youtube.com/watch?v=O-BYPwCEnxA",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-24T19:56+09:00",
+     "preview": "인생 꼬이기 전에 나타나는 위험 신호",
+     "also": []
+    },
+    {
+     "id": "1b86fe8cea66",
+     "title": "낮에는 폭풍 쇼핑, 밤에는 도쿄 야경투어! 남다른 노희영의 가족여행",
+     "link": "https://www.youtube.com/watch?v=2YREuZ_oPm4",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-24T18:15+09:00",
+     "preview": "메리 크리스마스~ 깍지님들👋🏻 드디어 크리스마스 이브네요ㅎㅎ 다들 즐거운 시간 보내고 계신가요? 연말에 도쿄를 와야지만 즐길 수 있는 것들이 많은데요 크리스마스 마켓부터 거리를 밝히는 일루미네이션 그리고 다양한 쇼핑 리스트까지 그래서 오늘은 제가 출장으로도 많이 오고 여행으로도 많이 왔…",
+     "also": []
+    },
+    {
+     "id": "1ae13700aba8",
+     "title": "코미디언 옆 기획자, 메타코미디 CM의 일",
+     "link": "https://www.youtube.com/watch?v=0pWxnfU64LE",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-24T08:00+09:00",
+     "preview": "김성구 CM 리드, 메타코미디의 이야기가 더 궁금하다면? [프롤로그] 코미디언 슈퍼스타를 만드는 사람들 👉 ① 정영준 \"상상력이 권력을 쟁취한다\" 👉 ② \"안 웃긴데 웃지마라\" CM이 해야 할 일 👉 ③ 숏박스부터 퍼펭단, IP에서 사업 캐는 법 👉 ④ 어색함도 콘텐츠가 된다, 오리지널…",
+     "also": []
+    },
+    {
+     "id": "1a3c99c10fe3",
+     "title": "번역? 공부? 젠틀몬스터 인텔리전트 아이웨어 실사용 후기",
+     "link": "https://www.youtube.com/watch?v=9ZUOLgl3uOA",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T19:00+09:00",
+     "preview": "오늘은 웨어러블 AI의 미래, 젠틀몬스터의 인텔리전트 아이웨어를 체험해 봤습니다. 도슨트 기능부터 실시간 번역까지 신기한 부분들이 많았는데요 궁그미분들도 체험하고 싶으신가요? *이 영상에는 젠틀몬스터의 유료광고가 포함되어 있습니다 👓 젠틀몬스터 공식 웹사이트 ✔ 하우스 노웨어 서울/도산…",
+     "also": []
+    },
+    {
+     "id": "63c05f2354b8",
+     "title": "🤑2026 금융생활 감정보고서에서 보이는 6가지 인사이트 | 돈에 관한 희로애락",
+     "link": "https://www.youtube.com/watch?v=2rXOOeNApoo",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T18:00+09:00",
+     "preview": "케이뱅크에서 발행한 [2026 금융생활 감정보고서]를 보면서 한국인들이 느꼈던 돈에 대한 희로애락에 대해 얘기해봤습니다. ⚠️이 영상에는 [케이뱅크]의 유료 프로모션이 포함되어 있습니다. 🤔케이뱅크 「2026 금융생활 감정보고서」 전문이 궁금하다면? 👉 0:00 인트로 1:36 돈에 대…",
+     "also": []
+    },
+    {
+     "id": "361d94ba89a8",
+     "title": "다정하려다 망한 느끼한 말투 특징 (굿파트너 배우 지승현)",
+     "link": "https://www.youtube.com/watch?v=QnPgVCz5wiU",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-22T22:00+09:00",
+     "preview": "한 끗차이로 느끼해지기 쉬운 말투가 있습니다. 다정한 말, 느끼한 말, 차가운 말투를 프로답게 교정하는 방법까지! 드라마 '굿파트너'의 국민 불륜남이자, 사과 전문 배우 지승현님께 물었습니다. 배우 지승현님의 친근한 내향인이 궁금하시다면? ■ 예스24 ■ 알라딘 ■ 교보문고 오늘도 최널…",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
