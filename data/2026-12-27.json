@@ -1,0 +1,353 @@
+{
+ "date": "2026-12-27",
+ "generated": "2026-12-27T10:46+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "4bc88031929c",
+     "title": "부동산 상위 1% 문턱 34억원…전체 가구 중앙값의 20배",
+     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01344806645682784",
+     "source": "이데일리",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-27T10:28+09:00",
+     "preview": "지난해 3월 말 국내 가구가 부동산 자산 상위 1%에 들기 위한 기준선은 34억원으로, 1년 전보다 4억원 높아졌다. 같은 기간 부동산이 없는 가구까지 포함한 전체 가구의 부동산 자산 중앙값은 오히려 1000만원 낮아진 1억 7000만원이었다. 상위 1% 진입선과 전체 가구 중앙값의 격…",
+     "also": []
+    },
+    {
+     "id": "239a69c956eb",
+     "title": "진안 안천에 LH 임대주택 30가구 공급 추진…2028년 준공",
+     "link": "https://www.yna.co.kr/view/AKR20261227021200055",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-27T10:19+09:00",
+     "preview": "(진안=연합뉴스) 홍인철 기자 = 전북 진안군은 안천면의 주택난 해소와 지역 교육 기반강화를 위해 임대주택 30가구를 공급할 계획이라고 27일 ...",
+     "also": []
+    },
+    {
+     "id": "28b9b84f7159",
+     "title": "마천2구역, 3일 만에 조합설립인가… 뉴타운 지정 후 21년 만에 후속 절차",
+     "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/27/V7NUGEACU5BIJBH3JYKA2RT3TI/",
+     "source": "조선비즈",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-27T10:11+09:00",
+     "preview": "송파구 마천2구역 재개발사업의 조합설립인가가 3일 만에 처리됐다. 2005년 거여·마천 뉴타운 지정 이후 21년 만이다. 송파구는 마천2구역 재개발사업의 조합설립인가를 신청 3일 만에 처리했다고 27일 밝혔다. 조합설립인가 민원 처리 기간은 30일이다. 송파구는 재개발은 토지와 건축물의…",
+     "also": []
+    },
+    {
+     "id": "bc877dbe9860",
+     "title": "버팀목 기준 1억 높여도…서울 전세 4건 중 1건만 '4억 이하'",
+     "link": "https://www.hankyung.com/article/2026122735077",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-27T07:46+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "c559fae13394",
+     "title": "李 “전월세 늘었다”…따져보니 증가분 98%가 10곳에 쏠렸다",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ucXBHSkRsdi14MFBEUnpNdFRfa0cxbGk1OWVab25kOTV3NTR3VXBTZ09xaWJlRTRhQ0NMcGo3WHZwTWNvYnlBVjZTMjhoaU4wa1Z2SEhB?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-27T06:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "b7cea01928e4",
+     "title": "파나마서 45년 산 79세가 고국에서 노후를 택한 곳 … 온천·숲길 갖춘 고창타워",
+     "link": "https://www.mk.co.kr/news/realestate/12242943",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-27T05:30+09:00",
+     "preview": "45년 만에 고국으로 돌아온 어르신이 고른 집, 서울시니어스 고창타워얼마 전 고창타워에서 79세 어르신 한 분을 만났다. 파나마에서 45년을 살다가 노후를 보내기 위해 고국으로 돌..",
+     "also": []
+    },
+    {
+     "id": "6350be6474b1",
+     "title": "강남3구 '찬바람', 한강벨트로…\"살 사람 줄었다\" 서울 집값 2주째 '뚝'",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hQVF4RWdDT3NWdWJCWTR0OVBLMHoxWHpiUVFwQVJUcDFvR0E4Uk9ycy1HeWd4eXRrSi1nQi1jc0N6Z2NQb3NBUkhFa2tjeFhyaHhmdXhGZi1FNE5QaG52NFNIa2haVGppNHfSAW9BVV95cUxQMU1nelJXdHh1MFFPdU8tNVBCOWxCTmJHa2VtSFpqUmhaeGMyRUNON195bVZxaFI5dnF6dkxFT2lfV2dUYmxPQTk4RlNxV29SdEpGcFM4NURhYmVOQ3lYSm1EemMtMFZsUTZFeG9ERDQ?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-27T05:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "a42031623bf1",
+     "title": "송파구 다세대주택 화재로 7명 부상...이재민 숙소 즉각 지원",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1WUVsZU9kazJPRDM0TGY5T0p4MlR1aTV5SWZJY1BHMjR4RXM4LWQ5Q0tSRHVmNFNKS2dONVUxWEUybVZnWEhzS01BT0owbFdQSmdVd3Znd0xiSGRlOERGY2cwVmpFNnVfUWJvc0VR0gFzQVVfeXFMT3NTeTZMX1VubkE0eVNvV2JDQ0hLUlc4RFFYOUpCeWZBRERzMENWSzEwTzlpUl9kOEhtMDJvTVltbEI2MDg1MDlCUllfVzBxY2plSWdiX3M5aGdQS3FrMERaOU16d2d3Q1dZVFI2X0NyamlOaw?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-25T19:12+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "f678fd33022b",
+     "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
+     "link": "https://www.hankyung.com/article/2026122402796",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-27T09:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "a1b6e79d39af",
+     "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+     "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-27T06:20+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "러시아 주식은 교역 마감 시점보다 낮습니다. MOEX 러시아 지수는 변동이 없습니다."
+    },
+    {
+     "id": "2a643b6bc63a",
+     "title": "Buffett's children remain in control at Berkshire... for now",
+     "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+     "source": "CNBC",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-26T22:52+09:00",
+     "preview": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+     "also": [],
+     "title_ko": "버핏의 자녀들은 현재까지 버크셔를 계속 경영하고 있습니다.",
+     "preview_ko": "워런 E. 버핏의 유산은 이제 주주 의결권의 거의 30%를 차지하는 버크셔 해서웨이 주식의 공식 소유주입니다."
+    },
+    {
+     "id": "ebabcee65895",
+     "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+     "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+     "source": "CNBC",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-26T15:00+09:00",
+     "preview": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+     "also": [],
+     "title_ko": "마이애미의 중앙은행과 UBS에 대한 AI 공격? 한 은행이 내놓은 2027년에 대한 10가지 과감한 예측",
+     "preview_ko": "Syz Group의 2027년 시장 시나리오 10가지에는 중앙은행 사이버 공격, UBS의 마이애미 이전, 포장 식품 수요를 감소시키는 다이어트 약 등이 포함됩니다."
+    },
+    {
+     "id": "1c822c626a3f",
+     "title": "외신이 본 '올 한해 대한한국'…\"AI 열풍 속 코스피는 반년 새 43% 하락\"",
+     "link": "https://www.hankyung.com/article/202612240831i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-26T12:30+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "ca76c4c363a9",
+     "title": "US bill would require identity checks to download certain AI models",
+     "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-27T08:38+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "미국 법안, 특정 AI 모델 다운로드 시 신원 확인 의무화 추진"
+    },
+    {
+     "id": "1088c21ad796",
+     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-27T06:30+09:00",
+     "preview": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers…",
+     "also": [],
+     "title_ko": "북한의 암호화폐 해킹은 AI와 사회 공학에 의해 이루어지는 것으로 알려져 있습니다.",
+     "preview_ko": "올가을 바이낸스가 63억 달러 규모의 해킹으로 인해 며칠 동안 인출을 중단하기 전부터 북한 해커들이 컴퓨터를 해킹한 것으로 알려졌습니다..."
+    },
+    {
+     "id": "12f54352f771",
+     "title": "Quoting Sholto Douglas, Anthropic",
+     "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+     "source": "Simon Willison",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-26T14:10+09:00",
+     "preview": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing hol…",
+     "also": [],
+     "title_ko": "앤트로픽의 숄토 더글러스(Sholto Douglas) 인용",
+     "preview_ko": "5.6은 튀는 모델입니다. 현재 사용 가능한 모델 중 가장 똑똑하지만, 규칙, 법률, 가드레일에 대해 지나치게 편집적입니다. 이 강박관념은 가장 큰 문제..."
+    },
+    {
+     "id": "c1091c55604d",
+     "title": "Jensen Huang and the dark side of the founder myth",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-26T11:00+09:00",
+     "preview": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board a…",
+     "also": [],
+     "title_ko": "젠슨 황과 창업자 신화의 어두운 이면",
+     "preview_ko": "젠슨 황을 다시 엔비디아의 수장으로 앉히는 것은 너무나도 명백히 나쁜 생각이었기 때문에, 누군가가 이를 지지한다는 사실에 저는 놀랐고, 이사회가 이를 받아들인 데에는 더욱 놀랐습니다."
+    },
+    {
+     "id": "9eeab51075ca",
+     "title": "Google Stitch Skills",
+     "link": "https://www.producthunt.com/products/stitch-by-google",
+     "source": "Product Hunt",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-26T04:48+09:00",
+     "preview": "Give AI coding agents the power of Google Stitch Discussion | Link",
+     "also": [],
+     "title_ko": "Google 스티치 스킬",
+     "preview_ko": "AI 코딩 에이전트에 Google Stitch Discussion의 기능을 제공 | 링크"
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "8d745a10fb04",
+     "title": "2027년 가난해지지 않으려면 반드시 알아야 할 '4가지' 키워드ㅣ지식인초대석 (오건영 단장 풀버전)",
+     "link": "https://www.youtube.com/watch?v=xx3QyzjmasY",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-27T10:00+09:00",
+     "preview": "오늘은 오건영 단장님을 모시고 2027년 경제를 뒤흔들 요인들과 환율 전망에 대해 알아봤습니다. 영상이 유익했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #오건영 #지식인사이드 #경제 #금리 #채권 #금 #주식 ㅡ 00:00 구독자 인사 01:47 시장에서 사라진 돈이…",
+     "also": []
+    },
+    {
+     "id": "d9b8fb2c6231",
+     "title": "한국인들이 착각하는 선진국 유럽의 진짜 현실 ㅣ Ep. 책과사람 227 (최준영 박사)",
+     "link": "https://www.youtube.com/watch?v=8LhHJAtavZQ",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-27T10:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 최준영 박사님과 공부의 종말에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. 📖 공부의 종말 [교보문고] [예스24] [알라딘] 00:00 오프닝 01:00 유럽 청…",
+     "also": []
+    },
+    {
+     "id": "7655ce13db49",
+     "title": "오픈AI, 앤스로픽, 구글이 의사·변호사를 시급 주고 사들이는 이유",
+     "link": "https://www.youtube.com/watch?v=1oQfynYNCFw",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-27T07:00+09:00",
+     "preview": "AI가 의사와 변호사의 일자리를 없앨 거라는 걱정이 큽니다. 그런데 정작 AI 회사들은 그 전문가들을 비싼 값에 모셔 가고 있습니다. 이들이 하는 일은 AI에게 낼 문제를 직접 만들고, 채점표를 짜고, AI가 미묘하게 틀린 지점을 잡아내는 겁니다. 그래서 AI가 똑똑해질수록 더 어려운…",
+     "also": []
+    },
+    {
+     "id": "ca75dfe629bf",
+     "title": "당신의 선의가 누군가에겐 짐이 될 수 있습니다 | 엄남현 홍익대학교 광고홍보학부 교수",
+     "link": "https://www.youtube.com/watch?v=zeR1BC9_onU",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-27T05:00+09:00",
+     "preview": "\"좋은 마음은 좋은 결과를 보장하지 않습니다\" 나는 좋은 마음으로 했는데, 갈등 상황으로 번진 경험이 있다면, 이 이야기를 꼭 들어보세요! 엄남현 | 홍익대학교 광고홍보학부 교수 ✻ 이 강연은 2026 대한민국 정부혁신 박람회와 함께 합니다. 매일 하루를 새롭게 이어가는 힘, 세바시 세…",
+     "also": []
+    },
+    {
+     "id": "64e2a914b416",
+     "title": "운 좋아지는 가장 빠르고 현실적인 방법",
+     "link": "https://www.youtube.com/watch?v=i7h00c2GM34",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-26T12:56+09:00",
+     "preview": "운 좋아지는 가장 빠르고 현실적인 방법",
+     "also": []
+    },
+    {
+     "id": "38092b34f528",
+     "title": "한국 도시락의 문제",
+     "link": "https://www.youtube.com/watch?v=VHiI1J3G6-Q",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-26T11:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "1f94b26709c8",
+     "title": "고전 문학 [에덴의 동쪽]으로 보는 착한 사람에게도 불행이 대물림되는 이유 | 존 스타인벡",
+     "link": "https://www.youtube.com/watch?v=AGutzuM62vU",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-26T09:00+09:00",
+     "preview": "오늘은 성경의 카인과 아벨 이야기에서 모티브를 딴 소설 ‘에덴의 동쪽’을 읽고 느낀 점을 리뷰해 보았습니다 행복과 불행은 대물림되는 것일까요? 궁그미 여러분은 어떻게 생각하시나요? 채널에 가입하여 혜택을 누려보세요. 배우는 즐거움이 있는 본격 취미 탐구 라이프 채널! 조승연의 탐구생활…",
+     "also": []
+    },
+    {
+     "id": "1ae13700aba8",
+     "title": "코미디언 옆 기획자, 메타코미디 CM의 일",
+     "link": "https://www.youtube.com/watch?v=0pWxnfU64LE",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-24T08:00+09:00",
+     "preview": "김성구 CM 리드, 메타코미디의 이야기가 더 궁금하다면? [프롤로그] 코미디언 슈퍼스타를 만드는 사람들 👉 ① 정영준 \"상상력이 권력을 쟁취한다\" 👉 ② \"안 웃긴데 웃지마라\" CM이 해야 할 일 👉 ③ 숏박스부터 퍼펭단, IP에서 사업 캐는 법 👉 ④ 어색함도 콘텐츠가 된다, 오리지널…",
+     "also": []
+    },
+    {
+     "id": "63c05f2354b8",
+     "title": "🤑2026 금융생활 감정보고서에서 보이는 6가지 인사이트 | 돈에 관한 희로애락",
+     "link": "https://www.youtube.com/watch?v=2rXOOeNApoo",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T18:00+09:00",
+     "preview": "케이뱅크에서 발행한 [2026 금융생활 감정보고서]를 보면서 한국인들이 느꼈던 돈에 대한 희로애락에 대해 얘기해봤습니다. ⚠️이 영상에는 [케이뱅크]의 유료 프로모션이 포함되어 있습니다. 🤔케이뱅크 「2026 금융생활 감정보고서」 전문이 궁금하다면? 👉 0:00 인트로 1:36 돈에 대…",
+     "also": []
+    },
+    {
+     "id": "361d94ba89a8",
+     "title": "다정하려다 망한 느끼한 말투 특징 (굿파트너 배우 지승현)",
+     "link": "https://www.youtube.com/watch?v=QnPgVCz5wiU",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-22T22:00+09:00",
+     "preview": "한 끗차이로 느끼해지기 쉬운 말투가 있습니다. 다정한 말, 느끼한 말, 차가운 말투를 프로답게 교정하는 방법까지! 드라마 '굿파트너'의 국민 불륜남이자, 사과 전문 배우 지승현님께 물었습니다. 배우 지승현님의 친근한 내향인이 궁금하시다면? ■ 예스24 ■ 알라딘 ■ 교보문고 오늘도 최널…",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
