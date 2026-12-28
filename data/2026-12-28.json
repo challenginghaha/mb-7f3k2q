@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-28T11:17+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "642e64427a41",
+     "title": "\"우리 동네 오피스텔 월세 얼마?\"…서울시, 권역별 전월세 가격 한눈에",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MYjlxa2lMZ2dlMkl2R2lIdUNaN3g3MHRPVWdKZWtrNWNQQ1FSaDNTZlRNRHlETWd1SEpKRGp1RlY2MXBaMjNPX3RpcmtiR3RZcTloRXkyZ0pJV3dkS0cyUFJsdk10Mjh1b2fSAW9BVV95cUxOaDlXV2tlMjJYMGs5d1VyRm1obWlZN2hQZVQtTkhZUnJmNUxXa0tsTFFsT3h6NnVqX09MYWYtU3RscUxYTWZmdHlpbWx5cGw4aENiOU9PdFkwYV9hQUdhRHlmSURQaEJPdG01d1NkanM?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-28T11:15+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "af75e2bcea6d",
+     "title": "서울 재건축 부담금 4조3595억원… 오세훈 “재초환 전면 재검토해야”",
+     "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/28/YVONGAW5KJFUBAQN5PTIJEBNDI/",
+     "source": "조선비즈",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-28T11:01+09:00",
+     "preview": "서울시가 재건축초과이익환수제(재초환) 전면 재검토 및 제도 개선을 촉구했다. 서울시는 28일 오전 서울시청 3층 대회의실에서 ‘전국 재건축정비사업조합 연대(전재연)’와 긴급 간담회를 개최했다. 간담회에는 오세훈 서울시장과 주택실장 등 서울시 관계자, 이미희 전재연 대표(성수장미 조합장)…",
+     "also": []
+    },
+    {
+     "id": "fc5d9ece648c",
+     "title": "청약제도 개선안 등 청년 의견 국토부 정책에 반영",
+     "link": "https://www.yna.co.kr/view/AKR20261228036800003",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-28T11:00+09:00",
+     "preview": "(세종=연합뉴스) 오진송 기자 = 국토교통부는 올해 청년인턴과 2030청년자문단의 정책 참여 활동을 통해 청년들의 의견을 실제 정책에 반영하는 ...",
+     "also": []
+    },
+    {
+     "id": "c986903b9011",
+     "title": "내년 1월 전국 1만5878가구 분양...해 넘긴 단지에 물량↑",
+     "link": "https://www.mk.co.kr/news/realestate/12243984",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-28T10:46+09:00",
+     "preview": "수도권이 73%...과천에서만 4071가구통상 분양 비수기로 꼽히는 1월에 올해 같은 달보다 70% 넘게 늘어난 아파트 물량이 쏟아진다. 연내 분양을 계획했던 일부 사업장의 일정이..",
+     "also": []
+    },
+    {
+     "id": "63964182e028",
+     "title": "\"中 부동산 황금기 끝나\"...줄줄이 폭락하는 전 세계 집값 [자막뉴스]",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yc0YwOHkzaVBJUU1IcmdtYWxUaUZCRVdxS09ZX2s2SUY5bUU2Zk1BM0FNRXVtSE1TN1d0Qk5rUnp6VkUxYVRHRXppYWxfeVJFVkdRM3g3RDIwWHN0RG55bmJpUzFzVW92Z05PR0p0djVoTnQzMXc?oc=5",
+     "source": "YTN",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-28T10:04+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "9db7aff1fd56",
+     "title": "새해 첫 달 분양 1.5만가구 큰장 선다…4분의 1이 과천에 몰려",
+     "link": "https://www.hankyung.com/article/2026122847886",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-28T08:42+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "e4e844bfa351",
+     "title": "李 “일각서 집값 폭락 걱정…경착륙해도 시장 개입 않겠다”",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fZUo5ZmNkLXpDWXBDdnYyLUY0aHN5aDJwZGI1d1UteWxNZWlmc0RubE9WR1JCalFIbTJXdTdIbmZlemJza1FtZUdjV2lXOXoxNDk5bC1n?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-27T19:15+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "f9945271c57d",
+     "title": "李 \"집값 경착륙해도 실질가치 이하까진 시장 개입 안 할 것\"",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZVERrZ2dHM3ZUaXQ5S18tWGxld2NvZGdLd3NkeTZyMEU2czN1UDVYSmJRSHNGU2VZNjNNdWVhR2FCbFZEdkpHYy12M0gxU3o1ZnowMnlRYnNhYjk1dllNZkJwMHZYZlFDTmEzbHB30gFzQVVfeXFMUG5VemZpRzRhNFp3R1h1aTU5cTkwYkNheG9EU0dULW5oRklSenMwVzFXT0xtcTZza205TGtfSjN5bnNSQTJJd0JIRV9obUxTeGJnTTU2S3B6YUg1UUxLQWN3d1hCWGdncHFiSlJTZkpfN3F6Zw?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-27T18:22+09:00",
+     "preview": "",
+     "also": [
+      {
+       "source": "YTN",
+       "title": "이 대통령 \"집값 경착륙해도 실질가치 이하까진 개입 않을 것\"",
+       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ObFhNMXA3SGhRVjU4TWFlV2dqOHRWd1VkUjdpOWZJTUxZVjBVbUp6RGlqLWNiOWRRYlFBb05scUdDeHgtcC1TMVA3VTdrc295T01SaURrdHpta1ZWVWc?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "645c1c50532b",
+     "title": "Japan’s megabanks are betting billions on India’s credit boom",
+     "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+     "source": "CNBC",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-28T11:01+09:00",
+     "preview": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+     "also": [],
+     "title_ko": "일본의 메가뱅크들이 인도의 신용 붐에 수십억 달러를 베팅하고 있습니다.",
+     "preview_ko": "일본의 대형 은행들이 인도의 성장에 수십억 달러를 베팅하고 있는 가운데, 서방의 대출 기관들은 인도 시장 진출을 신중하게 지켜보고 있다."
+    },
+    {
+     "id": "1dea2f26a430",
+     "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
+     "link": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-28T10:38+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "연준의 금리 인상 전망과 달러 강세로 금 가격 하락"
+    },
+    {
+     "id": "d1760e414843",
+     "title": "Investors eye Fed minutes to close out volatile US stocks year",
+     "link": "https://www.investing.com/news/economy-news/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-5104228",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-28T10:30+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "투자자들, 변동성이 큰 미국 주식 시장의 한 해를 마무리하기 위해 연준 의사록에 주목"
+    },
+    {
+     "id": "689ffe769b02",
+     "title": "美·中 반도체 갈등에도… \" SK하이닉스 주가 더 빠지기 어렵다\"",
+     "link": "https://www.hankyung.com/article/202612284840i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-28T08:53+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "44f45ed38a4b",
+     "title": "\"현대차·기아, 하이브리드 인기에 로봇 상용화…내년부터 실적 회복 기대\"",
+     "link": "https://www.hankyung.com/article/202612284782i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-28T08:42+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "bf6f5d0bfc6e",
+     "title": "AI in 2050: Three obsessions and a utopia",
+     "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-28T09:19+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "2050년의 AI: 세 가지 집착과 유토피아"
+    },
+    {
+     "id": "9c96e181c491",
+     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+     "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-28T07:15+09:00",
+     "preview": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World…",
+     "also": [],
+     "title_ko": "트럼프, 공화당에 반도체 수출 법안이 대만 공격을 '불가피하게' 만들 것이라고 경고",
+     "preview_ko": "도널드 트럼프 전 대통령을 대신해 발송된 메시지가 의회 공화당 의원들에게 새로운 반도체 수출 통제가 \"말 그대로 세계...로 이어질 수 있다\"고 경고한 것으로 알려졌다."
+    },
+    {
+     "id": "1f42131e05e1",
+     "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+     "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+     "source": "Simon Willison",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-27T19:05+09:00",
+     "preview": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noti…",
+     "also": [],
+     "title_ko": "사람들에게 문제를 해결하도록 강요할 수 없습니다. Colin Percival과의 인터뷰",
+     "preview_ko": "'사람들에게 문제를 해결하도록 강요할 수 없다: 콜린 퍼시벌과의 인터뷰 — 해커 뉴스'에 대한 제 의견입니다. 코딩 에이전트에 집중하기 시작한 이후로, 저는 다음과 같은 점을 발견했습니다..."
+    },
+    {
+     "id": "69777405d55f",
+     "title": "Learning Loop Lab",
+     "link": "https://www.producthunt.com/products/learning-loop-lab",
+     "source": "Product Hunt",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-27T03:28+09:00",
+     "preview": "AI with moving diagrams Discussion | Link",
+     "also": [],
+     "title_ko": "학습 루프 실습",
+     "preview_ko": "움직이는 다이어그램을 활용한 AI 토론 | 링크"
+    },
+    {
+     "id": "c1091c55604d",
+     "title": "Jensen Huang and the dark side of the founder myth",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-26T11:00+09:00",
+     "preview": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board a…",
+     "also": [],
+     "title_ko": "젠슨 황과 창업자 신화의 어두운 이면",
+     "preview_ko": "젠슨 황을 다시 엔비디아의 수장으로 앉히는 것은 너무나도 명백히 나쁜 생각이었기 때문에, 누군가가 이를 지지한다는 사실에 저는 놀랐고, 이사회가 이를 받아들인 데에는 더욱 놀랐습니다."
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "0b9641b20b7d",
+     "title": "AI 시대, 청년은 무엇을 준비할까",
+     "link": "https://www.youtube.com/watch?v=cs8Fco72qkU",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-28T05:00+09:00",
+     "preview": "🚗 매초 중형차 한 대씩, 1년 내내 쉬지 않고 팔아야 닿는 숫자. 올해 우리가 넘어선 수출 1조 달러입니다. 그렇다면 다음 1조 달러는 무엇으로 만들까요? 조선소 용접 장인의 손끝, 연봉 1억 로봇 매니저, '아무 일도 일어나지 않은 날'에 그 실마리가 숨어 있습니다. 대한민국 산업의…",
+     "also": []
+    },
+    {
+     "id": "7396261aa822",
+     "title": "실수까지 계산하는 스티브 잡스",
+     "link": "https://www.youtube.com/watch?v=iL_WLyLSUYM",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-27T18:09+09:00",
+     "preview": "실수까지 계산하는 스티브 잡스",
+     "also": []
+    },
+    {
+     "id": "f35025d63d63",
+     "title": "일본 여학생들의 중독",
+     "link": "https://www.youtube.com/watch?v=JfYxjNZH3uE",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-27T11:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "8d745a10fb04",
+     "title": "2027년 가난해지지 않으려면 반드시 알아야 할 '4가지' 키워드ㅣ지식인초대석 (오건영 단장 풀버전)",
+     "link": "https://www.youtube.com/watch?v=xx3QyzjmasY",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-27T10:00+09:00",
+     "preview": "오늘은 오건영 단장님을 모시고 2027년 경제를 뒤흔들 요인들과 환율 전망에 대해 알아봤습니다. 영상이 유익했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #오건영 #지식인사이드 #경제 #금리 #채권 #금 #주식 ㅡ 00:00 구독자 인사 01:47 시장에서 사라진 돈이…",
+     "also": []
+    },
+    {
+     "id": "d9b8fb2c6231",
+     "title": "한국인들이 착각하는 선진국 유럽의 진짜 현실 ㅣ Ep. 책과사람 227 (최준영 박사)",
+     "link": "https://www.youtube.com/watch?v=8LhHJAtavZQ",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-27T10:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 최준영 박사님과 공부의 종말에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. 📖 공부의 종말 [교보문고] [예스24] [알라딘] 00:00 오프닝 01:00 유럽 청…",
+     "also": []
+    },
+    {
+     "id": "7655ce13db49",
+     "title": "오픈AI, 앤스로픽, 구글이 의사·변호사를 시급 주고 사들이는 이유",
+     "link": "https://www.youtube.com/watch?v=1oQfynYNCFw",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-27T07:00+09:00",
+     "preview": "AI가 의사와 변호사의 일자리를 없앨 거라는 걱정이 큽니다. 그런데 정작 AI 회사들은 그 전문가들을 비싼 값에 모셔 가고 있습니다. 이들이 하는 일은 AI에게 낼 문제를 직접 만들고, 채점표를 짜고, AI가 미묘하게 틀린 지점을 잡아내는 겁니다. 그래서 AI가 똑똑해질수록 더 어려운…",
+     "also": []
+    },
+    {
+     "id": "1f94b26709c8",
+     "title": "고전 문학 [에덴의 동쪽]으로 보는 착한 사람에게도 불행이 대물림되는 이유 | 존 스타인벡",
+     "link": "https://www.youtube.com/watch?v=AGutzuM62vU",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-26T09:00+09:00",
+     "preview": "오늘은 성경의 카인과 아벨 이야기에서 모티브를 딴 소설 ‘에덴의 동쪽’을 읽고 느낀 점을 리뷰해 보았습니다 행복과 불행은 대물림되는 것일까요? 궁그미 여러분은 어떻게 생각하시나요? 채널에 가입하여 혜택을 누려보세요. 배우는 즐거움이 있는 본격 취미 탐구 라이프 채널! 조승연의 탐구생활…",
+     "also": []
+    },
+    {
+     "id": "1ae13700aba8",
+     "title": "유영우•이선민의 믿을 구석: 메타코미디 김성구 CM",
+     "link": "https://www.youtube.com/watch?v=0pWxnfU64LE",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-24T08:00+09:00",
+     "preview": "김성구 CM 리드, 메타코미디의 이야기가 더 궁금하다면? [프롤로그] 코미디언 슈퍼스타를 만드는 사람들 👉 ① 정영준 \"상상력이 권력을 쟁취한다\" 👉 ② \"안 웃긴데 웃지마라\" CM이 해야 할 일 👉 ③ 숏박스부터 퍼펭단, IP에서 사업 캐는 법 👉 ④ 어색함도 콘텐츠가 된다, 오리지널…",
+     "also": []
+    },
+    {
+     "id": "63c05f2354b8",
+     "title": "🤑2026 금융생활 감정보고서에서 보이는 6가지 인사이트 | 돈에 관한 희로애락",
+     "link": "https://www.youtube.com/watch?v=2rXOOeNApoo",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T18:00+09:00",
+     "preview": "케이뱅크에서 발행한 [2026 금융생활 감정보고서]를 보면서 한국인들이 느꼈던 돈에 대한 희로애락에 대해 얘기해봤습니다. ⚠️이 영상에는 [케이뱅크]의 유료 프로모션이 포함되어 있습니다. 🤔케이뱅크 「2026 금융생활 감정보고서」 전문이 궁금하다면? 👉 0:00 인트로 1:36 돈에 대…",
+     "also": []
+    },
+    {
+     "id": "361d94ba89a8",
+     "title": "다정하려다 망한 느끼한 말투 특징 (굿파트너 배우 지승현)",
+     "link": "https://www.youtube.com/watch?v=QnPgVCz5wiU",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-22T22:00+09:00",
+     "preview": "한 끗차이로 느끼해지기 쉬운 말투가 있습니다. 다정한 말, 느끼한 말, 차가운 말투를 프로답게 교정하는 방법까지! 드라마 '굿파트너'의 국민 불륜남이자, 사과 전문 배우 지승현님께 물었습니다. 배우 지승현님의 친근한 내향인이 궁금하시다면? ■ 예스24 ■ 알라딘 ■ 교보문고 오늘도 최널…",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
