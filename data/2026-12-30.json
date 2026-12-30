@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T11:54+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "ba1edd84d698",
+     "title": "3개월 이상 공실 임대주택 입주에 소득·자산 안 본다",
+     "link": "https://www.yna.co.kr/view/AKR20261230074500003",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-30T11:30+09:00",
+     "preview": "(서울=연합뉴스) 오예진 기자 = 정부가 공공 임대 입주 문턱을 대폭 낮추고 준공후 미분양 매입을 수도권 비규제지역까지 확대하는 등 주택 공급에...",
+     "also": []
+    },
+    {
+     "id": "f59f7232f1dc",
+     "title": "국토부·LH, 든든전세 900가구 모집·미분양 3000가구 매입",
+     "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/30/3LIMNZKH6VH47ATNAECKCC7DMA/",
+     "source": "조선비즈",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-30T11:30+09:00",
+     "preview": "국토교통부는 든든전세주택 900가구 입주자 모집과 준공 후 미분양 아파트 최대 3000가구 매입 공고를 30일 낸다고 밝혔다. 오는 31일에는 공공지원 민간임대주택 3000가구 민간제안 공모에 착수한다. 수도권 전월세·임대 공급을 단기 물량과 제도 개선으로 동시에 끌어올리겠다는 의지를…",
+     "also": []
+    },
+    {
+     "id": "048907e34650",
+     "title": "든든전세 4500가구 공급·준공후 미분양 3000가구 매입… 임대주택 공급 드라이브",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6RUdJclhCMTJVM1oyTnJ2WElpOGlwOE0tSFRuWlBUSXlVcUVPUlUzTWxKTkQtWU1zZS1iQmVKTGMxRlBaaGZ5TFNiUVVyNVZLR3FfNEZxdVVWckJFLVVUMEVrZzJvb3lyNGfSAW9BVV95cUxOTEtfc1FNb1lacEJLLXg0S2F6bkMzRUY2VkV5aEd3MmJzcllBaV9YR2lUcmxwVFNDQUNKT1psV3BEdGhtSWxtUnp3UFRmN0RlSHZrazJsb1YxUGZnZ243MmpzSmNCTmNkUUtmcWZkZzA?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-30T11:30+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "2560b371bf74",
+     "title": "동부건설, SK하이닉스 용인 클러스터에서 3213억원 공사 수주",
+     "link": "https://www.mk.co.kr/news/realestate/12245887",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-30T11:19+09:00",
+     "preview": "올해 반도체 산업시설 수주액 1조원 돌파해동부건설이 SK하이닉스의 용인 반도체 클러스터에서 3213억원 규모의 건설공사를 따냈다. 이번 계약으로 올해 반도체 산업시설 수주액이 1조..",
+     "also": []
+    },
+    {
+     "id": "94032516736f",
+     "title": "호반, 아파트 커뮤니티에 AI 조리 로봇…사흘간 덮밥 400그릇 제공",
+     "link": "https://www.hankyung.com/article/202612300262i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-30T09:51+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "9c4fbf909c44",
+     "title": "내년 집값 하락 vs 상승?...2027년 새해 부동산 시장 전망은 [스타트 경제]",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QTm80cmJRVmJ1TU5FZXdvbWVuV0N2OTA3b25KVFl1LW1yTHA3SkhieDctX3ZkOFZhM1NPdlYzcG1hdnB0LU4xZzJSQjFoVUI4MWhsaS1ka2FJcmY0VFNUNjVyb1lSNklYYUNBcVFnWVRvLXFQWFE?oc=5",
+     "source": "YTN",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-30T07:27+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "ce87977535bb",
+     "title": "\"오르기 전에 빨리 오세요\"… 1.7만명 몰려올 세종, 내년 새 아파트는 '0'",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wVm1udWRweVhIMG5uak9nQWFYLXhpdDlnM1doTjc2U05VT19VNG9pVGtVSmlUVVBmMjUwTUZtOFhkbWJVc0lCaXFobG56MDBCV1k2djR6Q1RucS10LThJcHR5WjN1cEVLa19adFpn0gFzQVVfeXFMTnFWMzJ4N3NhNUg0cC1iWTdKaHZ2WkNORmpNMERDa0lqdHNPZDVaNUhuT0tCeXJNOUl0NHBoUDZmTjRweno2eFJUOTk5RXBoMXg2bzcxNmpVZUJzUjBnc3BtczNBTDdFU25mUmc5VGxXZkZyQQ?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-30T04:30+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "8ac8733cf449",
+     "title": "주담대 변동금리로 아낀 이자 62만원, 6~9개월이면 다 사라진다",
+     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01456326645683768",
+     "source": "이데일리",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-30T04:00+09:00",
+     "preview": "지난 7월 변동금리로 3억원의 주택담보대출(주담대)을 받은 차주는 당시 평균금리를 기준으로 고정금리를 선택했을 때보다 6개월간 약 62만원의 이자를 아낄 수 있었다.그러나 내년 1월 대출금리가 재산정되면 오히려 매달 7만~11만원의 이자를 더 부담할 것으로 추산된다. 재산정된 금리가 유…",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "11996ad32bef",
+     "title": "[오전시황] 올 마지막장 삼전·닉스 3%대 약세…코스닥은 1%대 상승",
+     "link": "https://www.hankyung.com/article/202612300688i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-30T11:25+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "c38ffc3a80e1",
+     "title": "mdb capital holdings CFO sells $5,282 in common stock",
+     "link": "https://www.investing.com/news/insider-trading-news/mdb-capital-holdings-cfo-sells-5282-in-common-stock-93CH-5107024",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-30T11:16+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "MDB Capital Holdings CFO, 보통주 5,282달러 매도"
+    },
+    {
+     "id": "4d61e7025503",
+     "title": "Expensify CFO Ryan Schaffer sells $8,252 in common stock",
+     "link": "https://www.investing.com/news/insider-trading-news/expensify-cfo-ryan-schaffer-sells-8252-in-common-stock-93CH-5107023",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-30T11:16+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "Expensify CFO 라이언 샤퍼, 보통주 8,252달러 매각"
+    },
+    {
+     "id": "39663d5b101b",
+     "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+     "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-30T10:33+09:00",
+     "preview": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+     "also": [],
+     "title_ko": "다우지수와 S&P 500지수, 2025년 4월 이후 첫 '데드크로스' 기록"
+    },
+    {
+     "id": "b10e87039954",
+     "title": "[개장시황] 올해 마지막 거래일…반도체 업황 우려에 코스피 1.5% 하락",
+     "link": "https://www.hankyung.com/article/202612300073i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-30T09:29+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "1651f3127d97",
+     "title": "Jarvis",
+     "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+     "source": "Simon Willison",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-30T10:28+09:00",
+     "preview": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the mo…",
+     "also": []
+    },
+    {
+     "id": "fe00794231f4",
+     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-30T09:02+09:00",
+     "preview": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+     "also": []
+    },
+    {
+     "id": "f8c877cc7fa4",
+     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-30T08:02+09:00",
+     "preview": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would…",
+     "also": []
+    },
+    {
+     "id": "ba1488b8e819",
+     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "link": "https://github.com/simeronAI/marlin",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-30T00:45+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "17a126bdef40",
+     "title": "60 of our biggest announcements in 2026",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+     "source": "Google AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-30T00:00+09:00",
+     "preview": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "4a4c364f4b56",
+     "title": "40대부터 반드시 확인해야 할 건강검진 항목",
+     "link": "https://www.youtube.com/watch?v=H_4Ns__xKaY",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-30T10:00+09:00",
+     "preview": "* 이 영상은 국민건강보험공단의 지원을 받아 제작되었습니다 👇지식인사이드에 출연을 원하신다면 여기를 눌러주세요 knowledgeinside7@gmail.com 👇 다양한 채널에서 지식인사이드의 지식을 얻고 싶다면 여기를 눌러주세요 인스타그램: 페이스북: 네이버 TV: 틱톡: 네이버 카페…",
+     "also": []
+    },
+    {
+     "id": "2048152074db",
+     "title": "장관이 꼽은 가장 보람 있던 일",
+     "link": "https://www.youtube.com/watch?v=cAuUcH8bdsU",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-30T05:00+09:00",
+     "preview": "🚗 매초 중형차 한 대씩, 1년 내내 쉬지 않고 팔아야 닿는 숫자. 올해 우리가 넘어선 수출 1조 달러입니다. 그렇다면 다음 1조 달러는 무엇으로 만들까요? 조선소 용접 장인의 손끝, 연봉 1억 로봇 매니저, '아무 일도 일어나지 않은 날'에 그 실마리가 숨어 있습니다. 대한민국 산업의…",
+     "also": []
+    },
+    {
+     "id": "0c319f7a58ba",
+     "title": "“한국은 특히 큰일났습니다” AI 시대 한국에 벌어질 충격적 현상 ㅣ Ep. 책과사람 (김대식 교수님 통합본)",
+     "link": "https://www.youtube.com/watch?v=2j45z0yncC8",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-29T19:30+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 김대식 교수님과 AI와 인류 미래에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. 📖김대식 교수님의 'AI가 나보다 일을 잘할 때' 00:00 00:04 선택한 적…",
+     "also": []
+    },
+    {
+     "id": "d15670692085",
+     "title": "시키고 기다릴 필요없다. 같이 페달 밟는 '2인승 AI' 시대 왔다",
+     "link": "https://www.youtube.com/watch?v=dBgSkGT6GB4",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-29T18:00+09:00",
+     "preview": "지금까지 AI는 사람이 시키면 일하고, 사람은 결과를 기다려야 했죠. 서로 번갈아서 말하는 '턴(turn) 방식'이죠. 그래서 AI가 지시를 잘못 이해하고 잘못된 결과를 가지고 와도 사람은 한참을 기다렸다가 확인하고, 수정해야 했습니다. AI 에이전트 역시 마찬가지입니다. 일을 통째로…",
+     "also": []
+    },
+    {
+     "id": "48e780560ac2",
+     "title": "이 습관 때문에 자꾸 가난하고 억울해집니다",
+     "link": "https://www.youtube.com/watch?v=33ohwlJOxig",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-29T17:53+09:00",
+     "preview": "이 습관 때문에 자꾸 가난하고 억울해집니다",
+     "also": []
+    },
+    {
+     "id": "f35025d63d63",
+     "title": "일본 여학생들의 중독",
+     "link": "https://www.youtube.com/watch?v=JfYxjNZH3uE",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-27T11:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "1f94b26709c8",
+     "title": "고전 문학 [에덴의 동쪽]으로 보는 착한 사람에게도 불행이 대물림되는 이유 | 존 스타인벡",
+     "link": "https://www.youtube.com/watch?v=AGutzuM62vU",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-26T09:00+09:00",
+     "preview": "오늘은 성경의 카인과 아벨 이야기에서 모티브를 딴 소설 ‘에덴의 동쪽’을 읽고 느낀 점을 리뷰해 보았습니다 행복과 불행은 대물림되는 것일까요? 궁그미 여러분은 어떻게 생각하시나요? 채널에 가입하여 혜택을 누려보세요. 배우는 즐거움이 있는 본격 취미 탐구 라이프 채널! 조승연의 탐구생활…",
+     "also": []
+    },
+    {
+     "id": "1ae13700aba8",
+     "title": "유영우•이선민의 믿을 구석: 메타코미디 김성구 CM",
+     "link": "https://www.youtube.com/watch?v=0pWxnfU64LE",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-24T08:00+09:00",
+     "preview": "김성구 CM 리드, 메타코미디의 이야기가 더 궁금하다면? [프롤로그] 코미디언 슈퍼스타를 만드는 사람들 👉 ① 정영준 \"상상력이 권력을 쟁취한다\" 👉 ② \"안 웃긴데 웃지마라\" CM이 해야 할 일 👉 ③ 숏박스부터 퍼펭단, IP에서 사업 캐는 법 👉 ④ 어색함도 콘텐츠가 된다, 오리지널…",
+     "also": []
+    },
+    {
+     "id": "63c05f2354b8",
+     "title": "🤑2026 금융생활 감정보고서에서 보이는 6가지 인사이트 | 돈에 관한 희로애락",
+     "link": "https://www.youtube.com/watch?v=2rXOOeNApoo",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T18:00+09:00",
+     "preview": "케이뱅크에서 발행한 [2026 금융생활 감정보고서]를 보면서 한국인들이 느꼈던 돈에 대한 희로애락에 대해 얘기해봤습니다. ⚠️이 영상에는 [케이뱅크]의 유료 프로모션이 포함되어 있습니다. 🤔케이뱅크 「2026 금융생활 감정보고서」 전문이 궁금하다면? 👉 0:00 인트로 1:36 돈에 대…",
+     "also": []
+    },
+    {
+     "id": "361d94ba89a8",
+     "title": "다정하려다 망한 느끼한 말투 특징 (굿파트너 배우 지승현)",
+     "link": "https://www.youtube.com/watch?v=QnPgVCz5wiU",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-22T22:00+09:00",
+     "preview": "한 끗차이로 느끼해지기 쉬운 말투가 있습니다. 다정한 말, 느끼한 말, 차가운 말투를 프로답게 교정하는 방법까지! 드라마 '굿파트너'의 국민 불륜남이자, 사과 전문 배우 지승현님께 물었습니다. 배우 지승현님의 친근한 내향인이 궁금하시다면? ■ 예스24 ■ 알라딘 ■ 교보문고 오늘도 최널…",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
