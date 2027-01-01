@@ -1,0 +1,358 @@
+{
+ "date": "2027-01-01",
+ "generated": "2027-01-01T12:01+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "24ab31343754",
+     "title": "구로구 온수힐스테이트 59.96㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+     "link": "https://www.mk.co.kr/news/realestate/12247658",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-01T10:49+09:00",
+     "preview": "MAI 부동산 2026년 12월 31일 국토부 실거래가 시스템에 신규 등록된 서울 구로구 온수동 온수힐스테이트 전용 59.96㎡가 8억 2,000만 원에 거래되며 해당 면적 최근 ..",
+     "also": []
+    },
+    {
+     "id": "4c221cec466b",
+     "title": "홍지선 장관 \"공공기관 2차 이전·주택 공급 속도전…민간 공급도 촉진\"",
+     "link": "https://www.hankyung.com/article/202701014858i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-01T10:46+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "49ead288e6b7",
+     "title": "익산 주택서 20대 인도 여성 둔기 맞아 사망…40대 용의자도 숨진 채 발견",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lSkhPb3VJMlptSGZPcjh2c1lERGF1a2QyUlJmbkwwdm1LZHV1TTJnWWMyd1JhTXh0Z29IanFkczJWNG92MU9EOUdITlI0OW5pc0ljVU1QcFc3bHA4dU4yTDZfbnFYb1pwVEUxVm9n0gFzQVVfeXFMT0ZSeG9MYnVvM044d3JERWUzbnV5bGFIc2NmNXg0QnBWRHE5LUphZnR0R1ptRmVxSkpwb0F1NU15RVhLalhIZ3dnWTNTb3lmMnV0S0ZfWjVHbHh6a2RhVkFGVTZGSWQtc2xJa0xaSm1UNm1DNA?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-01T10:30+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "20f6efcfa411",
+     "title": "[신년사] 홍지선 국토장관 \"주택공급 전격전…공공·민간 역량 총동원\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101023300003",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-01T09:00+09:00",
+     "preview": "(서울=연합뉴스) 임기창 기자 = 홍지선 국토교통부 장관은 새해 공공과 민간의 공급역량을 총동원해 주택 공급에 속도를 내며 주거 안정에 힘쓰겠다...",
+     "also": [
+      {
+       "source": "머니투데이",
+       "title": "홍지선 국토장관 \"새해 주택공급 전격전...역량 총동원\"",
+       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZNHFzQmk5Sno5MFdNamg0N1pXMHc4VnpoSWVxdlZKbGhDNmJxVUtzNFVyZlJwNEJzY2ptcjAyd1BTOWIwWS1tSkJaZVhhZXdpOGtNckNUUmVISjFJTkdtVm14cDQxM1VTSkHSAW9BVV95cUxQNHZrRmJucFk3cDFjTkFWVVJVd09xVG5PQUdxZF9DcUxYenp3Y2FneTJkSDZMWlp2cVdwcU5tX0JySy1nMHBLMEJzM0plZ2tObmdSZGR6SXFuSjQ3M0lIRk9NRVJZTlRMM09TQU44NTA?oc=5"
+      }
+     ]
+    },
+    {
+     "id": "412ee0f78284",
+     "title": "청년월세 지원 18세부터… 전세임대 보증금 한도는 2.4억으로",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16LVA0eWQ2UlpJNVhpZjlnaUZNNF9GUi1Eb2cyQUh2UHNmR3k5ZzE3Qzd5WTNYbDlseXBUcmw4ZnltNl9xT0NocG13YWxYMnhvTHBLZnlFeEtGOUh3QS0teDkwdlUxd1k1SGfSAW9BVV95cUxNM2V3b0hmaDRRS25BNmFKYnR3Y2R4bGlRVFJwMlFvTGlXcnJPUm1udDcwcXI2c2kwTUxwVE4xSTg1VTBHbXZzaDlwT1I2a1F4MnI4TEFuZUNMNkdRb3ZGZXdmeGhsQkhQbnd2Q1oyZWM?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-01T08:13+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "67edd84979a7",
+     "title": "이 대통령, 집권 3년차 총력전...균형발전·부동산·통합 '관건'",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oVkF2RGkwWUM3M1RLbGw4Y2dURFk0UW4ySFpCQ1NSUkpSY1NsbHpKeE5TNjVyTlpiek43dUxVMjZLbFNuX3l5LUh0aV9pN1hMbXdNRGZ0QzdIWEJ0OXc?oc=5",
+     "source": "YTN",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-01T05:02+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "9f60077c4b5d",
+     "title": "서울 집값 1년새 8.6% 상승…전셋값은 9.9% 껑충",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VMjlJRTVfYUxGSF9QTTVHM2ltczNjeHh5b1JrdEsydTJTWlF1X3ltckdIRUJFTF9uZ1V5OFZuZzM3TG8tblNzUnBxcXlhcWR5WDByYWxR?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-01T00:01+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "32a3d807f93a",
+     "title": "신임 한국소비자원장에 윤영미 소비자와함께 상임대표",
+     "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03201286645684096",
+     "source": "이데일리",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2026-12-31T15:38+09:00",
+     "preview": "한국소비자원 제18대 원장에 윤영미(63) 소비자와함께 상임대표가 임명됐다.윤영미 신임 한국소비자원장 [한국소비자원 제공]한국소비자원은 윤 신임 원장이 31일자로 임명됐다고 밝혔다. 소비자원장의 임기는 3년으로 공개모집을 거쳐 공정거래위원장의 제청으로 대통령이 임명한다.윤 원장은 이화여…",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "9b66543ed1ea",
+     "title": "DSS director Chan Heng Fai Ambrose reports stock trades",
+     "link": "https://www.investing.com/news/insider-trading-news/dss-director-chan-heng-fai-ambrose-reports-stock-trades-93CH-5109623",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-01T11:45+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "DSS 이사인 Chan Heng Fai Ambrose가 주식 거래를 보고합니다."
+    },
+    {
+     "id": "695accffa5d9",
+     "title": "Walmart executive sells $142,600 in company shares",
+     "link": "https://www.investing.com/news/insider-trading-news/walmart-executive-sells-142600-in-company-shares-93CH-5109622",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-01T11:45+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "월마트 임원, 회사 주식 142,600달러어치 매각"
+    },
+    {
+     "id": "45413fa0570c",
+     "title": "택시 시장 뒤흔들었던 우버...로보택시 공세에 주가 29% 급락",
+     "link": "https://www.hankyung.com/article/202701014830i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-01T11:19+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "0b782332f164",
+     "title": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까",
+     "link": "https://www.hankyung.com/article/202612313642i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-01T10:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "02f2f3cc4469",
+     "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+     "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-01T05:35+09:00",
+     "preview": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+     "also": [],
+     "title_ko": "Nvidia 주가는 2022년 이후 최악의 한 해를 보냈습니다. 애널리스트들이 2027년 대대적인 반등을 예상하는 이유는 무엇일까요?",
+     "preview_ko": "이 칩 제조업체는 경쟁과 국가 안보 스캔들에 대한 우려로 인해 부담을 안고 있었지만, 엔비디아의 최근 행보는 상황을 반전시키기에 충분할 수 있습니다."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "148a50ec16e5",
+     "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+     "link": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-01T10:24+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "요청에서 프로그램까지: vLLM-Router의 에이전트 인식 스케줄링"
+    },
+    {
+     "id": "3c8da843a2a4",
+     "title": "Grok 5 and River-1-Base",
+     "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+     "source": "Simon Willison",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-01T08:33+09:00",
+     "preview": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from…",
+     "also": [],
+     "title_ko": "Grok 5 및 River-1-Base",
+     "preview_ko": "2026년의 마지막 날입니다. 두 개의 서로 다른 연구소에서 마지막 모델을 서둘러 출시하고 있습니다. SpaceX Super Intelligence(이들은 'SI'라는 이름이 주는 오해의 소지를 받아들이고, 기존 이름에서...로 이름을 변경했습니다.)"
+    },
+    {
+     "id": "c6effd7a310e",
+     "title": "2026’s biggest power play",
+     "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-01T07:50+09:00",
+     "preview": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Or…",
+     "also": [],
+     "title_ko": "2026년 최대의 파워 게임",
+     "preview_ko": "올해 초, 루이지애나 시골 지역에 위치한 Meta의 새로운 AI 데이터 센터는 연간 뉴올리언스시가 소비하는 전력량의 3배를 소비할 것으로 예상되었습니다."
+    },
+    {
+     "id": "a1e8725328a2",
+     "title": "AI is coming up with math that even experts find strange",
+     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-01T04:27+09:00",
+     "preview": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+     "also": [],
+     "title_ko": "AI가 전문가조차 이상하게 여기는 수학적 결과를 도출하고 있습니다.",
+     "preview_ko": "이제 AI가 새로운 종류의 이상한 수학을 포함해 스스로 아이디어를 내놓을 수 있게 되었습니다."
+    },
+    {
+     "id": "436d90ca8951",
+     "title": "Unsloth Creative Studio",
+     "link": "https://www.producthunt.com/products/unsloth",
+     "source": "Product Hunt",
+     "lang": "en",
+     "kind": "article",
+     "published": "2026-12-31T13:02+09:00",
+     "preview": "Create images, video and audio with local AI Discussion | Link",
+     "also": [],
+     "title_ko": "언슬로스 크리에이티브 스튜디오",
+     "preview_ko": "로컬 AI로 이미지, 동영상, 오디오 생성 토론 | 링크"
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "4934da8dc1e0",
+     "title": "자녀가 잘 되는 집은 엄마의 '이것'이 확실히 다릅니다 ㅣ Ep. 책과사람 234 (유창남 대표)",
+     "link": "https://www.youtube.com/watch?v=_lTukPlkLUE",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2027-01-01T10:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 유창남 대표님과 자녀교육 방법에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. 📖AI 시대, 주판을 든 아이 YES24 : 교보문고: 알라딘: 00:00 오프닝 01…",
+     "also": []
+    },
+    {
+     "id": "2dedbb969401",
+     "title": "“지금까지 배운 것 다 버리세요.” 27년 가장 현실적인 생존 전략ㅣ지식인초대석 EP.200 (곽상준 X 샤를세환 X 최준영 X 김덕진)",
+     "link": "https://www.youtube.com/watch?v=jw2Hi1_n6xM",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2027-01-01T10:00+09:00",
+     "preview": "지식인초대석 200회 특집으로 곽상준 대표님, 최준영 박사님, 김덕진 소장님, 이세환 기자님을 모셨습니다. 2026년 경제·AI·국제정세를 돌아보고, 2027년에 펼쳐질 변화와 대응 전략에 대해 알아봤습니다. 영상이 유익했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #곽…",
+     "also": []
+    },
+    {
+     "id": "f295946f41e5",
+     "title": "AI 적당히 쓰는 99%, 아주 잘 쓰는 1% 격차 더 벌어진다 (박종천 지란지교소프트 CAIO)",
+     "link": "https://www.youtube.com/watch?v=qN3UUlWEYuM",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2027-01-01T07:00+09:00",
+     "preview": "영상을 직접 보고 듣는 GPT-6.3 아스트라가 나왔고, 시키지 않아도 먼저 일을 챙기는 클로드 듀엣은 한국에도 문을 열었습니다. 모두 12월 한 달 사이에 벌어진 일입니다. 새 AI들을 직접 써본 박종천 지란지교소프트 CAIO는 다 세워둔 2027년 사업계획을 다시 꺼내 들었습니다.…",
+     "also": []
+    },
+    {
+     "id": "c7097261b633",
+     "title": "웹툰은 왜 페이지를 없앴을까",
+     "link": "https://www.youtube.com/watch?v=SwSTa30FSDw",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2027-01-01T05:00+09:00",
+     "preview": "🚗 매초 중형차 한 대씩, 1년 내내 쉬지 않고 팔아야 닿는 숫자. 올해 우리가 넘어선 수출 1조 달러입니다. 그렇다면 다음 1조 달러는 무엇으로 만들까요? 조선소 용접 장인의 손끝, 연봉 1억 로봇 매니저, '아무 일도 일어나지 않은 날'에 그 실마리가 숨어 있습니다. 대한민국 산업의…",
+     "also": []
+    },
+    {
+     "id": "02db422645ef",
+     "title": "도쿄 여행 전 무조건 저장! 40년 세월이 증명한 노희영의 실패 없는 도쿄 노포 맛집 최초공개",
+     "link": "https://www.youtube.com/watch?v=HAKQNFclbYo",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-31T18:15+09:00",
+     "preview": "2026년 마지막 날이네요~ 깍지님들👋🏻 다들 한 해 마무리 잘하고 계신가요?ㅎㅎ 지난 도쿄 1편에 이어서 이번 2편은 '맛집' 편입니다 제가 도쿄를 다닌 지 벌써 40년이 됐는데요 그동안 정말 많은 곳을 가봤지만 결국 다시 찾게 되는 집은 따로 있더라고요 샤부샤부부터 야키니쿠, 데판야…",
+     "also": []
+    },
+    {
+     "id": "83f359945722",
+     "title": "이런 일 겪었다면 부자될 사람입니다",
+     "link": "https://www.youtube.com/watch?v=9XXPIXpOfN0",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-31T18:10+09:00",
+     "preview": "이런 일 겪었다면 부자될 사람입니다",
+     "also": []
+    },
+    {
+     "id": "b619e83e2ed9",
+     "title": "은근 흔한 사회적 지능 낮은 말투 특징",
+     "link": "https://www.youtube.com/watch?v=RrpysgfCbd8",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-31T15:32+09:00",
+     "preview": "나의 대화 지능이 궁금하다면? 고정 링크에 테스트 있어요🩷",
+     "also": []
+    },
+    {
+     "id": "0a030b3f1dc8",
+     "title": "AI시대에 영어공부 꼭 해야할까?에 대한 솔직한 생각 털어보기",
+     "link": "https://www.youtube.com/watch?v=7X8zMQUexsg",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-30T19:00+09:00",
+     "preview": "AI가 번역, 통역까지 다 해주는데, 영어 공부는 이제 안 해도 될까요? 오늘은 앞으로 영어 공부는 어떻게 달라져야 하는지 이야기해 보고, 원어민 튜터와 『에덴의 동쪽』으로 직접 영어 토론도 해보았습니다 ㅎㅎ *이 영상에는 링글의 유료광고가 포함되어 있습니다. [탐구생활 구독자 전용 가…",
+     "also": []
+    },
+    {
+     "id": "1ae13700aba8",
+     "title": "유영우•이선민의 믿을 구석: 메타코미디 김성구 CM",
+     "link": "https://www.youtube.com/watch?v=0pWxnfU64LE",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-24T08:00+09:00",
+     "preview": "김성구 CM 리드, 메타코미디의 이야기가 더 궁금하다면? [프롤로그] 코미디언 슈퍼스타를 만드는 사람들 👉 ① 정영준 \"상상력이 권력을 쟁취한다\" 👉 ② \"안 웃긴데 웃지마라\" CM이 해야 할 일 👉 ③ 숏박스부터 퍼펭단, IP에서 사업 캐는 법 👉 ④ 어색함도 콘텐츠가 된다, 오리지널…",
+     "also": []
+    },
+    {
+     "id": "63c05f2354b8",
+     "title": "🤑2026 금융생활 감정보고서에서 보이는 6가지 인사이트 | 돈에 관한 희로애락",
+     "link": "https://www.youtube.com/watch?v=2rXOOeNApoo",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T18:00+09:00",
+     "preview": "케이뱅크에서 발행한 [2026 금융생활 감정보고서]를 보면서 한국인들이 느꼈던 돈에 대한 희로애락에 대해 얘기해봤습니다. ⚠️이 영상에는 [케이뱅크]의 유료 프로모션이 포함되어 있습니다. 🤔케이뱅크 「2026 금융생활 감정보고서」 전문이 궁금하다면? 👉 0:00 인트로 1:36 돈에 대…",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
