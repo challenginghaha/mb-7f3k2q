@@ -1,0 +1,346 @@
+{
+ "date": "2027-01-02",
+ "generated": "2027-01-02T11:49+09:00",
+ "boxes": [
+  {
+   "id": "realestate",
+   "title": "부동산",
+   "items": [
+    {
+     "id": "4c791683c8ae",
+     "title": "중국 헝다 부동산 결국 파산… 채권액 240兆",
+     "link": "https://biz.chosun.com/international/international_economy/2027/01/02/PHW73GL3IRAPLM6FSFUY7ME4FY/",
+     "source": "조선비즈",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-02T10:17+09:00",
+     "preview": "중국 부동산 위기를 상징하는 헝다(恒大·에버그란데) 그룹의 핵심 자회사가 파산했다. 2일 중국신문망과 연합조보 등에 따르면 광둥성 광저우시 중급인민법원은 최근 헝다 부동산에 대해 파산을 선고했다. 법원에 따르면 헝다 부동산은 채권 규모가 1조2000억위안(240조원), 현금과 현금성 자…",
+     "also": []
+    },
+    {
+     "id": "b41535ac244f",
+     "title": "구로구 럭키 59.98㎡ 6억9천만원 거래… 최근 3년 신고가 [MAI부동산]",
+     "link": "https://www.mk.co.kr/news/realestate/12247951",
+     "source": "매일경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-02T09:39+09:00",
+     "preview": "MAI 부동산 2027년 1월 1일 국토부 실거래가 시스템에 신규 등록된 서울 구로구 구로동 럭키 전용 59.98㎡가 6억 9,000만 원에 거래되며 동일 단지·동일 전용면적 기준..",
+     "also": []
+    },
+    {
+     "id": "438648e501d4",
+     "title": "[부동산캘린더] 새해 첫주 디에이치 반포124 등 전국 2천83가구 청약",
+     "link": "https://www.yna.co.kr/view/AKR20261230162100003",
+     "source": "연합뉴스",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-02T06:05+09:00",
+     "preview": "(세종=연합뉴스) 오진송 기자 = 새해 첫 주 서울 서초구 반포동 '디에이치 반포124'를 포함해 전국에서 2천여가구가 공급된다.",
+     "also": []
+    },
+    {
+     "id": "47ff55bf809a",
+     "title": "“주담대 한도 왜이래”…성과급 1억 직장인, 새해 뜻밖 변수",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RVGdPemtXZlFhZUhZYm9IUlA2ekg3aG4yT1pBdnctN185Sk92ay1MeXRLVTlUQXozU08zbGZwc0VQa1d6M2d2VDBIaGdSTmtFdmhVREhn?oc=5",
+     "source": "중앙일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-02T06:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "c6bf47093c7c",
+     "title": "\"이재명 정부 부동산 정책 100점 만점에 41점\"",
+     "link": "https://www.hankyung.com/article/2027010152171",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-01T18:08+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "3205bee10bee",
+     "title": "전문가 10명 중 8명 \"전월세 5% 이상 뛴다\"…서울시 4대 대책 내놨다",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51bzMwMkJaYUF4Rl90a1ZnRl9xTUk3cERvWHdjbkFnX0YwaUJfZ05pdHBsNVpZalFZYTNHeTNmOTlFX09CWG5NaGlFRm1oTVMtcHhyVk5Yd2JrRXpYeVhKbGFFQmE0NnQ2d3fSAW9BVV95cUxPYVhZTFI2em1ETE5NQWRiVUR0N0lZeDBqT3ltVm16RVA5Wmk1c0lzTWZBcWRtY3N3U2wxMllTb05lMy1tR1R4RkxQTEVmZl9TX2stZ0t1U1NRN0lMaUMzcTlqZGt0X2c2YnB5LU5LaTA?oc=5",
+     "source": "머니투데이",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-01T17:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "fead0dd2e7da",
+     "title": "'최대어' 디에이치 반포 124,새해 첫 분양시장 출격… 1801세대 일반분양",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qYzhzaHI0QmVGTm41dFF2cEJhVWFrd1RLZnRaNjJyUXRHX0VuenRENmh1Z0V0QmtWakJsQmQ4T1ZnSFFyb0VUb2VEVmNBbVFFNk5TMXZ3ZS00OXplT2NQNWtNOGZiMmZPOFJDZi1B0gFzQVVfeXFMTTZWLUtQbkRvQ0ZJWnZScVVpcURIR1JjUFNPcndlZkQ0RFlwalc4eWh5TDdVSVVyOGJjLS14ZnFaQ2F0blJTYy1Wdi1CaDRPMm9vcnlBWFRXSjRpb1J6SjduSDZtckdpczNuX2Ywck03eTdFOA?oc=5",
+     "source": "한국일보",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-01T13:57+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "67edd84979a7",
+     "title": "이 대통령, 집권 3년차 총력전...균형발전·부동산·통합 '관건'",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oVkF2RGkwWUM3M1RLbGw4Y2dURFk0UW4ySFpCQ1NSUkpSY1NsbHpKeE5TNjVyTlpiek43dUxVMjZLbFNuX3l5LUh0aV9pN1hMbXdNRGZ0QzdIWEJ0OXc?oc=5",
+     "source": "YTN",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-01T05:02+09:00",
+     "preview": "",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "title": "주식",
+   "items": [
+    {
+     "id": "5178acfc957b",
+     "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+     "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+     "source": "MarketWatch",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-02T11:26+09:00",
+     "preview": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+     "also": [],
+     "title_ko": "미국과 이스라엘이 이란에 대한 새로운 공격을 개시하면서 해상 거래에서 유가가 급등하고 비트코인은 하락했습니다."
+    },
+    {
+     "id": "7b5c19ef7d32",
+     "title": "산타랠리도 1월 효과도 믿지 마라…새해 증시 예언의 허상",
+     "link": "https://www.hankyung.com/article/202612313059i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-02T10:25+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "e76adc85f9b5",
+     "title": "주식 말고 어디에 투자할까…큰손들은 美 국채·금 찍었다[2027 주식투자 가이드]",
+     "link": "https://www.hankyung.com/article/202612286822i",
+     "source": "한국경제",
+     "lang": "ko",
+     "kind": "article",
+     "published": "2027-01-02T07:29+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "45fd331bd4ff",
+     "title": "Citi’s top U.S. multi-industry and engineering and construction stock picks",
+     "link": "https://www.investing.com/news/analyst-ratings/citis-top-us-multiindustry-and-engineering-and-construction-stock-picks-5109719",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-02T06:54+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "Citi가 선정한 미국의 주요 다산업 및 엔지니어링 및 건설 주식"
+    },
+    {
+     "id": "cf476c9c3a0d",
+     "title": "Goldman Sachs names its top copper stock after U.S. announces 15% tariff",
+     "link": "https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+     "source": "Investing.com",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-02T04:11+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "골드만삭스, 미국이 15% 관세를 발표한 후 최고의 구리 주식으로 선정"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI 툴",
+   "items": [
+    {
+     "id": "e95e6495008e",
+     "title": "2026 in LLMs: The year of tools in a loop",
+     "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+     "source": "Simon Willison",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-02T08:58+09:00",
+     "preview": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of softwa…",
+     "also": [],
+     "title_ko": "2026년 LLM: 루프 내 도구의 해"
+    },
+    {
+     "id": "51d23a277cd2",
+     "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "source": "The Verge AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-02T06:55+09:00",
+     "preview": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of th…",
+     "also": [],
+     "title_ko": "Plaud에 따르면 해커가 사용자의 비공개 녹음 및 대화에 접근했을 수 있다고 합니다."
+    },
+    {
+     "id": "16424d3f7c68",
+     "title": "Detecting speech without AI in just 18 KiB of C",
+     "link": "https://arxiv.org/abs/2612.49265",
+     "source": "Hacker News",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-02T05:54+09:00",
+     "preview": "",
+     "also": [],
+     "title_ko": "단 18KiB의 C 코드로 AI 없이 음성 감지"
+    },
+    {
+     "id": "141e9de57286",
+     "title": "How to regain control of your feed if you’re sticking with social media",
+     "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+     "source": "TechCrunch AI",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-02T03:00+09:00",
+     "preview": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to re…",
+     "also": [],
+     "title_ko": "소셜 미디어를 계속 이용하는 경우 피드에 대한 통제권을 되찾는 방법"
+    },
+    {
+     "id": "32ae4f8d8c11",
+     "title": "DoTell",
+     "link": "https://www.producthunt.com/products/dotell",
+     "source": "Product Hunt",
+     "lang": "en",
+     "kind": "article",
+     "published": "2027-01-01T08:26+09:00",
+     "preview": "An endless canvas where AI maps out your ideas Discussion | Link",
+     "also": []
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "title": "트렌드",
+   "items": [
+    {
+     "id": "e7e8db406346",
+     "title": "처음 먹고 충격받았다는 노희영 야키니쿠 최애 맛집",
+     "link": "https://www.youtube.com/watch?v=M7vf7WlJae0",
+     "source": "YouTube · 큰손 노희영 (트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2027-01-02T11:00+09:00",
+     "preview": "",
+     "also": []
+    },
+    {
+     "id": "7eab3d0f20b5",
+     "title": "월매출 3000만 원 카페 사장님이 실제로 가져가는 돈ㅣ지식인초대석: 합석 EP.37 (이장원 X 유정수)",
+     "link": "https://www.youtube.com/watch?v=9pjd99b3mP8",
+     "source": "YouTube · 지식인사이드 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2027-01-02T10:00+09:00",
+     "preview": "오늘은 이장원 세무사님과 유정수 대표님을 모시고, 자영업 시장의 현실과 AI 시대에 살아남는 사업 전략에 대해 알아봤습니다. 영상이 유익했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요! #이장원 #유정수 #지식인사이드 #자영업 #창업 #프랜차이즈 #저가커피 #AI #전문직…",
+     "also": []
+    },
+    {
+     "id": "d74873d39e1b",
+     "title": "앞으로 유독 매력적으로 느껴질 사람 특징 3가지",
+     "link": "https://www.youtube.com/watch?v=iaw1gfugp3s",
+     "source": "YouTube · 희렌최널 Hirenze (말 잘하는 법)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2027-01-01T22:00+09:00",
+     "preview": "AI 시대, 매력의 지표도 바뀝니다. 앞으로 더 인기 많아질 사람 VS 떨어질 사람의 특징 3가지! 내 대화 수준을 확인할 수 있는 '대화 지능 테스트'도 해보세요! ▶ 대화 지능 테스트 하러 가기 📖 신간 《지적인 대화력》 어디서나 통하는 다섯 가지 말의 법칙 - 교보문고: - 카카오…",
+     "also": []
+    },
+    {
+     "id": "36d43cc4b5d8",
+     "title": "한 살이라도 어릴 때 알았으면 좋았을 것",
+     "link": "https://www.youtube.com/watch?v=JagurjNVX6U",
+     "source": "YouTube · 주언규 (재테크)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2027-01-01T21:43+09:00",
+     "preview": "한 살이라도 어릴 때 알았으면 좋았을 것",
+     "also": []
+    },
+    {
+     "id": "def3c1cf3aea",
+     "title": "[세바시 몰아보기] \"올해는 건강 챙겨야지\" 이거 하나로 끝내세요 | 정세희 김은서 홍정기 권혁수 우창윤 심으뜸 최형진 안철우 안정은 박용우 | 세바시.zip",
+     "link": "https://www.youtube.com/watch?v=CfhUfBWKIME",
+     "source": "YouTube · 세바시 강연 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2027-01-01T18:00+09:00",
+     "preview": "🧠 의사 6명과 운동 전문가 4명이 뇌, 근육, 잠, 식욕, 호르몬, 달리기까지 건강의 모든 것을 들려드립니다. 조회수 도합 875만, 세바시 건강 명강연 10편으로 새해 건강을 한 번에 챙겨 보세요. #세바시 #세바시몰아보기 #건강 #운동 #뇌건강 #근육 #다이어트 #숙면 #호르몬 #…",
+     "also": []
+    },
+    {
+     "id": "4934da8dc1e0",
+     "title": "자녀가 잘 되는 집은 엄마의 '이것'이 확실히 다릅니다 ㅣ Ep. 책과사람 234 (유창남 대표)",
+     "link": "https://www.youtube.com/watch?v=_lTukPlkLUE",
+     "source": "YouTube · 책과삶 (지식)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2027-01-01T10:00+09:00",
+     "preview": "안녕하세요.\"책과삶\" 입니다. 오늘은 유창남 대표님과 자녀교육 방법에 대해 알아봤습니다. 세상의 모든 감동과 지식을 전합니다. 구독과 좋아요 꾸욱 눌러주시면 더욱 열심히 좋은 영상으로 보답하겠습니다. 📖AI 시대, 주판을 든 아이 YES24 : 교보문고: 알라딘: 00:00 오프닝 01…",
+     "also": []
+    },
+    {
+     "id": "f295946f41e5",
+     "title": "AI 적당히 쓰는 99%, 아주 잘 쓰는 1% 격차 더 벌어진다 (박종천 지란지교소프트 CAIO)",
+     "link": "https://www.youtube.com/watch?v=qN3UUlWEYuM",
+     "source": "YouTube · 티타임즈TV (회사 트렌드)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2027-01-01T07:00+09:00",
+     "preview": "영상을 직접 보고 듣는 GPT-6.3 아스트라가 나왔고, 시키지 않아도 먼저 일을 챙기는 클로드 듀엣은 한국에도 문을 열었습니다. 모두 12월 한 달 사이에 벌어진 일입니다. 새 AI들을 직접 써본 박종천 지란지교소프트 CAIO는 다 세워둔 2027년 사업계획을 다시 꺼내 들었습니다.…",
+     "also": []
+    },
+    {
+     "id": "0a030b3f1dc8",
+     "title": "AI시대에 영어공부 꼭 해야할까?에 대한 솔직한 생각 털어보기",
+     "link": "https://www.youtube.com/watch?v=7X8zMQUexsg",
+     "source": "YouTube · 조승연의 탐구생활 (인문학)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-30T19:00+09:00",
+     "preview": "AI가 번역, 통역까지 다 해주는데, 영어 공부는 이제 안 해도 될까요? 오늘은 앞으로 영어 공부는 어떻게 달라져야 하는지 이야기해 보고, 원어민 튜터와 『에덴의 동쪽』으로 직접 영어 토론도 해보았습니다 ㅎㅎ *이 영상에는 링글의 유료광고가 포함되어 있습니다. [탐구생활 구독자 전용 가…",
+     "also": []
+    },
+    {
+     "id": "1ae13700aba8",
+     "title": "유영우•이선민의 믿을 구석: 메타코미디 김성구 CM",
+     "link": "https://www.youtube.com/watch?v=0pWxnfU64LE",
+     "source": "YouTube · 폴인 fol:in (전문가 인터뷰)",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-24T08:00+09:00",
+     "preview": "김성구 CM 리드, 메타코미디의 이야기가 더 궁금하다면? [프롤로그] 코미디언 슈퍼스타를 만드는 사람들 👉 ① 정영준 \"상상력이 권력을 쟁취한다\" 👉 ② \"안 웃긴데 웃지마라\" CM이 해야 할 일 👉 ③ 숏박스부터 퍼펭단, IP에서 사업 캐는 법 👉 ④ 어색함도 콘텐츠가 된다, 오리지널…",
+     "also": []
+    },
+    {
+     "id": "63c05f2354b8",
+     "title": "🤑2026 금융생활 감정보고서에서 보이는 6가지 인사이트 | 돈에 관한 희로애락",
+     "link": "https://www.youtube.com/watch?v=2rXOOeNApoo",
+     "source": "YouTube · 미키피디아",
+     "lang": "ko",
+     "kind": "video",
+     "published": "2026-12-23T18:00+09:00",
+     "preview": "케이뱅크에서 발행한 [2026 금융생활 감정보고서]를 보면서 한국인들이 느꼈던 돈에 대한 희로애락에 대해 얘기해봤습니다. ⚠️이 영상에는 [케이뱅크]의 유료 프로모션이 포함되어 있습니다. 🤔케이뱅크 「2026 금융생활 감정보고서」 전문이 궁금하다면? 👉 0:00 인트로 1:36 돈에 대…",
+     "also": []
+    }
+   ]
+  }
+ ],
+ "problems": []
+}
